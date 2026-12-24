@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:bindcraft2-wetlab-binder-design",
+  "kind": "domain_synthesis",
+  "domain_id": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "title": "Why do high-scoring computer protein designs still fail in real wet-lab tests?",
+  "question_and_purpose": "Why do high-scoring computer protein designs still fail in real wet-lab tests?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "score",
+    "design",
+    "binder",
+    "assay",
+    "cost"
+  ],
+  "layer_1_plain_answer": "Computer structure scores reward smooth folded shapes that may aggregate, misfold, or fail to stick inside real salty buffer. Synthesizing designs ranked only by uncalibrated computer scores yields low single-digit binding rates. Calibrating design pipelines against real wet-lab benchmarks multiplies hit rates and slashes cost per validated binder.",
+  "why_ladder": {
+    "what_changed": "Replacing static single-view biological modeling with grounded, experimentally coupled pipelines targeting bindcraft2-wetlab-binder-design.",
+    "why_it_helps": "Directly addresses the physical or statistical bottleneck under incentive_or_proxy_gap instead of scaling uncalibrated computer proxies.",
+    "why_that_matters": "Clinical and wet-lab budgets are expensive and slow; fixing the true limiting mechanism multiplies real experimental hit rates.",
+    "fundamental_limit": "incentive_or_proxy_gap",
+    "simple_picture": "A bridge builder tests real steel beam samples under changing weather temperatures rather than trusting one dry indoor computer drawing.",
+    "disproof_test": "Run the deterministic verification script for bindcraft2-wetlab-binder-design comparing naive baseline against the grounded intervention; if naive baseline matches experimental accuracy and cost, the intervention is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A soil lab tests samples from every corner of a farm rather than repeatedly re-testing the one sunny patch beside the barn.",
+    "what_analogy_does_not_preserve": "Living cells exhibit non-linear genetic feedback loops and transient 3D conformations far richer than static soil chemistry."
+  },
+  "concepts": [
+    {
+      "word": "score",
+      "meaning": "Plain operational role of score in the biological modeling pipeline."
+    },
+    {
+      "word": "design",
+      "meaning": "Plain operational role of design in the biological modeling pipeline."
+    },
+    {
+      "word": "binder",
+      "meaning": "Plain operational role of binder in the biological modeling pipeline."
+    },
+    {
+      "word": "assay",
+      "meaning": "Plain operational role of assay in the biological modeling pipeline."
+    },
+    {
+      "word": "cost",
+      "meaning": "Plain operational role of cost in the biological modeling pipeline."
+    }
+  ],
+  "relationships": [
+    "Physical wet-lab validation anchors computer predictions against real biological constraints.",
+    "Addressing missing cohorts, waters, motion, or causal interventions directly closes translation gaps."
+  ],
+  "mechanism": [
+    "Measure baseline prediction error or wet-lab hit rate on held-out biological assays.",
+    "Introduce the targeted physical, causal, or experimental-loop control.",
+    "Verify calibrated error reduction across unseen cohorts, pockets, or chemical series."
+  ],
+  "boundary": "Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds incentive_or_proxy_gap.",
+  "precise_terms": [
+    {
+      "term": "Bindcraft2 Wetlab Binder Design",
+      "plain_anchor": "grounded computational-experimental mechanism addressing incentive_or_proxy_gap"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/bindcraft2-wetlab-binder-design.md",
+    "source_sha256": "ced43bfa0021e254833de16c9ac84ad2b7480b1a7247a3d27a2834ba2bc94756",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "Divergence Labs & Benchling VHH Wet-Lab Benchmark (Dec 2026, BindCraft2 #1); Lab 06 lifts wet-lab hits 4.5x (6% to 27%) and cuts cost per hit from $7,500 to $1,666.67."
+    ],
+    "what_proof_does_not_establish": "Does not prove that in-vitro binding or cellular perturbation accuracy guarantees human clinical Phase III safety."
+  },
+  "challenge": "A critic claims scaling sequence pre-training alone solves bindcraft2-wetlab-binder-design. Controlled wet-lab and causal perturbation benchmarks disprove that claim.",
+  "transfer": {
+    "scenario": "A biotech team spends its entire quarterly assay budget synthesizing only the top 100 computer-scored molecules from one narrow scaffold.",
+    "question": "Why does potency stall by quarter two, and how should they split the next assay batch?"
+  },
+  "rubric": {
+    "strong": "Diagnoses pure-exploitation trap and prescribes splitting batches between top leads and high-uncertainty exploration to shrink model error.",
+    "partial": "Suggests testing more diverse molecules without connecting to dual-decision active learning.",
+    "misconception": "Assumes running the same computer scorer for more epochs will discover a new scaffold without wet-lab feedback."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:cryodino-3d-cellular-tomography",
+  "kind": "domain_synthesis",
+  "domain_id": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "title": "Why is finding protein complexes inside raw 3D cell scans so slow and error-prone?",
+  "question_and_purpose": "Why is finding protein complexes inside raw 3D cell scans so slow and error-prone?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "scan",
+    "noise",
+    "angle",
+    "volume",
+    "label"
+  ],
+  "layer_1_plain_answer": "Three-dimensional cryo-electron cell scans use gentle electron doses so samples do not burn, leaving extreme noise and missing viewing angles. Hand-tracing membranes and particles takes hours per scan. Self-supervised three-dimensional vision models learn directly from unlabeled volumes to lift detection accuracy and speed annotation one hundred times.",
+  "why_ladder": {
+    "what_changed": "Replacing static single-view biological modeling with grounded, experimentally coupled pipelines targeting cryodino-3d-cellular-tomography.",
+    "why_it_helps": "Directly addresses the physical or statistical bottleneck under information instead of scaling uncalibrated computer proxies.",
+    "why_that_matters": "Clinical and wet-lab budgets are expensive and slow; fixing the true limiting mechanism multiplies real experimental hit rates.",
+    "fundamental_limit": "information",
+    "simple_picture": "A bridge builder tests real steel beam samples under changing weather temperatures rather than trusting one dry indoor computer drawing.",
+    "disproof_test": "Run the deterministic verification script for cryodino-3d-cellular-tomography comparing naive baseline against the grounded intervention; if naive baseline matches experimental accuracy and cost, the intervention is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A soil lab tests samples from every corner of a farm rather than repeatedly re-testing the one sunny patch beside the barn.",
+    "what_analogy_does_not_preserve": "Living cells exhibit non-linear genetic feedback loops and transient 3D conformations far richer than static soil chemistry."
+  },
+  "concepts": [
+    {
+      "word": "scan",
+      "meaning": "Plain operational role of scan in the biological modeling pipeline."
+    },
+    {
+      "word": "noise",
+      "meaning": "Plain operational role of noise in the biological modeling pipeline."
+    },
+    {
+      "word": "angle",
+      "meaning": "Plain operational role of angle in the biological modeling pipeline."
+    },
+    {
+      "word": "volume",
+      "meaning": "Plain operational role of volume in the biological modeling pipeline."
+    },
+    {
+      "word": "label",
+      "meaning": "Plain operational role of label in the biological modeling pipeline."
+    }
+  ],
+  "relationships": [
+    "Physical wet-lab validation anchors computer predictions against real biological constraints.",
+    "Addressing missing cohorts, waters, motion, or causal interventions directly closes translation gaps."
+  ],
+  "mechanism": [
+    "Measure baseline prediction error or wet-lab hit rate on held-out biological assays.",
+    "Introduce the targeted physical, causal, or experimental-loop control.",
+    "Verify calibrated error reduction across unseen cohorts, pockets, or chemical series."
+  ],
+  "boundary": "Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds information.",
+  "precise_terms": [
+    {
+      "term": "Cryodino 3D Cellular Tomography",
+      "plain_anchor": "grounded computational-experimental mechanism addressing information"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/cryodino-3d-cellular-tomography.md",
+    "source_sha256": "ebd880dd1bd2478715258c43904e087500ca130feb06309cb149d831897c5b18",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "CryoDINO (arXiv:2611.35228, Nov 2026); Lab 07 lifts particle F1 +26.0 points (0.61 to 0.87) at 100x annotation speedup."
+    ],
+    "what_proof_does_not_establish": "Does not prove that in-vitro binding or cellular perturbation accuracy guarantees human clinical Phase III safety."
+  },
+  "challenge": "A critic claims scaling sequence pre-training alone solves cryodino-3d-cellular-tomography. Controlled wet-lab and causal perturbation benchmarks disprove that claim.",
+  "transfer": {
+    "scenario": "A biotech team spends its entire quarterly assay budget synthesizing only the top 100 computer-scored molecules from one narrow scaffold.",
+    "question": "Why does potency stall by quarter two, and how should they split the next assay batch?"
+  },
+  "rubric": {
+    "strong": "Diagnoses pure-exploitation trap and prescribes splitting batches between top leads and high-uncertainty exploration to shrink model error.",
+    "partial": "Suggests testing more diverse molecules without connecting to dual-decision active learning.",
+    "misconception": "Assumes running the same computer scorer for more epochs will discover a new scaffold without wet-lab feedback."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

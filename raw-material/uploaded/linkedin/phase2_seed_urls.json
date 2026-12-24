@@ -1,0 +1,860 @@
+{
+  "generated_utc": "2026-12-24T04:31:39Z",
+  "total_urls": 120,
+  "primary_anchor_urls": 41,
+  "urls": [
+    {
+      "url": "https://www.nature.com/articles/s41586-025-10014-0",
+      "category": "academic_paper",
+      "cited_in": [
+        "2026-01-28-pushmeet-kohli-834578165760.md",
+        "2026-01-29-asif-razzaq-181654736896.md",
+        "2026-01-29-georgia-channing-636338069504.md"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-026-03356-8",
+      "category": "academic_paper",
+      "cited_in": [
+        "2026-12-04-arc-institute-760814575616.md"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-026-03410-5?utm_source=rct_congratemailt&amp;utm_medium=email&amp;utm_campaign=oa_20261215&amp;utm_content=10.1038/s41592-026-03410-5",
+      "category": "academic_paper",
+      "cited_in": [
+        "2026-12-16-eric-xing-145147109376.md"
+      ]
+    },
+    {
+      "url": "http://arxiv.org/abs/2611.35228",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-11-30-bo-wang-616515792896.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.08375",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-06-10-joey-bose-579422007297.md"
+      ]
+    },
+    {
+      "url": "http://github.com/google-deepmind/alphagenome",
+      "category": "github",
+      "cited_in": [
+        "2026-01-28-pushmeet-kohli-834578165760.md"
+      ]
+    },
+    {
+      "url": "http://github.com/google-deepmind/alphagenome_research",
+      "category": "github",
+      "cited_in": [
+        "2026-01-28-pushmeet-kohli-834578165760.md"
+      ]
+    },
+    {
+      "url": "https://github.com/HannesStark/boltzgen",
+      "category": "github",
+      "cited_in": [
+        "2025-10-27-regina-barzilay-955174612992.md"
+      ]
+    },
+    {
+      "url": "https://github.com/HardyLaboratory/PartialCraft",
+      "category": "github",
+      "cited_in": [
+        "2026-12-10-joshua-hardy-758347767809.md"
+      ]
+    },
+    {
+      "url": "https://github.com/PacesaLab/BindCraft2",
+      "category": "github",
+      "cited_in": [
+        "2026-09-21-martin-pacesa-183025782785.md"
+      ]
+    },
+    {
+      "url": "https://github.com/PacesaLab/BindCraft2/blob/main/docs/design-guide.md",
+      "category": "github",
+      "cited_in": [
+        "2026-09-21-martin-pacesa-183025782785.md"
+      ]
+    },
+    {
+      "url": "https://github.com/SaaaaiDing/PD_NLP",
+      "category": "github",
+      "cited_in": [
+        "2026-02-27-yi-zhang-811070738432.md"
+      ]
+    },
+    {
+      "url": "https://github.com/Sotomayorlab-UChicago/Public-BayesianSteeredBoltz2",
+      "category": "github",
+      "cited_in": [
+        "2026-05-14-marcos-sotomayor-674063695873.md"
+      ]
+    },
+    {
+      "url": "https://github.com/bowang-lab/CryoDINO",
+      "category": "github",
+      "cited_in": [
+        "2026-11-30-bo-wang-616515792896.md"
+      ]
+    },
+    {
+      "url": "https://github.com/genesistherapeutics/decaf",
+      "category": "github",
+      "cited_in": [
+        "2026-06-10-joey-bose-579422007297.md"
+      ]
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "category": "github",
+      "cited_in": [
+        "2026-11-11-john-reid-584179191810.md",
+        "2026-11-11-pavol-drot-r-721873739777.md"
+      ]
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome_research",
+      "category": "github",
+      "cited_in": [
+        "2026-01-29-asif-razzaq-181654736896.md"
+      ]
+    },
+    {
+      "url": "https://github.com/martinpacesa/BindCraft/blob/bb318045062c37d1debf61f49d49db39c1dc5ea4/notebooks/Multi_BC_Original.ipynb",
+      "category": "github",
+      "cited_in": [
+        "2026-09-21-martin-pacesa-183025782785.md"
+      ]
+    },
+    {
+      "url": "https://github.com/silogen/AMD-Cofolding-agent",
+      "category": "github",
+      "cited_in": [
+        "2026-11-06-adrian-yijie-xu-phd-254774751232.md"
+      ]
+    },
+    {
+      "url": "https://github.com/sokrypton/localfold",
+      "category": "github",
+      "cited_in": [
+        "2026-11-11-logan-hallee-phd-937834725377.md"
+      ]
+    },
+    {
+      "url": "https://github.com/theislab/LabCompass",
+      "category": "github",
+      "cited_in": [
+        "2026-10-09-fabian-theis-797351337984.md"
+      ]
+    },
+    {
+      "url": "https://github.com/theislab/ReconEval",
+      "category": "github",
+      "cited_in": [
+        "2026-06-22-fabian-theis-930788098048.md"
+      ]
+    },
+    {
+      "url": "https://deepmind.google.com/science/alphagenome/downloads",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-11-john-reid-584179191810.md",
+        "2026-11-11-pavol-drot-r-721873739777.md"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-11-john-reid-584179191810.md",
+        "2026-11-11-pavol-drot-r-721873739777.md"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-11-pushmeet-kohli-855848689664.md",
+        "2026-11-11-amanda-stafford-phd-597687091202.md",
+        "2026-11-16-10x-genomics-018607972353.md"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-01-28-pushmeet-kohli-834578165760.md"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-09-08-pushmeet-kohli-804516311041.md"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/science/alphagenome/",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-11-amanda-stafford-phd-597687091202.md"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/Synthyra/ESMFold2-600",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-11-logan-hallee-phd-937834725377.md"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/collections/google/alphagenome",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-01-29-georgia-channing-636338069504.md"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/theislab/scConcept",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-23-fabian-theis-997437579264.md"
+      ]
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-bionemo-agent-toolkit-giving-ai-agents-the-tools-to-accelerate-scientific-discovery",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-06-24-alex-wang-195747643392.md"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-11-06-openai-365786963969.md"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-08-19-anthropic-497984147456.md"
+      ]
+    },
+    {
+      "url": "https://www.marktechpost.com/2026/01/28/google-deepmind-unveils-alphagenome-a-unified-sequence-to-function-model-using-hybrid-transformers-and-u-nets-to-decode-the-human-genome/",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-01-29-asif-razzaq-181654736896.md"
+      ]
+    },
+    {
+      "url": "https://www.nytimes.com/2026/01/28/science/alphagenome-ai-deepmind-genetics.html",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-01-29-georgia-channing-636338069504.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7488651271634219008/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADQu_B4BQoFZqUznYQVKfBuUzMnjFbLLh6M",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-08-19-anthropic-497984147456.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/arby-abood-7964238b_github-aa9gjalphagenome-test-activity-7424403040780161024-lup2?utm_source=share&utm_medium=member_desktop&rcm=ACoAABMbGqIBeGdet6RHfT02oMqibu3vlDJB01w",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-01-29-georgia-channing-636338069504.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/robertgodkin_biotech-pharma-clinicaltrials-share-7535731635850362880-Zqnx/?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAABfxQgoB_Ed-RH7j78XSRtWkCuShSkVW1A4&utm_campaign=copy_link",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-12-17-oliver-sprague-kelly-993650606081.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/stephaniesoquet_datasetsanthropicclaude-protein-binder-design-activity-7495842615834345472-ZIMP?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCSTNsBotaTvC_wsUSJW4I7eztptzGQTiM",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-08-19-stephanie-soquet-989607931904.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/stephaniesoquet_how-claude-is-accelerating-protein-design-share-7495841812184645632-CAzE/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCSTNsBotaTvC_wsUSJW4I7eztptzGQTiM",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-08-19-stephanie-soquet-989607931904.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/substance-ai-labs_what-if-lab-documentation-happened-automatically-activity-7517251614445985792-tGSj?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACMhgMBoqDgpKROYZkj8zHcpi9lk6T4-dY",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-10-17-radek-grzeszczuk-042779475970.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/understanding-life-every-scale-pushmeet-kohli-m2ofe/",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2026-09-08-pushmeet-kohli-804516311041.md"
+      ]
+    },
+    {
+      "url": "https://boltz.bio/boltzprot1-technical-report.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2026-06-16-hannes-st-rk-477986156544.md"
+      ]
+    },
+    {
+      "url": "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2026-12-14-deniz-kavi-656096722945.md"
+      ]
+    },
+    {
+      "url": "https://hannes-stark.com/assets/boltzgen.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2025-10-27-regina-barzilay-955174612992.md"
+      ]
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2026-11-11-john-reid-584179191810.md",
+        "2026-11-11-amanda-stafford-phd-597687091202.md",
+        "2026-11-11-pavol-drot-r-721873739777.md"
+      ]
+    },
+    {
+      "url": "https://www.openprotein.ai/papers/gibbs-preprint.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2026-12-01-tristan-bepler-508984823808.md"
+      ]
+    },
+    {
+      "url": "http://doi.org/10.64898/2026.12.07.771309",
+      "category": "web",
+      "cited_in": [
+        "2026-12-10-joshua-hardy-758347767809.md"
+      ]
+    },
+    {
+      "url": "http://localfold.org",
+      "category": "web",
+      "cited_in": [
+        "2026-11-11-logan-hallee-phd-937834725377.md"
+      ]
+    },
+    {
+      "url": "https://app.tamarind.bio/benchmarks?b=nanobody",
+      "category": "web",
+      "cited_in": [
+        "2026-12-14-deniz-kavi-656096722945.md"
+      ]
+    },
+    {
+      "url": "https://app.tamarind.bio/tools/bindcraft2",
+      "category": "web",
+      "cited_in": [
+        "2026-09-21-deniz-kavi-417971408896.md"
+      ]
+    },
+    {
+      "url": "https://app.tamarind.bio/tools/rfdiffusion3",
+      "category": "web",
+      "cited_in": [
+        "2025-12-03-deniz-kavi-514552778752.md"
+      ]
+    },
+    {
+      "url": "https://biokhar.com/de-novo-design-for-protein-protein-affinity-using-beta-sheet-pairing/",
+      "category": "web",
+      "cited_in": [
+        "2026-02-19-karen-elliot-khar-338617925632.md"
+      ]
+    },
+    {
+      "url": "https://boltz.bio/boltzgen",
+      "category": "web",
+      "cited_in": [
+        "2025-10-27-regina-barzilay-955174612992.md"
+      ]
+    },
+    {
+      "url": "https://boltz.bio/experimental-protocol",
+      "category": "web",
+      "cited_in": [
+        "2026-06-16-hannes-st-rk-477986156544.md"
+      ]
+    },
+    {
+      "url": "https://boltz.bio/join-slack",
+      "category": "web",
+      "cited_in": [
+        "2025-10-27-regina-barzilay-955174612992.md"
+      ]
+    },
+    {
+      "url": "https://cortexa.sh/research/brD3J4BQJ65BWaKkXQ00QA",
+      "category": "web",
+      "cited_in": [
+        "2026-12-01-tristan-bepler-508984823808.md"
+      ]
+    },
+    {
+      "url": "https://cryodino.github.io",
+      "category": "web",
+      "cited_in": [
+        "2026-11-30-bo-wang-616515792896.md"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-025-02772-6",
+      "category": "web",
+      "cited_in": [
+        "2025-08-10-virginia-savova-ph-d-175551639552.md"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.01.23.701298",
+      "category": "web",
+      "cited_in": [
+        "2026-02-27-yi-zhang-811070738432.md"
+      ]
+    },
+    {
+      "url": "https://genbio.ai/waitlist/",
+      "category": "web",
+      "cited_in": [
+        "2026-09-17-genbio-ai-829221584896.md",
+        "2026-09-17-le-song-695917965314.md"
+      ]
+    },
+    {
+      "url": "https://genesis.ml/news/genesis-model-distillation",
+      "category": "web",
+      "cited_in": [
+        "2026-06-10-joey-bose-579422007297.md"
+      ]
+    },
+    {
+      "url": "https://genomicsxai.github.io/blogs/2026-002/",
+      "category": "web",
+      "cited_in": [
+        "2026-03-01-peter-koo-183248330753.md"
+      ]
+    },
+    {
+      "url": "https://genomicsxai.github.io/blogs/2026-003/",
+      "category": "web",
+      "cited_in": [
+        "2026-03-01-peter-koo-183248330753.md"
+      ]
+    },
+    {
+      "url": "https://goo.gle/3TeOF3P",
+      "category": "web",
+      "cited_in": [
+        "2026-09-08-google-ai-681424039938.md"
+      ]
+    },
+    {
+      "url": "https://goo.gle/3UFT5RI",
+      "category": "web",
+      "cited_in": [
+        "2026-09-08-google-ai-681424039938.md"
+      ]
+    },
+    {
+      "url": "https://goo.gle/4cS9glh",
+      "category": "web",
+      "cited_in": [
+        "2026-09-08-google-deepmind-740273541120.md",
+        "2026-09-10-google-deepmind-494651826176.md"
+      ]
+    },
+    {
+      "url": "https://goo.gle/4lnk6RJ",
+      "category": "web",
+      "cited_in": [
+        "2025-06-25-google-deepmind-148545409025.md"
+      ]
+    },
+    {
+      "url": "https://goo.gle/4zajdT9",
+      "category": "web",
+      "cited_in": [
+        "2026-11-11-google-deepmind-479649013760.md",
+        "2026-11-15-google-deepmind-625914146816.md"
+      ]
+    },
+    {
+      "url": "https://ibmm-unibe-ch.github.io/frankenmsa_blogpost/",
+      "category": "web",
+      "cited_in": [
+        "2026-11-09-thomas-lemmin-491399933953.md"
+      ]
+    },
+    {
+      "url": "https://latent.space/p/controlling-biology-fabian-theis-helmholtz-munich/",
+      "category": "web",
+      "cited_in": [
+        "2026-11-25-fabian-theis-444610592768.md"
+      ]
+    },
+    {
+      "url": "https://localfold.org",
+      "category": "web",
+      "cited_in": [
+        "2026-11-11-logan-hallee-phd-937834725377.md"
+      ]
+    },
+    {
+      "url": "https://luma.com/7474iho2",
+      "category": "web",
+      "cited_in": [
+        "2025-10-27-regina-barzilay-955174612992.md"
+      ]
+    },
+    {
+      "url": "https://luma.com/l2zgvfwt",
+      "category": "web",
+      "cited_in": [
+        "2025-10-27-regina-barzilay-955174612992.md"
+      ]
+    },
+    {
+      "url": "https://omsf.substack.com/p/bringing-water-into-biomolecular",
+      "category": "web",
+      "cited_in": [
+        "2026-11-24-woody-sherman-824615104512.md"
+      ]
+    },
+    {
+      "url": "https://open.substack.com/pub/overmatter/p/in-brief-1-the-lab-with-no-lab-how",
+      "category": "web",
+      "cited_in": [
+        "2026-02-26-natasha-loder-295664353280.md"
+      ]
+    },
+    {
+      "url": "https://openadmet.ghost.io/tune-in-what-fine-tuning-openfold3-taught-us/",
+      "category": "web",
+      "cited_in": [
+        "2026-09-28-pat-walters-598028394496.md"
+      ]
+    },
+    {
+      "url": "https://pacesalab.com/bindcraft",
+      "category": "web",
+      "cited_in": [
+        "2026-09-21-martin-pacesa-183025782785.md"
+      ]
+    },
+    {
+      "url": "https://pmwcintl.com/program/",
+      "category": "web",
+      "cited_in": [
+        "2026-11-15-google-deepmind-625914146816.md"
+      ]
+    },
+    {
+      "url": "https://portal.openfold.io/",
+      "category": "web",
+      "cited_in": [
+        "2026-11-24-woody-sherman-824615104512.md"
+      ]
+    },
+    {
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03068/5471438/Co-Folding-Models-Localize-Enzyme-Active-Sites-but",
+      "category": "web",
+      "cited_in": [
+        "2026-11-17-ariane-nunes-alves-093599186945.md"
+      ]
+    },
+    {
+      "url": "https://substance-ai.com",
+      "category": "web",
+      "cited_in": [
+        "2026-10-17-radek-grzeszczuk-042779475970.md"
+      ]
+    },
+    {
+      "url": "https://systemsthinkingalliance.org/systems-leadership/",
+      "category": "web",
+      "cited_in": [
+        "2026-08-19-anthropic-497984147456.md"
+      ]
+    },
+    {
+      "url": "https://us06web.zoom.us/webinar/register/WN_068POpjXRPeneXwoCbw4Tg",
+      "category": "web",
+      "cited_in": [
+        "2026-10-22-sebastian-maurer-stroh-114860625921.md"
+      ]
+    },
+    {
+      "url": "https://virtualcellchallenge.org/",
+      "category": "web",
+      "cited_in": [
+        "2025-06-26-patrick-hsu-376590651394.md",
+        "2026-08-28-abhinav-adduri-901303726081.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.09.18.676967v2",
+      "category": "web",
+      "cited_in": [
+        "2025-12-03-deniz-kavi-514552778752.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.10.14.682419v1",
+      "category": "web",
+      "cited_in": [
+        "2026-11-23-fabian-theis-997437579264.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2025.12.09.693161v1.full",
+      "category": "web",
+      "cited_in": [
+        "2026-02-27-alex-windels-668548087808.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.03.02.709004v1",
+      "category": "web",
+      "cited_in": [
+        "2026-03-09-leo-wan-216427307008.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.05.11.724187v1",
+      "category": "web",
+      "cited_in": [
+        "2026-05-14-marcos-sotomayor-674063695873.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.02.728568v1",
+      "category": "web",
+      "cited_in": [
+        "2026-10-01-will-v-885032955904.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.15.731445v1",
+      "category": "web",
+      "cited_in": [
+        "2026-06-22-fabian-theis-930788098048.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.07.11.737972v3.full",
+      "category": "web",
+      "cited_in": [
+        "2026-08-28-abhinav-adduri-901303726081.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.03.742366v1",
+      "category": "web",
+      "cited_in": [
+        "2026-08-04-boston-protein-design-and-mo-035743604738.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.14.744845v1",
+      "category": "web",
+      "cited_in": [
+        "2026-08-21-charlie-kim-206940561409.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.07.756550v1",
+      "category": "web",
+      "cited_in": [
+        "2026-10-09-fabian-theis-797351337984.md"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772011v1",
+      "category": "web",
+      "cited_in": [
+        "2026-12-09-magnus-kj-rgaard-866976292866.md"
+      ]
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio",
+      "category": "web",
+      "cited_in": [
+        "2026-12-08-chai-discovery-449847623680.md"
+      ]
+    },
+    {
+      "url": "https://www.cell.com/biophysj/fulltext/S0006-3495(25)01143-9",
+      "category": "web",
+      "cited_in": [
+        "2026-05-14-marcos-sotomayor-674063695873.md"
+      ]
+    },
+    {
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)00675-0",
+      "category": "web",
+      "cited_in": [
+        "2025-06-26-patrick-hsu-376590651394.md"
+      ]
+    },
+    {
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)00931-1",
+      "category": "web",
+      "cited_in": [
+        "2026-08-28-abhinav-adduri-901303726081.md"
+      ]
+    },
+    {
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01015-9",
+      "category": "web",
+      "cited_in": [
+        "2026-09-17-genbio-ai-829221584896.md"
+      ]
+    },
+    {
+      "url": "https://www.openprotein.ai/early-access-form",
+      "category": "web",
+      "cited_in": [
+        "2026-05-11-openprotein-ai-527893942272.md"
+      ]
+    },
+    {
+      "url": "https://www.openprotein.ai/publications/predicting-conformational-ensembles-underlying-function/",
+      "category": "web",
+      "cited_in": [
+        "2026-12-01-tristan-bepler-508984823808.md"
+      ]
+    },
+    {
+      "url": "https://www.reuters.com/world/anthropic-quietly-sets-up-biology-lab-it-ramps-ai-drug-program-2026-09-18",
+      "category": "web",
+      "cited_in": [
+        "2026-09-21-tom-tan-114691518464.md"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959440X26000229",
+      "category": "web",
+      "cited_in": [
+        "2026-02-27-anthony-marchand-phd-385708322816.md"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2667318525000121",
+      "category": "web",
+      "cited_in": [
+        "2026-02-01-nishantha-ruwan-319777845248.md"
+      ]
+    },
+    {
+      "url": "https://www.tamarind.bio/blog",
+      "category": "web",
+      "cited_in": [
+        "2026-09-21-deniz-kavi-417971408896.md"
+      ]
+    },
+    {
+      "url": "https://www.tamarind.bio/tools/rfdiffusion3",
+      "category": "web",
+      "cited_in": [
+        "2025-12-03-deniz-kavi-514552778752.md"
+      ]
+    },
+    {
+      "url": "https://www.xaira.com/news/de-novo-design-of-progressable-antibodies-to-therapeutic-targets",
+      "category": "web",
+      "cited_in": [
+        "2026-10-09-xaira-therapeutics-143909584897.md"
+      ]
+    },
+    {
+      "url": "https://www.xaira.com/news/looped-virtual-cell",
+      "category": "web",
+      "cited_in": [
+        "2026-12-17-bo-wang-387040829440.md"
+      ]
+    },
+    {
+      "url": "https://www.yahoo.com/tech/ai/claude/articles/anthropic-wet-lab-now-am-221222371.html",
+      "category": "web",
+      "cited_in": [
+        "2026-12-12-adrian-lee-183335989249.md"
+      ]
+    },
+    {
+      "url": "https://www.ycombinator.com/launches/Onk-exonic-crowdsourcing-drug-discovery",
+      "category": "web",
+      "cited_in": [
+        "2025-11-10-y-combinator-858207682560.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3nAV2s4GYbs",
+      "category": "web",
+      "cited_in": [
+        "2026-11-25-fabian-theis-444610592768.md"
+      ]
+    },
+    {
+      "url": "https://xaira-web.webflow.io/news/x-scientist-recursive-self-improving-agentic-ai-platform",
+      "category": "web",
+      "cited_in": [
+        "2026-10-21-bo-wang-867190673408.md"
+      ]
+    },
+    {
+      "url": "https://youtu.be/9IWxocGm21U?si=RTlfIFdIYRUT5H7t",
+      "category": "web",
+      "cited_in": [
+        "2026-01-28-pushmeet-kohli-834578165760.md"
+      ]
+    },
+    {
+      "url": "https://youtu.be/V8lhUqKqzUc",
+      "category": "web",
+      "cited_in": [
+        "2026-01-28-pushmeet-kohli-834578165760.md"
+      ]
+    },
+    {
+      "url": "https://youtu.be/ecl2gbQZvPo",
+      "category": "web",
+      "cited_in": [
+        "2026-11-13-gerardo-jimenez-sanchez-md-p-812780417024.md"
+      ]
+    },
+    {
+      "url": "https://youtu.be/kjxMu1I0uTk",
+      "category": "web",
+      "cited_in": [
+        "2026-11-17-persistent-systems-005428543490.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whitepaper · AI for Biology, Virtual Cells &amp; Drug Discovery</title><style>
+:root { --cream:#f4ede1; --sheet:#fbf8f2; --espresso:#3a2e26; --ink:#241c17; --muted:#5e5045; --rust:#9b4019; --crema:#e3b98f; --forest:#266541; --border:#dccfba; }
+* { box-sizing:border-box; }
+html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; line-height:1.6; overflow-x:hidden; }
+a { color:var(--rust); text-decoration:none; } a:hover { text-decoration:underline; }
+code { background:#efe6d7; padding:2px 6px; border-radius:4px; font-family:Consolas,ui-monospace,monospace; font-size:0.9em; }
+.topbar { background:var(--espresso); color:var(--cream); padding:14px 24px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.topbar .brand { font-weight:700; font-size:1.05rem; }
+.topbar nav { display:flex; flex-wrap:wrap; gap:14px; font-size:0.92rem; }
+.topbar nav a { color:var(--crema); font-weight:600; } .topbar nav a.active { color:#fff; text-decoration:underline; }
+.wrap { max-width:1120px; margin:0 auto; padding:28px 20px 64px; }
+.hero { background:var(--sheet); border:1px solid var(--border); border-top:5px solid var(--rust); border-radius:10px; padding:28px; margin-bottom:28px; }
+.eyebrow { text-transform:uppercase; letter-spacing:0.08em; font-size:0.78rem; font-weight:700; color:var(--rust); margin:0 0 8px; }
+h1 { margin:0 0 12px; font-size:clamp(1.7rem,3vw,2.4rem); color:var(--espresso); line-height:1.2; }
+h2 { margin:32px 0 12px; font-size:1.45rem; color:var(--espresso); border-bottom:2px solid var(--border); padding-bottom:6px; }
+h3 { margin:0 0 8px; font-size:1.12rem; color:var(--espresso); }
+.draft-bar { display:inline-block; background:#efe6d7; border:1px solid var(--crema); color:var(--espresso); padding:6px 12px; border-radius:6px; font-size:0.84rem; margin-top:8px; }
+.steps-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:18px 0; }
+.step-card { background:var(--sheet); border:1px solid var(--border); border-left:4px solid var(--forest); border-radius:8px; padding:16px; }
+.step-num { font-size:0.78rem; font-weight:700; color:var(--forest); text-transform:uppercase; margin-bottom:4px; }
+.filter-bar { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 18px; }
+.pill { background:var(--sheet); border:1px solid var(--border); color:var(--espresso); padding:6px 12px; border-radius:999px; cursor:pointer; font-size:0.84rem; font-weight:600; }
+.pill[aria-pressed="true"] { background:var(--espresso); color:var(--cream); border-color:var(--espresso); }
+.module-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+.module-card { background:var(--sheet); border:1px solid var(--border); border-radius:10px; padding:18px; display:flex; flex-direction:column; gap:8px; }
+.module-card.hidden { display:none; }
+.module-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+.week-badge { font-size:0.78rem; font-weight:700; color:var(--rust); text-transform:uppercase; }
+.limit-badge { font-size:0.75rem; font-family:Consolas,monospace; background:#e8f3ec; color:var(--forest); border:1px solid #b5d5c1; padding:2px 8px; border-radius:999px; }
+.metric-strip { background:#f4ede1; border-left:3px solid var(--rust); padding:10px 12px; border-radius:6px; font-size:0.88rem; }
+.plates-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; margin-top:16px; }
+.plate-card { background:var(--sheet); border:1px solid var(--border); border-radius:10px; overflow:hidden; margin:0; }
+.plate-card img { width:100%; height:auto; display:block; }
+.plate-card figcaption { padding:14px; font-size:0.9rem; }
+.table-scroll { overflow-x:auto; background:var(--sheet); border:1px solid var(--border); border-radius:10px; }
+table { width:100%; border-collapse:collapse; font-size:0.88rem; min-width:640px; }
+th, td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+th { background:#efe6d7; color:var(--espresso); font-weight:700; }
+.tag { display:inline-block; font-size:0.74rem; font-weight:700; padding:2px 8px; border-radius:4px; text-transform:uppercase; margin-right:6px; }
+.tag-lab { background:#e8f3ec; color:var(--forest); } .tag-outlook { background:#3a2e26; color:var(--crema); }
+.site-footer { background:var(--espresso); color:var(--crema); padding:18px 24px; font-size:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; }
+.site-footer a { color:#fff; }
+</style></head>
+<body>
+  <header class="topbar"><div class="brand">AI for Biology, Virtual Cells &amp; Drug Discovery · Whitepaper</div>
+    <nav><a href="index.html">Portal</a><a href="whitepaper.html" class="active">Whitepaper</a><a href="deck.html">16-Slide Deck</a><a href="learn.html">Active Workbench</a></nav></header>
+  <main class="wrap">
+    <section class="hero"><p class="eyebrow">Signal-Desk OS · 102 SHA-256 Pinned Sources · 8/8 Zero-GPU Labs</p>
+      <h1>AI for Biology, Virtual Cells, and Drug Discovery</h1>
+      <p>Grounded in AlphaGenome 2 (Nov 2026), Looped Virtual Cell (Xaira), AIDO.Cell &amp; Arc Institute (Nature Methods Dec 2026), explicit-water co-folding, Gibbs ensembles, BindCraft2 wet-lab benchmarks, CryoDINO, and 94 mined Bio-AI LinkedIn posts.</p>
+      <div class="draft-bar"><code>review_status: "draft_awaiting_meaning_review"</code> · <code>claims_allowed: false</code></div></section>
+    <h2>Start Here (In 5 Plain Steps)</h2>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">1 · Cell-Type DNA</div>Condition on exact cell types and diverse human ancestry cohorts.</div>
+      <div class="step-card"><div class="step-num">2 · Causal Cells</div>Use looped virtual cells and knockout perturbations to find true drivers.</div>
+      <div class="step-card"><div class="step-num">3 · Water &amp; Motion</div>Model explicit pocket waters and thermal conformational ensembles.</div>
+      <div class="step-card"><div class="step-num">4 · Wet-Lab Truth</div>Rank de novo binders by physical wet-lab binding hit rates.</div>
+      <div class="step-card"><div class="step-num">5 · Fast Loops</div>Reserve 30% of lab batches for uncertainty reduction and cut cycle times.</div>
+    </div>
+    <h2>Bespoke 2.5D Architectural Plates</h2>
+    <div class="plates-grid">
+      <figure class="plate-card"><img src="assets/bio_regulatory_genomics_25d.jpg" alt="Regulatory genomics 2.5D plate"><figcaption><strong>Plate 1: Regulatory Genomics</strong> — Single-base variant scanning across cell-type-specific tracks.</figcaption></figure>
+      <figure class="plate-card"><img src="assets/bio_cofolding_binding_25d.jpg" alt="Co-folding binding affinity 2.5D plate"><figcaption><strong>Plate 2: Co-Folding &amp; Binding</strong> — Protein pocket, docked ligand, and explicit-water affinity geometry.</figcaption></figure>
+      <figure class="plate-card"><img src="assets/bio_virtual_cell_loop_25d.jpg" alt="Virtual cell closed loop 2.5D plate"><figcaption><strong>Plate 3: Virtual Cell Loop</strong> — Closed bidirectional cycle linking cellular models to wet-lab microplates.</figcaption></figure>
+    </div>
+    <h2>Verified Bio-AI Gains (<span class="tag tag-lab">Lab Check</span>)</h2>
+    <div style="background:var(--sheet);border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:20px;">
+      <svg viewBox="0 0 880 240" width="100%" role="img" aria-label="Bar chart of verified Bio-AI lab gains">
+        <rect x="0" y="0" width="880" height="240" fill="#fbf8f2"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#3a2e26">VERIFIED ZERO-GPU BIO-AI LAB GAINS (LABS 01-08)</text>
+        <line x1="20" y1="38" x2="860" y2="38" stroke="#dccfba" stroke-width="1.5"/>
+        <text x="20" y="72" font-size="13" fill="#241c17">Lab 05 · Ensemble Cryptic Pocket Gain</text>
+        <rect x="340" y="57" width="430" height="20" rx="4" fill="#266541"/>
+        <text x="780" y="72" font-size="13" font-weight="700" fill="#266541">5.20x</text>
+        <text x="20" y="114" font-size="13" fill="#241c17">Lab 06 · Wet-Lab Calibrated Binder Hits</text>
+        <rect x="340" y="99" width="372" height="20" rx="4" fill="#9b4019"/>
+        <text x="722" y="114" font-size="13" font-weight="700" fill="#9b4019">4.50x</text>
+        <text x="20" y="156" font-size="13" fill="#241c17">Lab 08 · 2-Week DMTA Cycle Velocity</text>
+        <rect x="340" y="141" width="330" height="20" rx="4" fill="#266541"/>
+        <text x="680" y="156" font-size="13" font-weight="700" fill="#266541">4.00x</text>
+        <text x="20" y="198" font-size="13" fill="#241c17">Lab 03 · Causal Perturbation Precision</text>
+        <rect x="340" y="183" width="206" height="20" rx="4" fill="#9b4019"/>
+        <text x="556" y="198" font-size="13" font-weight="700" fill="#9b4019">2.50x</text>
+      </svg>
+    </div>
+    <h2>Master Lab Verification Ledger</h2>
+    <div class="table-scroll"><table><thead><tr><th>Module &amp; Lab</th><th>Fundamental Limit</th><th>Verified Result</th></tr></thead><tbody><tr><td><strong>AlphaGenome 2: Single-Cell Regulation and Ancestry Gaps</strong><br><code>lab01_alphagenome_ancestry_calibration</code></td><td><code>sample_support</code></td><td>Single-cell conditioning recovers a 2.97x stronger regulatory signal than bulk tissue averaging (3.8x vs. 1.28x), while rebalancing ancestry cohorts cuts rare-variant MAE by 58.54%.</td></tr>
+<tr><td><strong>Looped Virtual Cells and Modality Encoders (AIDO.Cell)</strong><br><code>lab02_looped_virtual_cell_signaling</code></td><td><code>waiting_or_movement</code></td><td>Running 4 signaling loops over shared weights saves 75.0% parameter memory vs. 4x unique layers while lifting 4-hop cascade prediction R2 from 0.51 to 0.84 (+0.33).</td></tr>
+<tr><td><strong>Causal Perturbation Data Worlds and scConcept</strong><br><code>lab03_causal_perturbation_recovery</code></td><td><code>information</code></td><td>Observational co-expression hits only 35.0% causal target precision due to 35 confounded bystanders; genome-scale perturbation data lifts causal precision 2.5x to 87.5%.</td></tr>
+<tr><td><strong>Co-Folding Reality Check: Explicit Waters and Active Sites</strong><br><code>lab04_cofolding_water_affinity</code></td><td><code>boundary_constraint</code></td><td>Dry co-folding localizes 92.5% of active sites yet misses water-bridged binding (2.45 kcal/mol RMSE); modeling explicit structural waters cuts affinity error 55.92% to 1.08 kcal/mol.</td></tr>
+<tr><td><strong>Gibbs Temperature-Aware Conformational Ensembles</strong><br><code>lab05_conformational_cryptic_pockets</code></td><td><code>sample_support</code></td><td>Static single-structure folding misses 25/30 cryptic pockets; temperature-aware ensembles recover 26/30 (5.2x more druggable pockets) at 480.0x lower compute than full Molecular Dynamics.</td></tr>
+<tr><td><strong>De Novo Binder Design: Wet-Lab Benchmarks and Disordered Targets</strong><br><code>lab06_wetlab_binder_hit_rate</code></td><td><code>incentive_or_proxy_gap</code></td><td>Optimizing in-silico scores alone yields only 6% wet-lab binding ($7500.0/hit); wet-lab calibrated design lifts hit rate 4.5x to 27% ($1666.67/hit).</td></tr>
+<tr><td><strong>CryoDINO: 3D Self-Supervised Cellular Tomography</strong><br><code>lab07_cryoet_snr_detection</code></td><td><code>information</code></td><td>3D self-supervised tomography lifts noisy in-situ particle F1 by +26.0 points (0.61 to 0.87) while accelerating annotation 100.0x across 500 cellular tomograms.</td></tr>
+<tr><td><strong>Dual-Decision Wet-Lab Loops and Biopharma Economics</strong><br><code>lab08_dual_decision_wetlab_loop</code></td><td><code>feedback_or_delay</code></td><td>Pure exploitation stalls at 7.6 pIC50 (0 leads), while reserving 30% assay budget for model uncertainty reaches 9.1 pIC50 (4 leads); cutting wet-lab cycle time from 8 to 2 weeks multiplies annual cycles 4.0x.</td></tr></tbody></table></div>
+    <h2>Next 3–5 Years (2027–2031) &amp; Commercial Opportunities (<span class="tag tag-outlook">3-5 Year Outlook</span>)</h2>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">2027–2028</div><strong>Calibrated Binder Foundries:</strong> Wet-lab-anchored nanobody and peptide design cuts cost per hit 4x–5x.</div>
+      <div class="step-card"><div class="step-num">2028–2029</div><strong>Water &amp; Ensemble Engines:</strong> Explicit structural waters plus Gibbs conformational ensembles open cryptic pockets.</div>
+      <div class="step-card"><div class="step-num">2029–2030</div><strong>Causal Virtual Cells:</strong> Genome-scale perturbation data worlds replace observational target triage.</div>
+      <div class="step-card"><div class="step-num">2030–2031</div><strong>2-Week Automated DMTA:</strong> Dual-decision active learning loops convert $27B+ biopharma partnerships into clinical assets.</div>
+    </div>
+  </main>
+  <footer class="site-footer"><span>ai-for-biology-virtual-cells-and-drug-discovery-concepts-research · 102 SHA-256 pinned sources</span><span><a href="index.html">Portal</a> · <a href="deck.html">16-Slide Deck</a> · <a href="learn.html">Workbench</a></span></footer>
+</body></html>

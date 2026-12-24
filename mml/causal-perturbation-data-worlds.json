@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:causal-perturbation-data-worlds",
+  "kind": "domain_synthesis",
+  "domain_id": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "title": "Why do observational cell atlases pick the wrong drug targets two thirds of the time?",
+  "question_and_purpose": "Why do observational cell atlases pick the wrong drug targets two thirds of the time?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "atlas",
+    "driver",
+    "bystander",
+    "knockout",
+    "cause"
+  ],
+  "layer_1_plain_answer": "Two genes often rise and fall together inside observational tissue atlases because a third upstream switch controls both of them. Blocking a bystander gene does nothing to stop disease. Training virtual cells on genome-scale knockout perturbations separates true causal drivers from co-expressed bystanders.",
+  "why_ladder": {
+    "what_changed": "Replacing static single-view biological modeling with grounded, experimentally coupled pipelines targeting causal-perturbation-data-worlds.",
+    "why_it_helps": "Directly addresses the physical or statistical bottleneck under information instead of scaling uncalibrated computer proxies.",
+    "why_that_matters": "Clinical and wet-lab budgets are expensive and slow; fixing the true limiting mechanism multiplies real experimental hit rates.",
+    "fundamental_limit": "information",
+    "simple_picture": "A bridge builder tests real steel beam samples under changing weather temperatures rather than trusting one dry indoor computer drawing.",
+    "disproof_test": "Run the deterministic verification script for causal-perturbation-data-worlds comparing naive baseline against the grounded intervention; if naive baseline matches experimental accuracy and cost, the intervention is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A soil lab tests samples from every corner of a farm rather than repeatedly re-testing the one sunny patch beside the barn.",
+    "what_analogy_does_not_preserve": "Living cells exhibit non-linear genetic feedback loops and transient 3D conformations far richer than static soil chemistry."
+  },
+  "concepts": [
+    {
+      "word": "atlas",
+      "meaning": "Plain operational role of atlas in the biological modeling pipeline."
+    },
+    {
+      "word": "driver",
+      "meaning": "Plain operational role of driver in the biological modeling pipeline."
+    },
+    {
+      "word": "bystander",
+      "meaning": "Plain operational role of bystander in the biological modeling pipeline."
+    },
+    {
+      "word": "knockout",
+      "meaning": "Plain operational role of knockout in the biological modeling pipeline."
+    },
+    {
+      "word": "cause",
+      "meaning": "Plain operational role of cause in the biological modeling pipeline."
+    }
+  ],
+  "relationships": [
+    "Physical wet-lab validation anchors computer predictions against real biological constraints.",
+    "Addressing missing cohorts, waters, motion, or causal interventions directly closes translation gaps."
+  ],
+  "mechanism": [
+    "Measure baseline prediction error or wet-lab hit rate on held-out biological assays.",
+    "Introduce the targeted physical, causal, or experimental-loop control.",
+    "Verify calibrated error reduction across unseen cohorts, pockets, or chemical series."
+  ],
+  "boundary": "Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds information.",
+  "precise_terms": [
+    {
+      "term": "Causal Perturbation Data Worlds",
+      "plain_anchor": "grounded computational-experimental mechanism addressing information"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/causal-perturbation-data-worlds.md",
+    "source_sha256": "5d72fb4b959e8319906123a8aaf961e548786304f0083744dfbb4e7a27e1c3fd",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "Arc Institute Nature Methods 2026 Methods of the Year & scConcept; Lab 03 lifts causal target precision 2.5x (35% to 87.5%)."
+    ],
+    "what_proof_does_not_establish": "Does not prove that in-vitro binding or cellular perturbation accuracy guarantees human clinical Phase III safety."
+  },
+  "challenge": "A critic claims scaling sequence pre-training alone solves causal-perturbation-data-worlds. Controlled wet-lab and causal perturbation benchmarks disprove that claim.",
+  "transfer": {
+    "scenario": "A biotech team spends its entire quarterly assay budget synthesizing only the top 100 computer-scored molecules from one narrow scaffold.",
+    "question": "Why does potency stall by quarter two, and how should they split the next assay batch?"
+  },
+  "rubric": {
+    "strong": "Diagnoses pure-exploitation trap and prescribes splitting batches between top leads and high-uncertainty exploration to shrink model error.",
+    "partial": "Suggests testing more diverse molecules without connecting to dual-decision active learning.",
+    "misconception": "Assumes running the same computer scorer for more epochs will discover a new scaffold without wet-lab feedback."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

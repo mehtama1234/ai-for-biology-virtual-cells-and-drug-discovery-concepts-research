@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:looped-virtual-cells-and-aido-cell",
+  "kind": "domain_synthesis",
+  "domain_id": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "title": "Why do looped virtual cells predict multi-step signaling better without adding parameters?",
+  "question_and_purpose": "Why do looped virtual cells predict multi-step signaling better without adding parameters?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "signal",
+    "hop",
+    "loop",
+    "weight",
+    "state"
+  ],
+  "layer_1_plain_answer": "Biological signals travel across several protein steps inside a living cell before changing gene expression. A single shallow pass misses multi-hop interactions unless you stack four times as many unique weights. Reusing the same layers across four iterative passes captures multi-hop cascades while saving seventy-five percent of weight memory.",
+  "why_ladder": {
+    "what_changed": "Replacing static single-view biological modeling with grounded, experimentally coupled pipelines targeting looped-virtual-cells-and-aido-cell.",
+    "why_it_helps": "Directly addresses the physical or statistical bottleneck under waiting_or_movement instead of scaling uncalibrated computer proxies.",
+    "why_that_matters": "Clinical and wet-lab budgets are expensive and slow; fixing the true limiting mechanism multiplies real experimental hit rates.",
+    "fundamental_limit": "waiting_or_movement",
+    "simple_picture": "A bridge builder tests real steel beam samples under changing weather temperatures rather than trusting one dry indoor computer drawing.",
+    "disproof_test": "Run the deterministic verification script for looped-virtual-cells-and-aido-cell comparing naive baseline against the grounded intervention; if naive baseline matches experimental accuracy and cost, the intervention is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A soil lab tests samples from every corner of a farm rather than repeatedly re-testing the one sunny patch beside the barn.",
+    "what_analogy_does_not_preserve": "Living cells exhibit non-linear genetic feedback loops and transient 3D conformations far richer than static soil chemistry."
+  },
+  "concepts": [
+    {
+      "word": "signal",
+      "meaning": "Plain operational role of signal in the biological modeling pipeline."
+    },
+    {
+      "word": "hop",
+      "meaning": "Plain operational role of hop in the biological modeling pipeline."
+    },
+    {
+      "word": "loop",
+      "meaning": "Plain operational role of loop in the biological modeling pipeline."
+    },
+    {
+      "word": "weight",
+      "meaning": "Plain operational role of weight in the biological modeling pipeline."
+    },
+    {
+      "word": "state",
+      "meaning": "Plain operational role of state in the biological modeling pipeline."
+    }
+  ],
+  "relationships": [
+    "Physical wet-lab validation anchors computer predictions against real biological constraints.",
+    "Addressing missing cohorts, waters, motion, or causal interventions directly closes translation gaps."
+  ],
+  "mechanism": [
+    "Measure baseline prediction error or wet-lab hit rate on held-out biological assays.",
+    "Introduce the targeted physical, causal, or experimental-loop control.",
+    "Verify calibrated error reduction across unseen cohorts, pockets, or chemical series."
+  ],
+  "boundary": "Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds waiting_or_movement.",
+  "precise_terms": [
+    {
+      "term": "Looped Virtual Cells And Aido Cell",
+      "plain_anchor": "grounded computational-experimental mechanism addressing waiting_or_movement"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/looped-virtual-cells-and-aido-cell.md",
+    "source_sha256": "b13e2ce8d67ff907207f8766e8b989cd4ba72e6db368396b18ab1761e845cffe",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "Looped Virtual Cell (Xaira, Dec 2026) & AIDO.Cell (Nature Methods Dec 2026); Lab 02 saves 75% weight memory and lifts 4-hop R2 from 0.51 to 0.84."
+    ],
+    "what_proof_does_not_establish": "Does not prove that in-vitro binding or cellular perturbation accuracy guarantees human clinical Phase III safety."
+  },
+  "challenge": "A critic claims scaling sequence pre-training alone solves looped-virtual-cells-and-aido-cell. Controlled wet-lab and causal perturbation benchmarks disprove that claim.",
+  "transfer": {
+    "scenario": "A biotech team spends its entire quarterly assay budget synthesizing only the top 100 computer-scored molecules from one narrow scaffold.",
+    "question": "Why does potency stall by quarter two, and how should they split the next assay batch?"
+  },
+  "rubric": {
+    "strong": "Diagnoses pure-exploitation trap and prescribes splitting batches between top leads and high-uncertainty exploration to shrink model error.",
+    "partial": "Suggests testing more diverse molecules without connecting to dual-decision active learning.",
+    "misconception": "Assumes running the same computer scorer for more epochs will discover a new scaffold without wet-lab feedback."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

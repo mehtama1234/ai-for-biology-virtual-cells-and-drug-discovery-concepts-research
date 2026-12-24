@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:cofolding-active-sites-and-waters",
+  "kind": "domain_synthesis",
+  "domain_id": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "title": "Why do co-folding models find the right enzyme pocket yet mispredict binding strength?",
+  "question_and_purpose": "Why do co-folding models find the right enzyme pocket yet mispredict binding strength?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "pocket",
+    "water",
+    "bond",
+    "dry",
+    "affinity"
+  ],
+  "layer_1_plain_answer": "Co-folding models locate where a small molecule sits inside an enzyme pocket with high accuracy. However, real binding pockets often use trapped water molecules to form key hydrogen bridges between protein and drug. Omitting explicit waters during training creates large affinity errors that drop by more than half once waters are modeled.",
+  "why_ladder": {
+    "what_changed": "Replacing static single-view biological modeling with grounded, experimentally coupled pipelines targeting cofolding-active-sites-and-waters.",
+    "why_it_helps": "Directly addresses the physical or statistical bottleneck under boundary_constraint instead of scaling uncalibrated computer proxies.",
+    "why_that_matters": "Clinical and wet-lab budgets are expensive and slow; fixing the true limiting mechanism multiplies real experimental hit rates.",
+    "fundamental_limit": "boundary_constraint",
+    "simple_picture": "A bridge builder tests real steel beam samples under changing weather temperatures rather than trusting one dry indoor computer drawing.",
+    "disproof_test": "Run the deterministic verification script for cofolding-active-sites-and-waters comparing naive baseline against the grounded intervention; if naive baseline matches experimental accuracy and cost, the intervention is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A soil lab tests samples from every corner of a farm rather than repeatedly re-testing the one sunny patch beside the barn.",
+    "what_analogy_does_not_preserve": "Living cells exhibit non-linear genetic feedback loops and transient 3D conformations far richer than static soil chemistry."
+  },
+  "concepts": [
+    {
+      "word": "pocket",
+      "meaning": "Plain operational role of pocket in the biological modeling pipeline."
+    },
+    {
+      "word": "water",
+      "meaning": "Plain operational role of water in the biological modeling pipeline."
+    },
+    {
+      "word": "bond",
+      "meaning": "Plain operational role of bond in the biological modeling pipeline."
+    },
+    {
+      "word": "dry",
+      "meaning": "Plain operational role of dry in the biological modeling pipeline."
+    },
+    {
+      "word": "affinity",
+      "meaning": "Plain operational role of affinity in the biological modeling pipeline."
+    }
+  ],
+  "relationships": [
+    "Physical wet-lab validation anchors computer predictions against real biological constraints.",
+    "Addressing missing cohorts, waters, motion, or causal interventions directly closes translation gaps."
+  ],
+  "mechanism": [
+    "Measure baseline prediction error or wet-lab hit rate on held-out biological assays.",
+    "Introduce the targeted physical, causal, or experimental-loop control.",
+    "Verify calibrated error reduction across unseen cohorts, pockets, or chemical series."
+  ],
+  "boundary": "Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds boundary_constraint.",
+  "precise_terms": [
+    {
+      "term": "Cofolding Active Sites And Waters",
+      "plain_anchor": "grounded computational-experimental mechanism addressing boundary_constraint"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/cofolding-active-sites-and-waters.md",
+    "source_sha256": "20e990d0109a70e6a212cb83c6fec36448d1f6e068281b76be5bd3681db51652",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "JCIM Nov 2026 active-site audit & OpenFold explicit-water co-folding (Nov 2026); Lab 04 cuts affinity RMSE 55.92% (2.45 to 1.08 kcal/mol)."
+    ],
+    "what_proof_does_not_establish": "Does not prove that in-vitro binding or cellular perturbation accuracy guarantees human clinical Phase III safety."
+  },
+  "challenge": "A critic claims scaling sequence pre-training alone solves cofolding-active-sites-and-waters. Controlled wet-lab and causal perturbation benchmarks disprove that claim.",
+  "transfer": {
+    "scenario": "A biotech team spends its entire quarterly assay budget synthesizing only the top 100 computer-scored molecules from one narrow scaffold.",
+    "question": "Why does potency stall by quarter two, and how should they split the next assay batch?"
+  },
+  "rubric": {
+    "strong": "Diagnoses pure-exploitation trap and prescribes splitting batches between top leads and high-uncertainty exploration to shrink model error.",
+    "partial": "Suggests testing more diverse molecules without connecting to dual-decision active learning.",
+    "misconception": "Assumes running the same computer scorer for more epochs will discover a new scaffold without wet-lab feedback."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

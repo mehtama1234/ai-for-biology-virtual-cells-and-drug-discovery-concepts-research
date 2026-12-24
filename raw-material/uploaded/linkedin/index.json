@@ -1,0 +1,1940 @@
+{
+  "schema_version": "1.1",
+  "generated_utc": "2026-12-24T04:31:39Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "post_count": 94,
+  "days_detected": [],
+  "signal_triage": {
+    "unique_posts": 94,
+    "primary_anchor_urls": 41,
+    "total_seed_urls": 120,
+    "shortlinks_resolved": 97,
+    "ready_for_course_factory": true
+  },
+  "posts": [
+    {
+      "path": "raw-material/uploaded/linkedin/2025-06-06-recursion-728001753089.md",
+      "filename": "2025-06-06-recursion-728001753089.md",
+      "activity_urn": "urn:li:activity:7336751728001753089",
+      "post_url": "https://www.linkedin.com/posts/recursion-pharmaceuticals_today-were-announcing-an-important-step-activity-7336751728001753089-jVIX",
+      "date_published": "2025-06-06T13:52:02.183Z",
+      "author_name": "Recursion",
+      "author_url": "https://www.linkedin.com/company/recursion-pharmaceuticals",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2367,
+      "sha256": "2c8d774ece7d3180f51433dd3715e05787044a7ea5856d2848f0280e2347b493"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-06-25-google-deepmind-148545409025.md",
+      "filename": "2025-06-25-google-deepmind-148545409025.md",
+      "activity_urn": "urn:li:activity:7343643148545409025",
+      "post_url": "https://www.linkedin.com/posts/googledeepmind_introducing-alphagenome-an-ai-model-to-help-activity-7343643148545409025-Za44",
+      "date_published": "2025-06-25T14:16:04.878Z",
+      "author_name": "Google DeepMind",
+      "author_url": "https://uk.linkedin.com/company/googledeepmind",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://goo.gle/4lnk6RJ"
+      ],
+      "resolved_urls": [
+        "https://goo.gle/4lnk6RJ"
+      ],
+      "bytes": 3532,
+      "sha256": "94f2115d994e374fbb8675bb025f2736d4826d3a659849e8f01f36c85b95d1c8"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-06-26-patrick-hsu-376590651394.md",
+      "filename": "2025-06-26-patrick-hsu-376590651394.md",
+      "activity_urn": "urn:li:activity:7344095376590651394",
+      "post_url": "https://www.linkedin.com/posts/pdhsu_today-arc-institute-is-launching-the-first-activity-7344095376590651394-mZl9",
+      "date_published": "2025-06-26T20:13:04.444Z",
+      "author_name": "Patrick Hsu",
+      "author_url": "https://www.linkedin.com/in/pdhsu",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/git9pjPs",
+        "https://lnkd.in/gmCJ8CV7"
+      ],
+      "resolved_urls": [
+        "https://www.cell.com/cell/fulltext/S0092-8674(25)00675-0",
+        "https://virtualcellchallenge.org/"
+      ],
+      "bytes": 2324,
+      "sha256": "14d1b8a08c4371afc39a00c5a5b8bdb825ce9af0e688341204d666fcbf2bc11d"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-08-10-virginia-savova-ph-d-175551639552.md",
+      "filename": "2025-08-10-virginia-savova-ph-d-175551639552.md",
+      "activity_urn": "urn:li:activity:7360314175551639552",
+      "post_url": "https://www.linkedin.com/posts/vsavova_deep-learning-based-gene-perturbation-effect-activity-7360314175551639552-mjBK",
+      "date_published": "2025-08-10T14:20:47.450Z",
+      "author_name": "Virginia Savova, Ph. D.",
+      "author_url": "https://www.linkedin.com/in/vsavova",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eTtTJsXH"
+      ],
+      "resolved_urls": [
+        "https://doi.org/10.1038/s41592-025-02772-6"
+      ],
+      "bytes": 8090,
+      "sha256": "4bd42e832cb094a0d8779a4a9827aa70c2578ee8471a2387ea89f5fdb236b2ea"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-10-27-regina-barzilay-955174612992.md",
+      "filename": "2025-10-27-regina-barzilay-955174612992.md",
+      "activity_urn": "urn:li:activity:7388555955174612992",
+      "post_url": "https://www.linkedin.com/posts/reginabarzilay_yesterday-we-officially-released-boltzgen-activity-7388555955174612992-bTdp",
+      "date_published": "2025-10-27T12:43:32.410Z",
+      "author_name": "Regina Barzilay",
+      "author_url": "https://www.linkedin.com/in/reginabarzilay",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/e5zKCDsy",
+        "https://lnkd.in/eGNNwZPw",
+        "https://boltz.bio/boltzgen",
+        "https://lnkd.in/eXteVX4c",
+        "https://luma.com/7474iho2",
+        "https://luma.com/l2zgvfwt"
+      ],
+      "resolved_urls": [
+        "https://github.com/HannesStark/boltzgen",
+        "https://boltz.bio/join-slack",
+        "https://boltz.bio/boltzgen",
+        "https://hannes-stark.com/assets/boltzgen.pdf",
+        "https://luma.com/7474iho2",
+        "https://luma.com/l2zgvfwt"
+      ],
+      "bytes": 5924,
+      "sha256": "7adc560c46dd1852a09ab99d475182dd16b159966379147a97a7c071f33e5187"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-11-10-y-combinator-858207682560.md",
+      "filename": "2025-11-10-y-combinator-858207682560.md",
+      "activity_urn": "urn:li:activity:7393678858207682560",
+      "post_url": "https://www.linkedin.com/posts/y-combinator_exonic-is-crowdsourcing-drug-discovery-activity-7393678858207682560-lasY",
+      "date_published": "2025-11-10T16:00:07.677Z",
+      "author_name": "Y Combinator",
+      "author_url": "https://www.linkedin.com/school/y-combinator/",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/g9gREYaH"
+      ],
+      "resolved_urls": [
+        "https://www.ycombinator.com/launches/Onk-exonic-crowdsourcing-drug-discovery"
+      ],
+      "bytes": 2150,
+      "sha256": "f12c4d0e8cb90a738d11a4aeb630dbf430993494b88bc9489a744708c5c60b58"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-03-deniz-kavi-514552778752.md",
+      "filename": "2025-12-03-deniz-kavi-514552778752.md",
+      "activity_urn": "urn:li:activity:7402044514552778752",
+      "post_url": "https://www.linkedin.com/posts/deniz-kavi_rfdiffusion3-now-available-de-novo-protein-activity-7402044514552778752-3JmW",
+      "date_published": "2025-12-03T18:02:15.576Z",
+      "author_name": "Deniz Kavi",
+      "author_url": "https://www.linkedin.com/in/deniz-kavi",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gm-TA6Xg",
+        "https://www.biorxiv.org/content/10.1101/2025.09.18.676967v2",
+        "https://www.tamarind.bio/tools/rfdiffusion3"
+      ],
+      "resolved_urls": [
+        "https://app.tamarind.bio/tools/rfdiffusion3",
+        "https://www.biorxiv.org/content/10.1101/2025.09.18.676967v2",
+        "https://www.tamarind.bio/tools/rfdiffusion3"
+      ],
+      "bytes": 2463,
+      "sha256": "bfb99c225f48aace530c397c187625869f7be5cb9cd5ba30d9b288a098377f07"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-28-pushmeet-kohli-834578165760.md",
+      "filename": "2026-01-28-pushmeet-kohli-834578165760.md",
+      "activity_urn": "urn:li:activity:7422327834578165760",
+      "post_url": "https://www.linkedin.com/posts/pushmeet-kohli-4838994_today-google-deepminds-alphagenome-model-activity-7422327834578165760-uP8l",
+      "date_published": "2026-01-28T17:20:55.929Z",
+      "author_name": "Pushmeet Kohli",
+      "author_url": "https://uk.linkedin.com/in/pushmeet-kohli-4838994",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eQCYhUuU",
+        "https://lnkd.in/e4eeHpqa",
+        "https://lnkd.in/eNTBgH2j",
+        "https://lnkd.in/eYqQUgXV",
+        "https://lnkd.in/evwjbygX",
+        "https://youtu.be/9IWxocGm21U?si=RTlfIFdIYRUT5H7t"
+      ],
+      "resolved_urls": [
+        "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+        "https://www.nature.com/articles/s41586-025-10014-0",
+        "http://github.com/google-deepmind/alphagenome_research",
+        "http://github.com/google-deepmind/alphagenome",
+        "https://youtu.be/V8lhUqKqzUc",
+        "https://youtu.be/9IWxocGm21U?si=RTlfIFdIYRUT5H7t"
+      ],
+      "bytes": 4816,
+      "sha256": "4459613ef9cffe1e9b98ca4f4fe70963309cda94f0230dcac23dd9968f212e91"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-29-asif-razzaq-181654736896.md",
+      "filename": "2026-01-29-asif-razzaq-181654736896.md",
+      "activity_urn": "urn:li:activity:7422550181654736896",
+      "post_url": "https://www.linkedin.com/posts/asifrazzaq_google-deepmind-unveils-alphagenome-a-unified-activity-7422550181654736896-E7qV",
+      "date_published": "2026-01-29T08:04:27.603Z",
+      "author_name": "Asif Razzaq",
+      "author_url": "https://www.linkedin.com/in/asifrazzaq",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gj2asdt9",
+        "https://lnkd.in/gCcW-ZFf",
+        "https://lnkd.in/gTdgJfFJ"
+      ],
+      "resolved_urls": [
+        "https://www.marktechpost.com/2026/01/28/google-deepmind-unveils-alphagenome-a-unified-sequence-to-function-model-using-hybrid-transformers-and-u-nets-to-decode-the-human-genome/",
+        "https://www.nature.com/articles/s41586-025-10014-0",
+        "https://github.com/google-deepmind/alphagenome_research"
+      ],
+      "bytes": 2696,
+      "sha256": "6a0af04930e693833f31e0ba1c7b4cffe0c32413dd61fc42a97c89ebb8056706"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-29-georgia-channing-636338069504.md",
+      "filename": "2026-01-29-georgia-channing-636338069504.md",
+      "activity_urn": "urn:li:activity:7422645636338069504",
+      "post_url": "https://www.linkedin.com/posts/georgia-channing_google-deepmind-just-landed-the-cover-activity-7422645636338069504-RRH0",
+      "date_published": "2026-01-29T14:23:45.761Z",
+      "author_name": "Georgia Channing",
+      "author_url": "https://uk.linkedin.com/in/georgia-channing",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.nature.com/articles/s41586-025-10014-0",
+        "https://huggingface.co/collections/google/alphagenome",
+        "https://www.nytimes.com/2026/01/28/science/alphagenome-ai-deepmind-genetics.html",
+        "https://www.linkedin.com/posts/arby-abood-7964238b_github-aa9gjalphagenome-test-activity-7424403040780161024-lup2?utm_source=share&utm_medium=member_desktop&rcm=ACoAABMbGqIBeGdet6RHfT02oMqibu3vlDJB01w"
+      ],
+      "resolved_urls": [
+        "https://www.nature.com/articles/s41586-025-10014-0",
+        "https://huggingface.co/collections/google/alphagenome",
+        "https://www.nytimes.com/2026/01/28/science/alphagenome-ai-deepmind-genetics.html",
+        "https://www.linkedin.com/posts/arby-abood-7964238b_github-aa9gjalphagenome-test-activity-7424403040780161024-lup2?utm_source=share&utm_medium=member_desktop&rcm=ACoAABMbGqIBeGdet6RHfT02oMqibu3vlDJB01w"
+      ],
+      "bytes": 3293,
+      "sha256": "67f872e122d17303b614d769a541e8ee7c60598d3b866276bd408904ace56a3b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-01-nishantha-ruwan-319777845248.md",
+      "filename": "2026-02-01-nishantha-ruwan-319777845248.md",
+      "activity_urn": "urn:li:activity:7423553319777845248",
+      "post_url": "https://www.linkedin.com/posts/nishantha-ruwan-15b301b2_co-folding-the-future-of-docking-prediction-activity-7423553319777845248-og_N",
+      "date_published": "2026-02-01T02:30:34.371Z",
+      "author_name": "Nishantha Ruwan",
+      "author_url": "https://www.linkedin.com/in/nishantha-ruwan-15b301b2",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/g9zg6wEw"
+      ],
+      "resolved_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2667318525000121"
+      ],
+      "bytes": 2645,
+      "sha256": "92d89d378b12b17c1f75cb3ba463d715146a52562c29562b4a60a48aab87d19c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-18-leo-wan-106024820737.md",
+      "filename": "2026-02-18-leo-wan-106024820737.md",
+      "activity_urn": "urn:li:activity:7429959106024820737",
+      "post_url": "https://www.linkedin.com/posts/leo-wan_defining-a-protein-hotspot-for-de-novo-binder-activity-7429959106024820737-sszY",
+      "date_published": "2026-02-18T18:44:52.816Z",
+      "author_name": "Leo Wan",
+      "author_url": "https://ca.linkedin.com/in/leo-wan",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2081,
+      "sha256": "11c99ddd179943946f1de547e4c13d2ea560a615f05891b00f6258afa1f30c3a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-19-karen-elliot-khar-338617925632.md",
+      "filename": "2026-02-19-karen-elliot-khar-338617925632.md",
+      "activity_urn": "urn:li:activity:7430110338617925632",
+      "post_url": "https://www.linkedin.com/posts/karen-elliot-khar-23652a110_de-novo-design-for-protein-protein-affinity-activity-7430110338617925632-q7xv",
+      "date_published": "2026-02-19T04:45:49.476Z",
+      "author_name": "Karen Elliot Khar",
+      "author_url": "https://www.linkedin.com/in/karen-elliot-khar-23652a110",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gr_i_Hxs"
+      ],
+      "resolved_urls": [
+        "https://biokhar.com/de-novo-design-for-protein-protein-affinity-using-beta-sheet-pairing/"
+      ],
+      "bytes": 1725,
+      "sha256": "ea639a11f6bb0b1e09690ca9537d03b7532072ac303bdffdc8f038fa189706db"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-24-sungsoo-ahn-631843201024.md",
+      "filename": "2026-02-24-sungsoo-ahn-631843201024.md",
+      "activity_urn": "urn:li:activity:7431907631843201024",
+      "post_url": "https://www.linkedin.com/posts/sungsoo-ahn-433292229_we-tested-whether-boltz-can-serve-as-a-good-activity-7431907631843201024-qJRF",
+      "date_published": "2026-02-24T03:47:37.582Z",
+      "author_name": "Sungsoo Ahn",
+      "author_url": "https://kr.linkedin.com/in/sungsoo-ahn-433292229",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1515,
+      "sha256": "7da0fbe242d4dd7e4af2a0396405c221de7906e59c5934df89f279dc8b064476"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-26-evert-homan-769403244544.md",
+      "filename": "2026-02-26-evert-homan-769403244544.md",
+      "activity_urn": "urn:li:activity:7432724769403244544",
+      "post_url": "https://www.linkedin.com/posts/everthoman_assessing-boltz-2-performance-for-the-binding-activity-7432724769403244544-Vf0i",
+      "date_published": "2026-02-26T09:54:38.358Z",
+      "author_name": "Evert Homan",
+      "author_url": "https://se.linkedin.com/in/everthoman",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1699,
+      "sha256": "8da0b65f732e3e91fb3582ebd0d30e323015d67ea78228092809394c465fb649"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-26-natasha-loder-295664353280.md",
+      "filename": "2026-02-26-natasha-loder-295664353280.md",
+      "activity_urn": "urn:li:activity:7432859295664353280",
+      "post_url": "https://www.linkedin.com/posts/natashaloder_in-brief-1-the-lab-with-no-lab-how-ai-activity-7432859295664353280-K4wN",
+      "date_published": "2026-02-26T18:49:11.911Z",
+      "author_name": "Natasha Loder",
+      "author_url": "https://uk.linkedin.com/in/natashaloder",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eB8aU3Sk"
+      ],
+      "resolved_urls": [
+        "https://open.substack.com/pub/overmatter/p/in-brief-1-the-lab-with-no-lab-how"
+      ],
+      "bytes": 1384,
+      "sha256": "52fb62a553efa93f97d1b06e24d67d1c008f24fd8084c702a2d4c17bae71745f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-27-anthony-marchand-phd-385708322816.md",
+      "filename": "2026-02-27-anthony-marchand-phd-385708322816.md",
+      "activity_urn": "urn:li:activity:7433173385708322816",
+      "post_url": "https://www.linkedin.com/posts/anthony-marchand-ch_de-novo-engineering-of-protein-interactions-activity-7433173385708322816-RG0Q",
+      "date_published": "2026-02-27T15:37:16.817Z",
+      "author_name": "Anthony Marchand, PhD",
+      "author_url": "https://ch.linkedin.com/in/anthony-marchand-ch",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#protein"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eFSiA4Pt"
+      ],
+      "resolved_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0959440X26000229"
+      ],
+      "bytes": 1488,
+      "sha256": "005996fd2aa335bccd653a1011cf9c33d0cd538e457f9b7e3229a649c004c4b4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-27-alex-windels-668548087808.md",
+      "filename": "2026-02-27-alex-windels-668548087808.md",
+      "activity_urn": "urn:li:activity:7433176668548087808",
+      "post_url": "https://www.linkedin.com/posts/alexwindels_boltz-2-vs-molecular-docking-activity-7433176668548087808-EN8x",
+      "date_published": "2026-02-27T15:50:19.508Z",
+      "author_name": "Alex Windels",
+      "author_url": "https://be.linkedin.com/in/alexwindels",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eQAyQW8y"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2025.12.09.693161v1.full"
+      ],
+      "bytes": 3084,
+      "sha256": "c38e29b25f55b71a9d5b1786608308a8e149f84f10b46755c0125b5c819bf467"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-27-yi-zhang-811070738432.md",
+      "filename": "2026-02-27-yi-zhang-811070738432.md",
+      "activity_urn": "urn:li:activity:7433226811070738432",
+      "post_url": "https://www.linkedin.com/posts/yi-zhang-79318b127_proteindesign-generativeai-deeplearning-activity-7433226811070738432-YJ0Q",
+      "date_published": "2026-02-27T19:09:34.412Z",
+      "author_name": "Yi Zhang",
+      "author_url": "https://www.linkedin.com/in/yi-zhang-79318b127",
+      "series_day": null,
+      "hashtags": [
+        "#ComputationalBiology",
+        "#DeepLearning",
+        "#GenerativeAI",
+        "#MolecularDynamics",
+        "#ProteinDesign"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/ecpsjWeN",
+        "https://lnkd.in/eMxectiQ"
+      ],
+      "resolved_urls": [
+        "https://doi.org/10.64898/2026.01.23.701298",
+        "https://github.com/SaaaaiDing/PD_NLP"
+      ],
+      "bytes": 1991,
+      "sha256": "29b7cfaddddfdf4e26b7cee3ee26d3aac63e73018871fb8cf2266deb1720dbab"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-01-peter-koo-183248330753.md",
+      "filename": "2026-03-01-peter-koo-183248330753.md",
+      "activity_urn": "urn:li:activity:7433757183248330753",
+      "post_url": "https://www.linkedin.com/posts/p-koo_alphagenome-is-quite-an-advance-for-the-regulatory-activity-7433757183248330753-kC2g",
+      "date_published": "2026-03-01T06:17:04.989Z",
+      "author_name": "Peter Koo",
+      "author_url": "https://www.linkedin.com/in/p-koo",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/erN-66WT",
+        "https://lnkd.in/eb7mW3xH"
+      ],
+      "resolved_urls": [
+        "https://genomicsxai.github.io/blogs/2026-003/",
+        "https://genomicsxai.github.io/blogs/2026-002/"
+      ],
+      "bytes": 2872,
+      "sha256": "1215f3739d1ce4c7b7ed9e0ebcd3a5d95059c23a2d8c12c77413910937d01ef1"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-09-leo-wan-216427307008.md",
+      "filename": "2026-03-09-leo-wan-216427307008.md",
+      "activity_urn": "urn:li:activity:7436842216427307008",
+      "post_url": "https://www.linkedin.com/posts/leo-wan_high-confidence-prediction-scores-from-de-activity-7436842216427307008-peVw",
+      "date_published": "2026-03-09T18:35:54.223Z",
+      "author_name": "Leo Wan",
+      "author_url": "https://ca.linkedin.com/in/leo-wan",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.03.02.709004v1"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.03.02.709004v1"
+      ],
+      "bytes": 3764,
+      "sha256": "6c9698f6a4c9a4f4f7f1547dd901520f31387ec302d7e21c8a8a6ae984230288"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-17-anshul-kundaje-264415539200.md",
+      "filename": "2026-03-17-anshul-kundaje-264415539200.md",
+      "activity_urn": "urn:li:activity:7439715264415539200",
+      "post_url": "https://www.linkedin.com/posts/anshulkundaje_strongly-recommend-folks-be-extremely-skeptical-activity-7439715264415539200-PSC_",
+      "date_published": "2026-03-17T16:52:22.234Z",
+      "author_name": "ANSHUL KUNDAJE",
+      "author_url": "https://www.linkedin.com/in/anshulkundaje",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4690,
+      "sha256": "37127a05e04b9680f576bf45c711950006576112bf245b20cadd6a9e954c3483"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-18-leo-wan-418033160192.md",
+      "filename": "2026-03-18-leo-wan-418033160192.md",
+      "activity_urn": "urn:li:activity:7440084418033160192",
+      "post_url": "https://www.linkedin.com/posts/leo-wan_the-standard-de-novo-binder-design-workflow-activity-7440084418033160192-xK_6",
+      "date_published": "2026-03-18T17:19:15.323Z",
+      "author_name": "Leo Wan",
+      "author_url": "https://ca.linkedin.com/in/leo-wan",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2815,
+      "sha256": "bccd2ebbf82dce664d683a094c0f703bc0024edc5a9210153866ec8b0a6c818d"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-19-f-prime-061470699520.md",
+      "filename": "2026-03-19-f-prime-061470699520.md",
+      "activity_urn": "urn:li:activity:7440414061470699520",
+      "post_url": "https://www.linkedin.com/posts/f-prime-capital-partners_we-are-excited-to-share-that-xaira-therapeutics-activity-7440414061470699520-a306",
+      "date_published": "2026-03-19T15:09:08.441Z",
+      "author_name": "F-Prime",
+      "author_url": "https://www.linkedin.com/company/f-prime-capital-partners",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1665,
+      "sha256": "f9dee78d221a0052eb95b26dc58e12e834b6320cbc9aaff8084d663beeb36131"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-29-roland-dunbrack-833353728000.md",
+      "filename": "2026-03-29-roland-dunbrack-833353728000.md",
+      "activity_urn": "urn:li:activity:7444159833353728000",
+      "post_url": "https://www.linkedin.com/posts/roland-dunbrack-6178206_ive-posted-elsewhere-but-just-in-case-activity-7444159833353728000-6huL",
+      "date_published": "2026-03-29T23:13:30.053Z",
+      "author_name": "Roland Dunbrack",
+      "author_url": "https://www.linkedin.com/in/roland-dunbrack-6178206",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1889,
+      "sha256": "621bdd0aaf634299f585742a4c02cebe1c9adab72bcff301603d857be85159bc"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-11-openprotein-ai-527893942272.md",
+      "filename": "2026-05-11-openprotein-ai-527893942272.md",
+      "activity_urn": "urn:li:activity:7459649527893942272",
+      "post_url": "https://www.linkedin.com/posts/openprotein_protein-design-models-for-de-novo-binder-activity-7459649527893942272-jY1U",
+      "date_published": "2026-05-11T17:04:01.016Z",
+      "author_name": "OpenProtein.AI",
+      "author_url": "https://www.linkedin.com/company/openprotein",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gMmKKCfQ"
+      ],
+      "resolved_urls": [
+        "https://www.openprotein.ai/early-access-form"
+      ],
+      "bytes": 1780,
+      "sha256": "9f6c0277a03c9079fe2278fb984a031b4844200d81089297178a29ba24916a74"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-14-marcos-sotomayor-674063695873.md",
+      "filename": "2026-05-14-marcos-sotomayor-674063695873.md",
+      "activity_urn": "urn:li:activity:7460767674063695873",
+      "post_url": "https://www.linkedin.com/posts/marcos-sotomayor-49a97226a_colin-klaus-phd-a-staff-scientist-in-our-activity-7460767674063695873-w5xF",
+      "date_published": "2026-05-14T19:07:07.834Z",
+      "author_name": "Marcos Sotomayor",
+      "author_url": "https://www.linkedin.com/in/marcos-sotomayor-49a97226a",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gRaw9nW5",
+        "https://lnkd.in/gCQz-Fyg",
+        "https://lnkd.in/g8qTfbp7"
+      ],
+      "resolved_urls": [
+        "https://www.cell.com/biophysj/fulltext/S0006-3495(25)01143-9",
+        "https://www.biorxiv.org/content/10.64898/2026.05.11.724187v1",
+        "https://github.com/Sotomayorlab-UChicago/Public-BayesianSteeredBoltz2"
+      ],
+      "bytes": 2610,
+      "sha256": "f427ba2f1328917b338836ebe1aeb249fd957542d24c0b6e51abd687fc3991af"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-31-ayushman-mallick-956783509505.md",
+      "filename": "2026-05-31-ayushman-mallick-956783509505.md",
+      "activity_urn": "urn:li:activity:7466656956783509505",
+      "post_url": "https://www.linkedin.com/posts/ayushman-mallick-68490922b_chai-boltz-af3-activity-7466656956783509505-RcCK",
+      "date_published": "2026-05-31T01:09:02.258Z",
+      "author_name": "Ayushman Mallick",
+      "author_url": "https://www.linkedin.com/in/ayushman-mallick-68490922b",
+      "series_day": null,
+      "hashtags": [
+        "#AF3",
+        "#AlphaFold",
+        "#Bioinformatics",
+        "#Boltz",
+        "#Chai",
+        "#ComputationalBiology",
+        "#ESMFold2",
+        "#IntrinsicDisorder",
+        "#PlantBiology",
+        "#ProteinStructure",
+        "#StructuralBiology"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4742,
+      "sha256": "695a782f7395c8d93bb889f8ab22dcf9bb46cb756cacc4c24ffae283c7a127ce"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-10-arc-institute-247180189696.md",
+      "filename": "2026-06-10-arc-institute-247180189696.md",
+      "activity_urn": "urn:li:activity:7470513247180189696",
+      "post_url": "https://www.linkedin.com/posts/arc-institute-org_arcs-virtual-cell-initiative-focuses-on-activity-7470513247180189696-W_DI",
+      "date_published": "2026-06-10T16:32:33.535Z",
+      "author_name": "Arc Institute",
+      "author_url": "https://www.linkedin.com/company/arc-institute-org",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1276,
+      "sha256": "c0dc2e7055841ef0bcc6ff0351e6a828f854c03e189dec66ad52128cc0faf9a9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-10-joey-bose-579422007297.md",
+      "filename": "2026-06-10-joey-bose-579422007297.md",
+      "activity_urn": "urn:li:activity:7470550579422007297",
+      "post_url": "https://www.linkedin.com/posts/avishek-joey-bose_proteinligand-cofolding-models-are-getting-activity-7470550579422007297-6FwX",
+      "date_published": "2026-06-10T19:00:54.233Z",
+      "author_name": "Joey Bose",
+      "author_url": "https://ca.linkedin.com/in/avishek-joey-bose",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eiGN7Rqf",
+        "https://lnkd.in/e7W_giP8",
+        "https://lnkd.in/eSUvFcsp"
+      ],
+      "resolved_urls": [
+        "https://genesis.ml/news/genesis-model-distillation",
+        "https://arxiv.org/abs/2606.08375",
+        "https://github.com/genesistherapeutics/decaf"
+      ],
+      "bytes": 1674,
+      "sha256": "b2a6da3d0235b896d10f0afe144bc5b10ac2d01e51b3fd9f8b9069d8fa5eda1f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-16-hannes-st-rk-477986156544.md",
+      "filename": "2026-06-16-hannes-st-rk-477986156544.md",
+      "activity_urn": "urn:li:activity:7472714477986156544",
+      "post_url": "https://www.linkedin.com/posts/hannes-stark_de-novo-binder-design-model-evaluation-activity-7472714477986156544-pxqd",
+      "date_published": "2026-06-16T18:19:27.832Z",
+      "author_name": "Hannes St\u00e4rk",
+      "author_url": "https://www.linkedin.com/in/hannes-stark",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/e7bPuQmV",
+        "https://lnkd.in/epvegh6H"
+      ],
+      "resolved_urls": [
+        "https://boltz.bio/experimental-protocol",
+        "https://boltz.bio/boltzprot1-technical-report.pdf"
+      ],
+      "bytes": 3428,
+      "sha256": "c39312892df23f81bc5d9ad7b503d18a796578eb83151670f1c0f52e94620e52"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-22-fabian-theis-930788098048.md",
+      "filename": "2026-06-22-fabian-theis-930788098048.md",
+      "activity_urn": "urn:li:activity:7474713930788098048",
+      "post_url": "https://www.linkedin.com/posts/fabian-theis-4b4b10173_singlecell-computationalbiology-virtualcell-activity-7474713930788098048-h47H",
+      "date_published": "2026-06-22T06:44:34.549Z",
+      "author_name": "Fabian Theis",
+      "author_url": "https://de.linkedin.com/in/fabian-theis-4b4b10173",
+      "series_day": null,
+      "hashtags": [
+        "#ComputationalBiology",
+        "#SingleCell",
+        "#VirtualCell"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/dd7pcT_p",
+        "https://lnkd.in/deQV8cd5"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.06.15.731445v1",
+        "https://github.com/theislab/ReconEval"
+      ],
+      "bytes": 3762,
+      "sha256": "fd8294b9a058e42ed5d7a196b2c9229df1b041b5b84f9b4b003ea9cba724f12f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-24-alex-wang-195747643392.md",
+      "filename": "2026-06-24-alex-wang-195747643392.md",
+      "activity_urn": "urn:li:activity:7475368195747643392",
+      "post_url": "https://www.linkedin.com/posts/alexwang2911_nvidiapartner-activity-7475368195747643392-AHff",
+      "date_published": "2026-06-24T02:04:23.473Z",
+      "author_name": "Alex Wang",
+      "author_url": "https://au.linkedin.com/in/alexwang2911",
+      "series_day": null,
+      "hashtags": [
+        "#nvidiapartner"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gZJEzVpQ"
+      ],
+      "resolved_urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-launches-bionemo-agent-toolkit-giving-ai-agents-the-tools-to-accelerate-scientific-discovery"
+      ],
+      "bytes": 6244,
+      "sha256": "9fba559f644e3a3497d80c08eb54daa3b4a04b2ba0653f1501d61176b4f1cb69"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-04-boston-protein-design-and-mo-035743604738.md",
+      "filename": "2026-08-04-boston-protein-design-and-mo-035743604738.md",
+      "activity_urn": "urn:li:activity:7490550035743604738",
+      "post_url": "https://www.linkedin.com/posts/bpdmc_de-novo-design-of-small-moleculeinduced-activity-7490550035743604738-32zB",
+      "date_published": "2026-08-04T23:31:36.183Z",
+      "author_name": "Boston Protein Design and Modeling Club",
+      "author_url": "https://www.linkedin.com/company/bpdmc",
+      "series_day": null,
+      "hashtags": [
+        "#RosettaCon"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gkRjKfP5"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.08.03.742366v1"
+      ],
+      "bytes": 2679,
+      "sha256": "0e926343829dbf6d63eb6b54d53c37958efb99a9241d30ffe9a64341f31df6e7"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-18-eric-xing-271857303553.md",
+      "filename": "2026-08-18-eric-xing-271857303553.md",
+      "activity_urn": "urn:li:activity:7495475271857303553",
+      "post_url": "https://www.linkedin.com/posts/eric-xing-b34a0b_aido-cell-join-the-waitlist-for-early-access-activity-7495475271857303553-hrQW",
+      "date_published": "2026-08-18T13:42:43.980Z",
+      "author_name": "Eric Xing",
+      "author_url": "https://www.linkedin.com/in/eric-xing-b34a0b",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2089,
+      "sha256": "b1dba32c1fe9190144a63651823535d2f676bb0ca741158f9c47602bd57ba233"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-19-stephanie-soquet-989607931904.md",
+      "filename": "2026-08-19-stephanie-soquet-989607931904.md",
+      "activity_urn": "urn:li:activity:7495841989607931904",
+      "post_url": "https://www.linkedin.com/posts/stephaniesoquet_autonomous-de-novo-protein-binder-design-activity-7495841989607931904-GSUG",
+      "date_published": "2026-08-19T13:59:56.313Z",
+      "author_name": "Stephanie Soquet",
+      "author_url": "https://fr.linkedin.com/in/stephaniesoquet",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.linkedin.com/posts/stephaniesoquet_datasetsanthropicclaude-protein-binder-design-activity-7495842615834345472-ZIMP?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCSTNsBotaTvC_wsUSJW4I7eztptzGQTiM",
+        "https://lnkd.in/p/etsMTMg7"
+      ],
+      "resolved_urls": [
+        "https://www.linkedin.com/posts/stephaniesoquet_datasetsanthropicclaude-protein-binder-design-activity-7495842615834345472-ZIMP?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCSTNsBotaTvC_wsUSJW4I7eztptzGQTiM",
+        "https://www.linkedin.com/posts/stephaniesoquet_how-claude-is-accelerating-protein-design-share-7495841812184645632-CAzE/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCSTNsBotaTvC_wsUSJW4I7eztptzGQTiM"
+      ],
+      "bytes": 4204,
+      "sha256": "d383f4e1c783a385716a1e1673ee20add85e1ceb9635d1ea02c690a10dcbc17b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-19-anthropic-497984147456.md",
+      "filename": "2026-08-19-anthropic-497984147456.md",
+      "activity_urn": "urn:li:activity:7495850497984147456",
+      "post_url": "https://www.linkedin.com/posts/anthropicresearch_an-important-first-step-in-the-drug-development-activity-7495850497984147456-oK_H",
+      "date_published": "2026-08-19T14:33:44.835Z",
+      "author_name": "Anthropic",
+      "author_url": "https://www.linkedin.com/company/anthropicresearch",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gDf4nyRz",
+        "https://systemsthinkingalliance.org/systems-leadership/",
+        "https://lnkd.in/p/d9EChJVm"
+      ],
+      "resolved_urls": [
+        "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+        "https://systemsthinkingalliance.org/systems-leadership/",
+        "https://www.linkedin.com/feed/update/urn:li:activity:7488651271634219008/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADQu_B4BQoFZqUznYQVKfBuUzMnjFbLLh6M"
+      ],
+      "bytes": 6697,
+      "sha256": "0fa1199317c06477a1534cf05868bc8226f6dcdaa5f2696367994bcd19712d22"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-20-hani-goodarzi-831759065088.md",
+      "filename": "2026-08-20-hani-goodarzi-831759065088.md",
+      "activity_urn": "urn:li:activity:7496259831759065088",
+      "post_url": "https://www.linkedin.com/posts/hgoodarzi_and-we-are-live-this-years-virtual-cell-activity-7496259831759065088-tDNl",
+      "date_published": "2026-08-20T17:40:17.645Z",
+      "author_name": "Hani Goodarzi",
+      "author_url": "https://www.linkedin.com/in/hgoodarzi",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1453,
+      "sha256": "1beabbb2bf6c3610fa9f426c4f54561400ac307e68d5dc627a94b356f53c153c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-21-charlie-kim-206940561409.md",
+      "filename": "2026-08-21-charlie-kim-206940561409.md",
+      "activity_urn": "urn:li:activity:7496605206940561409",
+      "post_url": "https://www.linkedin.com/posts/charlie-kim-8638743_single-cell-foundation-models-benefit-from-activity-7496605206940561409-yt5P",
+      "date_published": "2026-08-21T16:32:41.502Z",
+      "author_name": "Charlie Kim",
+      "author_url": "https://www.linkedin.com/in/charlie-kim-8638743",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gQKrektc"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.08.14.744845v1"
+      ],
+      "bytes": 1709,
+      "sha256": "f4b5c9996d46f03819b50023e302e153cc4c480c9bed94ef8c506b4415084796"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-28-abhinav-adduri-901303726081.md",
+      "filename": "2026-08-28-abhinav-adduri-901303726081.md",
+      "activity_urn": "urn:li:activity:7499126901303726081",
+      "post_url": "https://www.linkedin.com/posts/abhinadduri_we-recently-launched-our-virtual-cell-challenge-activity-7499126901303726081-0Zy7",
+      "date_published": "2026-08-28T15:33:00.291Z",
+      "author_name": "Abhinav Adduri",
+      "author_url": "https://www.linkedin.com/in/abhinadduri",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gmHKqczk",
+        "https://lnkd.in/gSyvvgya",
+        "https://www.biorxiv.org/content/10.64898/2026.07.11.737972v3.full"
+      ],
+      "resolved_urls": [
+        "https://virtualcellchallenge.org/",
+        "https://www.cell.com/cell/fulltext/S0092-8674(26)00931-1",
+        "https://www.biorxiv.org/content/10.64898/2026.07.11.737972v3.full"
+      ],
+      "bytes": 2307,
+      "sha256": "47b64e4f8418d88d7d06a7331a4080823811d34c97ead29cf319244dab54582e"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-01-nelson-ndahiro-phd-199504543744.md",
+      "filename": "2026-09-01-nelson-ndahiro-phd-199504543744.md",
+      "activity_urn": "urn:li:activity:7500592199504543744",
+      "post_url": "https://www.linkedin.com/posts/nelson-ndahiro_field-report-how-i-let-ai-do-some-of-my-activity-7500592199504543744-untl",
+      "date_published": "2026-09-01T16:35:34.601Z",
+      "author_name": "Nelson Ndahiro, PhD",
+      "author_url": "https://www.linkedin.com/in/nelson-ndahiro",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1410,
+      "sha256": "c179c9b0f85548b4c99a71cfb8f2dcf4f40b211a4558a1f0213d6e66f0965a95"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-08-google-deepmind-740273541120.md",
+      "filename": "2026-09-08-google-deepmind-740273541120.md",
+      "activity_urn": "urn:li:activity:7503090740273541120",
+      "post_url": "https://www.linkedin.com/posts/googledeepmind_predicting-how-dna-mutations-could-cause-activity-7503090740273541120-ZTgy",
+      "date_published": "2026-09-08T14:03:53.098Z",
+      "author_name": "Google DeepMind",
+      "author_url": "https://uk.linkedin.com/company/googledeepmind",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://goo.gle/4cS9glh"
+      ],
+      "resolved_urls": [
+        "https://goo.gle/4cS9glh"
+      ],
+      "bytes": 3645,
+      "sha256": "6042bf43ab3ddc1a0b97ddf82e66670a7b2da6f7b672434fb2e21d76112208d1"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-08-pushmeet-kohli-804516311041.md",
+      "filename": "2026-09-08-pushmeet-kohli-804516311041.md",
+      "activity_urn": "urn:li:activity:7503101804516311041",
+      "post_url": "https://www.linkedin.com/posts/pushmeet-kohli-4838994_alphagenome-atlas-molecular-predictions-activity-7503101804516311041-5x1n",
+      "date_published": "2026-09-08T14:47:51.086Z",
+      "author_name": "Pushmeet Kohli",
+      "author_url": "https://uk.linkedin.com/in/pushmeet-kohli-4838994",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/ehhh3Hhj",
+        "https://lnkd.in/eBujddz7"
+      ],
+      "resolved_urls": [
+        "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+        "https://www.linkedin.com/pulse/understanding-life-every-scale-pushmeet-kohli-m2ofe/"
+      ],
+      "bytes": 4395,
+      "sha256": "288d3b2b9efd240f132d87f8860608fc0258e79dfbf1738d921eebf08ef89bca"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-08-google-794805448704.md",
+      "filename": "2026-09-08-google-794805448704.md",
+      "activity_urn": "urn:li:activity:7503117794805448704",
+      "post_url": "https://www.linkedin.com/posts/google_introducing-alphagenome-atlas-from-google-activity-7503117794805448704-tmc5",
+      "date_published": "2026-09-08T15:51:23.393Z",
+      "author_name": "Google",
+      "author_url": "https://www.linkedin.com/company/google",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 5823,
+      "sha256": "1d589e534bc2003a48d7c977218037ed76ed79879169bf0024d535dc7c10a968"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-08-google-ai-681424039938.md",
+      "filename": "2026-09-08-google-ai-681424039938.md",
+      "activity_urn": "urn:li:activity:7503164681424039938",
+      "post_url": "https://www.linkedin.com/posts/googleai_today-were-introducing-alphagenome-atlas-activity-7503164681424039938-DWVO",
+      "date_published": "2026-09-08T18:57:42.025Z",
+      "author_name": "Google AI",
+      "author_url": "https://www.linkedin.com/showcase/googleai/",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://goo.gle/3UFT5RI",
+        "https://goo.gle/3TeOF3P"
+      ],
+      "resolved_urls": [
+        "https://goo.gle/3UFT5RI",
+        "https://goo.gle/3TeOF3P"
+      ],
+      "bytes": 3890,
+      "sha256": "618c93cdddd485987e18e37e475b210b11044870462aed5628c630d1128aab07"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-10-google-deepmind-494651826176.md",
+      "filename": "2026-09-10-google-deepmind-494651826176.md",
+      "activity_urn": "urn:li:activity:7503827494651826176",
+      "post_url": "https://www.linkedin.com/posts/googledeepmind_alphagenome-atlas-case-studies-activity-7503827494651826176-OjFj",
+      "date_published": "2026-09-10T14:51:29.096Z",
+      "author_name": "Google DeepMind",
+      "author_url": "https://uk.linkedin.com/company/googledeepmind",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://goo.gle/4cS9glh"
+      ],
+      "resolved_urls": [
+        "https://goo.gle/4cS9glh"
+      ],
+      "bytes": 3469,
+      "sha256": "269ed5246013ca2c382ed4e8ac11a32552ce57d13b45354bef362f6146343258"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-17-genbio-ai-829221584896.md",
+      "filename": "2026-09-17-genbio-ai-829221584896.md",
+      "activity_urn": "urn:li:activity:7506411829221584896",
+      "post_url": "https://www.linkedin.com/posts/genbioai_co-founders-eric-xing-and-le-song-have-a-activity-7506411829221584896-iGOW",
+      "date_published": "2026-09-17T18:00:42.455Z",
+      "author_name": "GenBio AI",
+      "author_url": "https://www.linkedin.com/company/genbioai",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eE3Pv8Nd",
+        "https://lnkd.in/eG3CGKw7"
+      ],
+      "resolved_urls": [
+        "https://www.cell.com/cell/fulltext/S0092-8674(26)01015-9",
+        "https://genbio.ai/waitlist/"
+      ],
+      "bytes": 2345,
+      "sha256": "ab4a5656bced2b10be87c001dfec84143ecb5f5011260590714dcf87c366e79e"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-17-le-song-695917965314.md",
+      "filename": "2026-09-17-le-song-695917965314.md",
+      "activity_urn": "urn:li:activity:7506449695917965314",
+      "post_url": "https://www.linkedin.com/posts/le-song-03223813_our-paper-on-the-virtual-cell-world-model-activity-7506449695917965314-rSzo",
+      "date_published": "2026-09-17T20:31:10.547Z",
+      "author_name": "Le Song",
+      "author_url": "https://www.linkedin.com/in/le-song-03223813",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/dq-q8EZ2"
+      ],
+      "resolved_urls": [
+        "https://genbio.ai/waitlist/"
+      ],
+      "bytes": 2191,
+      "sha256": "0bdf628120e5257c14f66fc4cc9d34cfae2ca706fa710abef80a97cf008f1967"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-18-nathan-frey-961451606016.md",
+      "filename": "2026-09-18-nathan-frey-961451606016.md",
+      "activity_urn": "urn:li:activity:7506694961451606016",
+      "post_url": "https://www.linkedin.com/posts/ncfrey_we-optimized-over-30-open-source-models-for-activity-7506694961451606016-gcjl",
+      "date_published": "2026-09-18T12:45:46.457Z",
+      "author_name": "Nathan Frey",
+      "author_url": "https://www.linkedin.com/in/ncfrey",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2419,
+      "sha256": "a2c0a06a58f63b9b87042c5a2293d1f44c3f1aff2624a1df888306ffd034e2e5"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-19-kwontae-you-761547309056.md",
+      "filename": "2026-09-19-kwontae-you-761547309056.md",
+      "activity_urn": "urn:li:activity:7507217761547309056",
+      "post_url": "https://www.linkedin.com/posts/kwontae-you-2a088aba_anthropic-is-operating-a-lab-that-conducts-activity-7507217761547309056-fasL",
+      "date_published": "2026-09-19T23:23:11.698Z",
+      "author_name": "KwonTae You",
+      "author_url": "https://www.linkedin.com/in/kwontae-you-2a088aba",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1095,
+      "sha256": "194d506ea403383511b6470fbcbd63bb2c368a673587621ce7bd55a6995fd18a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-20-paras-sharma-904440102912.md",
+      "filename": "2026-09-20-paras-sharma-904440102912.md",
+      "activity_urn": "urn:li:activity:7507289904440102912",
+      "post_url": "https://www.linkedin.com/posts/paras-sharma4838_more-ai-may-require-more-wet-lab-science-activity-7507289904440102912-KNl7",
+      "date_published": "2026-09-20T04:09:51.919Z",
+      "author_name": "Paras Sharma",
+      "author_url": "https://ca.linkedin.com/in/paras-sharma4838",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2087,
+      "sha256": "082863491e7ad955783ced4fdb23348617134e8e3f21e6e56cf6ba966d7fc2ed"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-21-tom-tan-114691518464.md",
+      "filename": "2026-09-21-tom-tan-114691518464.md",
+      "activity_urn": "urn:li:activity:7507634114691518464",
+      "post_url": "https://www.linkedin.com/posts/gtx2_exclusive-anthropic-quietly-sets-up-biology-activity-7507634114691518464-dtvC",
+      "date_published": "2026-09-21T02:57:38.017Z",
+      "author_name": "Tom Tan",
+      "author_url": "https://cn.linkedin.com/in/gtx2",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gRmQmkfi"
+      ],
+      "resolved_urls": [
+        "https://www.reuters.com/world/anthropic-quietly-sets-up-biology-lab-it-ramps-ai-drug-program-2026-09-18"
+      ],
+      "bytes": 2055,
+      "sha256": "fe5639afb46b4733926d79dd7e428c47147f51c2474d929c05b83815d278bab9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-21-martin-pacesa-183025782785.md",
+      "filename": "2026-09-21-martin-pacesa-183025782785.md",
+      "activity_urn": "urn:li:activity:7507739183025782785",
+      "post_url": "https://www.linkedin.com/posts/martin-pacesa-5b6670100_%CA%99%C9%AA%C9%B4%E1%B4%85%E1%B4%84%CA%80%E1%B4%80%EA%9C%B0%E1%B4%9B2-is-out-and-were-not-waiting-activity-7507739183025782785-sXFv",
+      "date_published": "2026-09-21T09:55:08.172Z",
+      "author_name": "Martin Pacesa",
+      "author_url": "https://ch.linkedin.com/in/martin-pacesa-5b6670100",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eFtjTX4t",
+        "https://lnkd.in/eGPerkAZ",
+        "https://lnkd.in/eASyVSDh",
+        "https://lnkd.in/eJXjtkMZ"
+      ],
+      "resolved_urls": [
+        "https://github.com/martinpacesa/BindCraft/blob/bb318045062c37d1debf61f49d49db39c1dc5ea4/notebooks/Multi_BC_Original.ipynb",
+        "https://pacesalab.com/bindcraft",
+        "https://github.com/PacesaLab/BindCraft2",
+        "https://github.com/PacesaLab/BindCraft2/blob/main/docs/design-guide.md"
+      ],
+      "bytes": 4956,
+      "sha256": "39399fa0054dcdc5a14b6969fa363fc5f82c9fff6c7f9b2c9410ee8175e492d7"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-21-deniz-kavi-417971408896.md",
+      "filename": "2026-09-21-deniz-kavi-417971408896.md",
+      "activity_urn": "urn:li:activity:7507740417971408896",
+      "post_url": "https://www.linkedin.com/posts/deniz-kavi_bindcraft2-is-out-de-novo-binder-design-activity-7507740417971408896-otmY",
+      "date_published": "2026-09-21T10:00:02.715Z",
+      "author_name": "Deniz Kavi",
+      "author_url": "https://www.linkedin.com/in/deniz-kavi",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.tamarind.bio/blog",
+        "https://app.tamarind.bio/tools/bindcraft2"
+      ],
+      "resolved_urls": [
+        "https://www.tamarind.bio/blog",
+        "https://app.tamarind.bio/tools/bindcraft2"
+      ],
+      "bytes": 3538,
+      "sha256": "860f41ffd30910bab5dafae15c05817de00e9af5872e06411010ee2ff04c6c16"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-28-pat-walters-598028394496.md",
+      "filename": "2026-09-28-pat-walters-598028394496.md",
+      "activity_urn": "urn:li:activity:7510339598028394496",
+      "post_url": "https://www.linkedin.com/posts/wpwalters_tune-in-what-fine-tuning-openfold3-taught-activity-7510339598028394496-dRcq",
+      "date_published": "2026-09-28T14:08:15.531Z",
+      "author_name": "Pat Walters",
+      "author_url": "https://www.linkedin.com/in/wpwalters",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gNeu9bz7"
+      ],
+      "resolved_urls": [
+        "https://openadmet.ghost.io/tune-in-what-fine-tuning-openfold3-taught-us/"
+      ],
+      "bytes": 3895,
+      "sha256": "e7e594c4d135e48514c23ad47701b83ca4e855f35b55621d26f383513a1ba478"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-30-andrew-white-975214686208.md",
+      "filename": "2026-09-30-andrew-white-975214686208.md",
+      "activity_urn": "urn:li:activity:7511095975214686208",
+      "post_url": "https://www.linkedin.com/posts/andrewdwhite_theres-been-a-lot-of-hand-waving-arguments-activity-7511095975214686208-xx0r",
+      "date_published": "2026-09-30T16:13:49.905Z",
+      "author_name": "Andrew White",
+      "author_url": "https://www.linkedin.com/in/andrewdwhite",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2157,
+      "sha256": "eaadca087cc78c9980fcaf41dfc921bcdafb7761d528a5aba09ae9ab3a96c66f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-01-will-v-885032955904.md",
+      "filename": "2026-10-01-will-v-885032955904.md",
+      "activity_urn": "urn:li:activity:7511468885032955904",
+      "post_url": "https://www.linkedin.com/posts/will-nopsinth_neurips2026-machinelearning-cofolding-activity-7511468885032955904-qP4d",
+      "date_published": "2026-10-01T16:55:38.534Z",
+      "author_name": "Will V.",
+      "author_url": "https://nl.linkedin.com/in/will-nopsinth",
+      "series_day": null,
+      "hashtags": [
+        "#AI4Science",
+        "#AIDrugDiscovery",
+        "#AIxBio",
+        "#Cofolding",
+        "#DrugDiscovery",
+        "#MachineLearning",
+        "#Neurips2026",
+        "#StructuralBiology"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eub6-UWy"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.06.02.728568v1"
+      ],
+      "bytes": 3132,
+      "sha256": "659c933449318cced9f33b0866998d70c9cee2d1ecc73d077b27a3a56fcb7a10"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-09-xaira-therapeutics-143909584897.md",
+      "filename": "2026-10-09-xaira-therapeutics-143909584897.md",
+      "activity_urn": "urn:li:activity:7514130143909584897",
+      "post_url": "https://www.linkedin.com/posts/xaira-therapeutics_making-ai-useful-for-drug-discovery-means-activity-7514130143909584897-Dyqt",
+      "date_published": "2026-10-09T01:10:32.095Z",
+      "author_name": "Xaira Therapeutics",
+      "author_url": "https://www.linkedin.com/company/xaira-therapeutics",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/g2Cpr7nh"
+      ],
+      "resolved_urls": [
+        "https://www.xaira.com/news/de-novo-design-of-progressable-antibodies-to-therapeutic-targets"
+      ],
+      "bytes": 2116,
+      "sha256": "29c5f9e2fd4265fb59cf67abe8419cff327ad44629188cc758bb0328243c4360"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-09-fabian-theis-797351337984.md",
+      "filename": "2026-10-09-fabian-theis-797351337984.md",
+      "activity_urn": "urn:li:activity:7514305797351337984",
+      "post_url": "https://www.linkedin.com/posts/fabian-theis-4b4b10173_inversedesign-virtualcell-singlecell-activity-7514305797351337984-1ymw",
+      "date_published": "2026-10-09T12:48:31.138Z",
+      "author_name": "Fabian Theis",
+      "author_url": "https://de.linkedin.com/in/fabian-theis-4b4b10173",
+      "series_day": null,
+      "hashtags": [
+        "#InverseDesign",
+        "#SingleCell",
+        "#VirtualCell"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/e6xQidDK",
+        "https://lnkd.in/e87EfpNK"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.07.756550v1",
+        "https://github.com/theislab/LabCompass"
+      ],
+      "bytes": 5050,
+      "sha256": "d11ac196741c223dcdbcdc4b6d80b5492598cc7dd4398ee99b8e8315e672c631"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-09-joshua-meier-119972540416.md",
+      "filename": "2026-10-09-joshua-meier-119972540416.md",
+      "activity_urn": "urn:li:activity:7514358119972540416",
+      "post_url": "https://www.linkedin.com/posts/joshua-meier-27a6861a_drug-discovery-is-the-area-where-being-at-activity-7514358119972540416-kiKp",
+      "date_published": "2026-10-09T16:16:25.823Z",
+      "author_name": "Joshua Meier",
+      "author_url": "https://www.linkedin.com/in/joshua-meier-27a6861a",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2370,
+      "sha256": "673cfe626f3946173838b738d59a4bce6e179a7274ec3f06a818e8c12df076a2"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-17-radek-grzeszczuk-042779475970.md",
+      "filename": "2026-10-17-radek-grzeszczuk-042779475970.md",
+      "activity_urn": "urn:li:activity:7517263042779475970",
+      "post_url": "https://www.linkedin.com/posts/radek-grzeszczuk-5971013_substance-ai-labs-sail-automated-wet-lab-activity-7517263042779475970-xohm",
+      "date_published": "2026-10-17T16:39:33.391Z",
+      "author_name": "Radek Grzeszczuk",
+      "author_url": "https://www.linkedin.com/in/radek-grzeszczuk-5971013",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://substance-ai.com",
+        "https://lnkd.in/gh9nuFes"
+      ],
+      "resolved_urls": [
+        "https://substance-ai.com",
+        "https://www.linkedin.com/posts/substance-ai-labs_what-if-lab-documentation-happened-automatically-activity-7517251614445985792-tGSj?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACMhgMBoqDgpKROYZkj8zHcpi9lk6T4-dY"
+      ],
+      "bytes": 1879,
+      "sha256": "8220cc5a0e9aeee90543f0458899f003bcc152c8d258985235763123a29e6d7a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-21-bo-wang-867190673408.md",
+      "filename": "2026-10-21-bo-wang-867190673408.md",
+      "activity_urn": "urn:li:activity:7518660867190673408",
+      "post_url": "https://www.linkedin.com/posts/bo-wang-a6065240_meet-x-scientist-our-step-toward-a-self-improving-activity-7518660867190673408-LDhI",
+      "date_published": "2026-10-21T13:14:00.673Z",
+      "author_name": "Bo Wang",
+      "author_url": "https://ca.linkedin.com/in/bo-wang-a6065240",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gaw7YsGa"
+      ],
+      "resolved_urls": [
+        "https://xaira-web.webflow.io/news/x-scientist-recursive-self-improving-agentic-ai-platform"
+      ],
+      "bytes": 3945,
+      "sha256": "01b00b76cd6a26bdf3171986ba2e70448cba8bdaf8fcb1c217c86691b5bc7445"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-22-sebastian-maurer-stroh-114860625921.md",
+      "filename": "2026-10-22-sebastian-maurer-stroh-114860625921.md",
+      "activity_urn": "urn:li:activity:7519165114860625921",
+      "post_url": "https://www.linkedin.com/posts/sebastian-maurer-stroh-a069a285_if-you-heard-how-alphafold-was-a-leap-forward-activity-7519165114860625921-XKLY",
+      "date_published": "2026-10-22T22:37:42.714Z",
+      "author_name": "Sebastian Maurer-Stroh",
+      "author_url": "https://sg.linkedin.com/in/sebastian-maurer-stroh-a069a285",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://us06web.zoom.us/webinar/register/WN_068POpjXRPeneXwoCbw4Tg"
+      ],
+      "resolved_urls": [
+        "https://us06web.zoom.us/webinar/register/WN_068POpjXRPeneXwoCbw4Tg"
+      ],
+      "bytes": 2023,
+      "sha256": "ca3feb291f9b03be9fa289f9140bd9a96fa2309be2aaaaf3a5f9a59186ffc869"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-06-adrian-yijie-xu-phd-254774751232.md",
+      "filename": "2026-11-06-adrian-yijie-xu-phd-254774751232.md",
+      "activity_urn": "urn:li:activity:7524435254774751232",
+      "post_url": "https://www.linkedin.com/posts/yijiexu_github-silogenamd-cofolding-agent-activity-7524435254774751232-InV_",
+      "date_published": "2026-11-06T11:39:21.983Z",
+      "author_name": "Adrian Yijie Xu, PhD",
+      "author_url": "https://fi.linkedin.com/in/yijiexu",
+      "series_day": null,
+      "hashtags": [
+        "#4",
+        "#AMD",
+        "#AstraZeneca",
+        "#DDCEurope",
+        "#DrugDiscovery",
+        "#LifeScience",
+        "#ML4Molecules",
+        "#NeurIPS",
+        "#TogetherWeAdvance_LIFE"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/dH75FwEP"
+      ],
+      "resolved_urls": [
+        "https://github.com/silogen/AMD-Cofolding-agent"
+      ],
+      "bytes": 3613,
+      "sha256": "84faf0ee3482fb5ad746d90cc8acf53f1dbf5675ba6e82e9b33a53bf23ec32d7"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-06-openai-365786963969.md",
+      "filename": "2026-11-06-openai-365786963969.md",
+      "activity_urn": "urn:li:activity:7524576365786963969",
+      "post_url": "https://www.linkedin.com/posts/openai_measuring-how-ai-agents-handle-everyday-wet-lab-activity-7524576365786963969-w-Mg",
+      "date_published": "2026-11-06T21:00:05.471Z",
+      "author_name": "OpenAI",
+      "author_url": "https://www.linkedin.com/company/openai",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/ed9h_SSK"
+      ],
+      "resolved_urls": [
+        "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/"
+      ],
+      "bytes": 5411,
+      "sha256": "16626b9199b24c280700cb36159ffe8932879cfcf82711dfb5365b044c8941b9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-09-thomas-lemmin-491399933953.md",
+      "filename": "2026-11-09-thomas-lemmin-491399933953.md",
+      "activity_urn": "urn:li:activity:7525582491399933953",
+      "post_url": "https://www.linkedin.com/posts/thomaslemmin_%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%97%B1%F0%9D%97%BC-%F0%9D%97%BD%F0%9D%97%BF%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B6%F0%9D%97%BB-prediction-%F0%9D%97%BA%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%B9%F0%9D%98%80-activity-7525582491399933953-RhMt",
+      "date_published": "2026-11-09T15:38:04.511Z",
+      "author_name": "Thomas Lemmin",
+      "author_url": "https://ch.linkedin.com/in/thomaslemmin",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/dAtGrzfd"
+      ],
+      "resolved_urls": [
+        "https://ibmm-unibe-ch.github.io/frankenmsa_blogpost/"
+      ],
+      "bytes": 3575,
+      "sha256": "f51da13c59df171b011e73036b1a05987b1bf5d81fd0d6400d7fdc9d67ca6ad9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-google-deepmind-479649013760.md",
+      "filename": "2026-11-11-google-deepmind-479649013760.md",
+      "activity_urn": "urn:li:activity:7526298479649013760",
+      "post_url": "https://www.linkedin.com/posts/googledeepmind_alphagenome-2-is-our-next-generation-ai-model-activity-7526298479649013760-86YO",
+      "date_published": "2026-11-11T15:03:09.411Z",
+      "author_name": "Google DeepMind",
+      "author_url": "https://uk.linkedin.com/company/googledeepmind",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://goo.gle/4zajdT9"
+      ],
+      "resolved_urls": [
+        "https://goo.gle/4zajdT9"
+      ],
+      "bytes": 3822,
+      "sha256": "5f11d6d21a6917664cbd557f38d42a5b1433b8592d91c41032b2abf2010644c3"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-john-reid-584179191810.md",
+      "filename": "2026-11-11-john-reid-584179191810.md",
+      "activity_urn": "urn:li:activity:7526298584179191810",
+      "post_url": "https://www.linkedin.com/posts/john-reid-researcher_today-were-sharing-alphagenome-2-from-google-activity-7526298584179191810-uFg3",
+      "date_published": "2026-11-11T15:03:34.333Z",
+      "author_name": "John Reid",
+      "author_url": "https://uk.linkedin.com/in/john-reid-researcher",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eZ_PYQyr",
+        "https://lnkd.in/eJAU4-dJ",
+        "https://lnkd.in/edgKbWxC",
+        "https://lnkd.in/eVAW7yCB"
+      ],
+      "resolved_urls": [
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+        "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+        "https://github.com/google-deepmind/alphagenome",
+        "https://deepmind.google.com/science/alphagenome/downloads"
+      ],
+      "bytes": 4145,
+      "sha256": "53b4381953742f5f13c866479d3ea6753c97807b28eca36369136ce4feff31ac"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-pushmeet-kohli-855848689664.md",
+      "filename": "2026-11-11-pushmeet-kohli-855848689664.md",
+      "activity_urn": "urn:li:activity:7526298855848689664",
+      "post_url": "https://www.linkedin.com/posts/pushmeet-kohli-4838994_alphagenome-2-deciphering-how-cells-read-activity-7526298855848689664-u4wL",
+      "date_published": "2026-11-11T15:04:39.104Z",
+      "author_name": "Pushmeet Kohli",
+      "author_url": "https://uk.linkedin.com/in/pushmeet-kohli-4838994",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/evwJj67N"
+      ],
+      "resolved_urls": [
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+      ],
+      "bytes": 6133,
+      "sha256": "7c46244f5493b8e0837e229230939af6b9a191973d5bff3024aab6cd9ebaa3c8"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-amanda-stafford-phd-597687091202.md",
+      "filename": "2026-11-11-amanda-stafford-phd-597687091202.md",
+      "activity_urn": "urn:li:activity:7526304597687091202",
+      "post_url": "https://www.linkedin.com/posts/amanda-stafford-phd-059325152_alphagenome-activity-7526304597687091202-cIIC",
+      "date_published": "2026-11-11T15:27:28.065Z",
+      "author_name": "Amanda Stafford, PhD",
+      "author_url": "https://uk.linkedin.com/in/amanda-stafford-phd-059325152",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eKzWM-BS",
+        "https://lnkd.in/eZ6b_TPX",
+        "https://lnkd.in/eEBTZ2qY"
+      ],
+      "resolved_urls": [
+        "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "https://deepmind.google/science/alphagenome/"
+      ],
+      "bytes": 4221,
+      "sha256": "ff5c8da3b2fe0b0e4a8079bff00dd02f1d027eb8143ab27e3377db5c3dbe164e"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-genomics-990043799552.md",
+      "filename": "2026-11-11-genomics-990043799552.md",
+      "activity_urn": "urn:li:activity:7526309990043799552",
+      "post_url": "https://www.linkedin.com/posts/genomics-ltd_alphagenome-2-a-step-change-in-predicting-activity-7526309990043799552-8ZiK",
+      "date_published": "2026-11-11T15:48:53.702Z",
+      "author_name": "Genomics",
+      "author_url": "https://uk.linkedin.com/company/genomics-ltd",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AIdrugdiscovery",
+        "#AlphaGenome2",
+        "#DrugDiscovery",
+        "#Genetics",
+        "#Genomics",
+        "#Google",
+        "#Mystra",
+        "#MystraAI"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2260,
+      "sha256": "1798dd864a2695559ac21dd3974decbaae70c1308ead16935c01d2c5e3ba60bc"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-logan-hallee-phd-937834725377.md",
+      "filename": "2026-11-11-logan-hallee-phd-937834725377.md",
+      "activity_urn": "urn:li:activity:7526310937834725377",
+      "post_url": "https://www.linkedin.com/posts/logan-hallee_you-can-now-fold-a-protein-in-a-browser-tab-activity-7526310937834725377-A7xw",
+      "date_published": "2026-11-11T15:52:39.674Z",
+      "author_name": "Logan Hallee, PhD",
+      "author_url": "https://www.linkedin.com/in/logan-hallee",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "http://localfold.org",
+        "https://localfold.org",
+        "https://lnkd.in/evPjP7CH",
+        "https://lnkd.in/gJB5asjY"
+      ],
+      "resolved_urls": [
+        "http://localfold.org",
+        "https://localfold.org",
+        "https://github.com/sokrypton/localfold",
+        "https://huggingface.co/Synthyra/ESMFold2-600"
+      ],
+      "bytes": 3523,
+      "sha256": "30a09abde97c5e89765ea878da1bf6e3fb5beb9bd3ed439a1e2bb3662e214095"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-ray-rui-chen-608128823296.md",
+      "filename": "2026-11-11-ray-rui-chen-608128823296.md",
+      "activity_urn": "urn:li:activity:7526317608128823296",
+      "post_url": "https://www.linkedin.com/posts/rchen10001_ai-drug-discovery-when-is-the-evidence-enough-activity-7526317608128823296-S3aQ",
+      "date_published": "2026-11-11T16:19:09.995Z",
+      "author_name": "Ray (Rui) Chen",
+      "author_url": "https://www.linkedin.com/in/rchen10001",
+      "series_day": null,
+      "hashtags": [
+        "#AIDD",
+        "#DecisionReadyEvidence",
+        "#ScriptingPossibilities",
+        "#ValidationEngine"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2243,
+      "sha256": "b42d8bea23c3b7875ce92067219c38c13192dc482f49f64d60a86dadfd8d8fd1"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-pavol-drot-r-721873739777.md",
+      "filename": "2026-11-11-pavol-drot-r-721873739777.md",
+      "activity_urn": "urn:li:activity:7526350721873739777",
+      "post_url": "https://www.linkedin.com/posts/pavoldrotar_today-we-are-releasing-alphagenome-2-ag2-activity-7526350721873739777-DhFZ",
+      "date_published": "2026-11-11T18:30:44.927Z",
+      "author_name": "Pavol Drot\u00e1r",
+      "author_url": "https://sk.linkedin.com/in/pavoldrotar",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gbetsUf9",
+        "https://lnkd.in/gUNv_pSV",
+        "https://lnkd.in/eZbg5FRE",
+        "https://lnkd.in/gVxCKtQU"
+      ],
+      "resolved_urls": [
+        "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+        "https://github.com/google-deepmind/alphagenome",
+        "https://deepmind.google.com/science/alphagenome/downloads"
+      ],
+      "bytes": 3677,
+      "sha256": "b7d9054508846d7869532e1839601a499a2aa34206ff1d3b0315fcd2d2bcc130"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-elliot-hershberg-298474119169.md",
+      "filename": "2026-11-11-elliot-hershberg-298474119169.md",
+      "activity_urn": "urn:li:activity:7526373298474119169",
+      "post_url": "https://www.linkedin.com/posts/elliot-hershberg_cool-new-result-from-alphagenome-2-paper-activity-7526373298474119169-7P_I",
+      "date_published": "2026-11-11T20:00:27.593Z",
+      "author_name": "Elliot Hershberg",
+      "author_url": "https://www.linkedin.com/in/elliot-hershberg",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1584,
+      "sha256": "966268b1c6071ac5c0db0f8a4e7dfc2f86eb4ebda43519eb021d96121beeb47e"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-13-gerardo-jimenez-sanchez-md-p-812780417024.md",
+      "filename": "2026-11-13-gerardo-jimenez-sanchez-md-p-812780417024.md",
+      "activity_urn": "urn:li:activity:7527129812780417024",
+      "post_url": "https://www.linkedin.com/posts/gerardo-jimenez-sanchez-md-phd-95622829_precisionmedicine-genomicmedicine-ai-activity-7527129812780417024-Oh2J",
+      "date_published": "2026-11-13T22:06:34.675Z",
+      "author_name": "Gerardo Jimenez-Sanchez, MD, PhD",
+      "author_url": "https://www.linkedin.com/in/gerardo-jimenez-sanchez-md-phd-95622829",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AlphaGenome",
+        "#GenomicMedicine",
+        "#HealthEquity",
+        "#LatinAmerica",
+        "#PrecisionMedicine"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gavxScZw"
+      ],
+      "resolved_urls": [
+        "https://youtu.be/ecl2gbQZvPo"
+      ],
+      "bytes": 4782,
+      "sha256": "0b006f40af6165c589960f58823fd30b52fa7c1312a1b1861018693eb7aca3d4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-15-google-deepmind-625914146816.md",
+      "filename": "2026-11-15-google-deepmind-625914146816.md",
+      "activity_urn": "urn:li:activity:7527760625914146816",
+      "post_url": "https://www.linkedin.com/posts/googledeepmind_alphagenome-2-our-next-generation-dna-sequence-activity-7527760625914146816-8VGt",
+      "date_published": "2026-11-15T15:53:12.245Z",
+      "author_name": "Google DeepMind",
+      "author_url": "https://uk.linkedin.com/company/googledeepmind",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://goo.gle/4zajdT9",
+        "https://pmwcintl.com/program/"
+      ],
+      "resolved_urls": [
+        "https://goo.gle/4zajdT9",
+        "https://pmwcintl.com/program/"
+      ],
+      "bytes": 3544,
+      "sha256": "36638a7ce778910dbb1ed66a6df8be9357a46087d5d3a27324d52bc3fa6bcfbb"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-16-10x-genomics-018607972353.md",
+      "filename": "2026-11-16-10x-genomics-018607972353.md",
+      "activity_urn": "urn:li:activity:7528140018607972353",
+      "post_url": "https://www.linkedin.com/posts/10xgenomics_google-deepminds-alphagenome-2-is-a-leap-activity-7528140018607972353-m-Ls",
+      "date_published": "2026-11-16T17:00:46.512Z",
+      "author_name": "10x Genomics",
+      "author_url": "https://www.linkedin.com/company/10xgenomics",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eHsYWFuH"
+      ],
+      "resolved_urls": [
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+      ],
+      "bytes": 1577,
+      "sha256": "62a859a6e8ac931b0b15926345265d19ef87b9f9314674a3c91f3ee82cdc0b4b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-17-ariane-nunes-alves-093599186945.md",
+      "filename": "2026-11-17-ariane-nunes-alves-093599186945.md",
+      "activity_urn": "urn:li:activity:7528421093599186945",
+      "post_url": "https://www.linkedin.com/posts/ariane-nunes-alves-0b5150314_new-paper-from-daniil-lepikhov-and-me-now-activity-7528421093599186945-FGuT",
+      "date_published": "2026-11-17T11:37:40.013Z",
+      "author_name": "Ariane Nunes Alves",
+      "author_url": "https://br.linkedin.com/in/ariane-nunes-alves-0b5150314",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03068/5471438/Co-Folding-Models-Localize-Enzyme-Active-Sites-but"
+      ],
+      "resolved_urls": [
+        "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03068/5471438/Co-Folding-Models-Localize-Enzyme-Active-Sites-but"
+      ],
+      "bytes": 3346,
+      "sha256": "1348416f87eb19f007751819d44adc4c8892cae4751c853068bdff4495b505d5"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-17-persistent-systems-005428543490.md",
+      "filename": "2026-11-17-persistent-systems-005428543490.md",
+      "activity_urn": "urn:li:activity:7528491005428543490",
+      "post_url": "https://www.linkedin.com/posts/persistent-systems_lifesciences-reaimaginingtheworld-activity-7528491005428543490-FvEp",
+      "date_published": "2026-11-17T16:15:28.292Z",
+      "author_name": "Persistent Systems",
+      "author_url": "https://in.linkedin.com/company/persistent-systems",
+      "series_day": null,
+      "hashtags": [
+        "#LifeSciences",
+        "#ReAImaginingTheWorld"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/dGE4hYkr"
+      ],
+      "resolved_urls": [
+        "https://youtu.be/kjxMu1I0uTk"
+      ],
+      "bytes": 2364,
+      "sha256": "60a95ba42a3657b8187016ad3ad9477860c6a307dfa669bd7f2845d530e43e55"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-23-fabian-theis-997437579264.md",
+      "filename": "2026-11-23-fabian-theis-997437579264.md",
+      "activity_urn": "urn:li:activity:7530540997437579264",
+      "post_url": "https://www.linkedin.com/posts/fabian-theis-4b4b10173_singlecell-foundationmodels-peerreview-activity-7530540997437579264-KBmE",
+      "date_published": "2026-11-23T08:01:24.474Z",
+      "author_name": "Fabian Theis",
+      "author_url": "https://de.linkedin.com/in/fabian-theis-4b4b10173",
+      "series_day": null,
+      "hashtags": [
+        "#FoundationModels",
+        "#PeerReview",
+        "#SingleCell"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eJU2KPSu",
+        "https://lnkd.in/dgxEecsc"
+      ],
+      "resolved_urls": [
+        "https://huggingface.co/theislab/scConcept",
+        "https://www.biorxiv.org/content/10.1101/2025.10.14.682419v1"
+      ],
+      "bytes": 2697,
+      "sha256": "70e09c6e76fa21cff9cd9ca2eec1bc5443e482217ce9c4c14f22997f58a84d35"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-24-woody-sherman-824615104512.md",
+      "filename": "2026-11-24-woody-sherman-824615104512.md",
+      "activity_urn": "urn:li:activity:7531053824615104512",
+      "post_url": "https://www.linkedin.com/posts/woodysherman_openfold-physicalai-drugdiscovery-activity-7531053824615104512-SeYQ",
+      "date_published": "2026-11-24T17:59:12.001Z",
+      "author_name": "Woody Sherman",
+      "author_url": "https://www.linkedin.com/in/woodysherman",
+      "series_day": null,
+      "hashtags": [
+        "#DrugDiscovery",
+        "#OpenFold",
+        "#OpenScience",
+        "#PhysicalAI"
+      ],
+      "extracted_urls": [
+        "https://omsf.substack.com/p/bringing-water-into-biomolecular",
+        "https://portal.openfold.io/"
+      ],
+      "resolved_urls": [
+        "https://omsf.substack.com/p/bringing-water-into-biomolecular",
+        "https://portal.openfold.io/"
+      ],
+      "bytes": 7685,
+      "sha256": "816118b3082d7e177b63e2e71ac3d5a9db03a5dce1cf19c3969eaa83e47d7310"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-25-fabian-theis-444610592768.md",
+      "filename": "2026-11-25-fabian-theis-444610592768.md",
+      "activity_urn": "urn:li:activity:7531314444610592768",
+      "post_url": "https://www.linkedin.com/posts/fabian-theis-4b4b10173_virtualcell-ai-singlecell-activity-7531314444610592768-1TWu",
+      "date_published": "2026-11-25T11:14:48.650Z",
+      "author_name": "Fabian Theis",
+      "author_url": "https://de.linkedin.com/in/fabian-theis-4b4b10173",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#SingleCell",
+        "#VirtualCell"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/e8Cvcau2",
+        "https://lnkd.in/e4wSU9kw"
+      ],
+      "resolved_urls": [
+        "https://latent.space/p/controlling-biology-fabian-theis-helmholtz-munich/",
+        "https://www.youtube.com/watch?v=3nAV2s4GYbs"
+      ],
+      "bytes": 2348,
+      "sha256": "0cc61ac6c8170e60736341e517aedf45de3c27341babafaf4f71b260360bb6f8"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-30-bo-wang-616515792896.md",
+      "filename": "2026-11-30-bo-wang-616515792896.md",
+      "activity_urn": "urn:li:activity:7533237616515792896",
+      "post_url": "https://www.linkedin.com/posts/bo-wang-a6065240_can-a-model-learn-enough-from-unlabeled-3d-activity-7533237616515792896-k6g0",
+      "date_published": "2026-11-30T18:36:48.563Z",
+      "author_name": "Bo Wang",
+      "author_url": "https://ca.linkedin.com/in/bo-wang-a6065240",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gScStKJr",
+        "https://cryodino.github.io",
+        "https://lnkd.in/gZNRQV22"
+      ],
+      "resolved_urls": [
+        "http://arxiv.org/abs/2611.35228",
+        "https://cryodino.github.io",
+        "https://github.com/bowang-lab/CryoDINO"
+      ],
+      "bytes": 4088,
+      "sha256": "de48261552c0df0337cf4f22e31d1aaa0d5edf2d016f27b8a35c1c89ba0ac904"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-01-tristan-bepler-508984823808.md",
+      "filename": "2026-12-01-tristan-bepler-508984823808.md",
+      "activity_urn": "urn:li:activity:7533533508984823808",
+      "post_url": "https://www.linkedin.com/posts/tristan-bepler-7a0055201_gibbs-predicting-conformational-ensembles-activity-7533533508984823808-lxBL",
+      "date_published": "2026-12-01T14:12:34.825Z",
+      "author_name": "Tristan Bepler",
+      "author_url": "https://www.linkedin.com/in/tristan-bepler-7a0055201",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/g36uHmJ6",
+        "https://lnkd.in/gF_QKrZg",
+        "https://cortexa.sh/research/brD3J4BQJ65BWaKkXQ00QA"
+      ],
+      "resolved_urls": [
+        "https://www.openprotein.ai/publications/predicting-conformational-ensembles-underlying-function/",
+        "https://www.openprotein.ai/papers/gibbs-preprint.pdf",
+        "https://cortexa.sh/research/brD3J4BQJ65BWaKkXQ00QA"
+      ],
+      "bytes": 4755,
+      "sha256": "59864c74c8e60b08b434950acdf78e00e2e704973f7070f349004b20ec0bf6c4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-04-arc-institute-760814575616.md",
+      "filename": "2026-12-04-arc-institute-760814575616.md",
+      "activity_urn": "urn:li:activity:7534659760814575616",
+      "post_url": "https://www.linkedin.com/posts/arc-institute-org_as-part-of-nature-methods-2026-methods-of-activity-7534659760814575616-2Nih",
+      "date_published": "2026-12-04T16:47:54.186Z",
+      "author_name": "Arc Institute",
+      "author_url": "https://www.linkedin.com/company/arc-institute-org",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gUrJ-VY3"
+      ],
+      "resolved_urls": [
+        "https://www.nature.com/articles/s41592-026-03356-8"
+      ],
+      "bytes": 2537,
+      "sha256": "b0b0fcab0ebc905bf7ace5478b33c664480627874d20c0cc17f777ad27741546"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-08-chai-discovery-449847623680.md",
+      "filename": "2026-12-08-chai-discovery-449847623680.md",
+      "activity_urn": "urn:li:activity:7536079449847623680",
+      "post_url": "https://www.linkedin.com/posts/chaidiscovery_were-partnering-with-gilead-sciences-to-activity-7536079449847623680-PRHq",
+      "date_published": "2026-12-08T14:49:14.428Z",
+      "author_name": "Chai Discovery",
+      "author_url": "https://www.linkedin.com/company/chaidiscovery",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio"
+      ],
+      "resolved_urls": [
+        "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio"
+      ],
+      "bytes": 2673,
+      "sha256": "662bc4f52cd2f18e4cee8928441d851847d718922292ea87ed219cb6d044e90c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-09-magnus-kj-rgaard-866976292866.md",
+      "filename": "2026-12-09-magnus-kj-rgaard-866976292866.md",
+      "activity_urn": "urn:li:activity:7536531866976292866",
+      "post_url": "https://www.linkedin.com/posts/proteinmagnus_can-all-intrinsically-disordered-regions-activity-7536531866976292866-M5j4",
+      "date_published": "2026-12-09T20:46:59.077Z",
+      "author_name": "Magnus Kj\u00e6rgaard",
+      "author_url": "https://dk.linkedin.com/in/proteinmagnus",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/ee8XBgBA"
+      ],
+      "resolved_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.12.07.772011v1"
+      ],
+      "bytes": 3508,
+      "sha256": "63c570b4bb1237fea0a6d0580f1a3df9e498c3163425d9b30d81f4ca2802f58c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-10-joshua-hardy-758347767809.md",
+      "filename": "2026-12-10-joshua-hardy-758347767809.md",
+      "activity_urn": "urn:li:activity:7536652758347767809",
+      "post_url": "https://www.linkedin.com/posts/joshuamarkhardy_partialcraft-bindcraft-binderdesign-activity-7536652758347767809-o_8G",
+      "date_published": "2026-12-10T04:47:21.826Z",
+      "author_name": "Joshua Hardy",
+      "author_url": "https://au.linkedin.com/in/joshuamarkhardy",
+      "series_day": null,
+      "hashtags": [
+        "#BindCraft",
+        "#BinderDesign",
+        "#PartialCraft"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/dGP2StMY",
+        "https://lnkd.in/d9YvaHGm"
+      ],
+      "resolved_urls": [
+        "http://doi.org/10.64898/2026.12.07.771309",
+        "https://github.com/HardyLaboratory/PartialCraft"
+      ],
+      "bytes": 3625,
+      "sha256": "fa163adbe6ee0c5ae9be1c2c749eb9e4773c4478a842f6db0eab9b49607a0786"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-12-adrian-lee-183335989249.md",
+      "filename": "2026-12-12-adrian-lee-183335989249.md",
+      "activity_urn": "urn:li:activity:7537568183335989249",
+      "post_url": "https://www.linkedin.com/posts/adrian-v-lee_anthropic-has-a-wet-lab-and-now-i-am-full-on-activity-7537568183335989249-Lgco",
+      "date_published": "2026-12-12T17:24:56.152Z",
+      "author_name": "Adrian Lee",
+      "author_url": "https://www.linkedin.com/in/adrian-v-lee",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#Biosafety",
+        "#Biotech",
+        "#ResearchTransparency"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gKAfiTmd"
+      ],
+      "resolved_urls": [
+        "https://www.yahoo.com/tech/ai/claude/articles/anthropic-wet-lab-now-am-221222371.html"
+      ],
+      "bytes": 3416,
+      "sha256": "31fc0ce17dce5566d7b37cf82fcc591ab18d5c3c46bfd9f885e6c22f61cc2290"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-14-deniz-kavi-656096722945.md",
+      "filename": "2026-12-14-deniz-kavi-656096722945.md",
+      "activity_urn": "urn:li:activity:7538271656096722945",
+      "post_url": "https://www.linkedin.com/posts/deniz-kavi_bindcraft2-topped-wet-lab-benchmark-for-de-activity-7538271656096722945-mzia",
+      "date_published": "2026-12-14T16:00:17.127Z",
+      "author_name": "Deniz Kavi",
+      "author_url": "https://www.linkedin.com/in/deniz-kavi",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://app.tamarind.bio/benchmarks?b=nanobody",
+        "https://divergencelabs.com/publications/vhh-benchmark.pdf"
+      ],
+      "resolved_urls": [
+        "https://app.tamarind.bio/benchmarks?b=nanobody",
+        "https://divergencelabs.com/publications/vhh-benchmark.pdf"
+      ],
+      "bytes": 3535,
+      "sha256": "5091a04a6e65807f654eaf1af1d7e7392c40ccb33b18eab6f739244abdcd99b7"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-16-eric-xing-145147109376.md",
+      "filename": "2026-12-16-eric-xing-145147109376.md",
+      "activity_urn": "urn:li:activity:7538901145147109376",
+      "post_url": "https://www.linkedin.com/posts/eric-xing-b34a0b_mixture-of-experts-enables-efficient-effective-activity-7538901145147109376-xiY6",
+      "date_published": "2026-12-16T09:41:39.011Z",
+      "author_name": "Eric Xing",
+      "author_url": "https://www.linkedin.com/in/eric-xing-b34a0b",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/dEEJuMsE"
+      ],
+      "resolved_urls": [
+        "https://www.nature.com/articles/s41592-026-03410-5?utm_source=rct_congratemailt&amp;utm_medium=email&amp;utm_campaign=oa_20261215&amp;utm_content=10.1038/s41592-026-03410-5"
+      ],
+      "bytes": 2076,
+      "sha256": "d54055d8292a52b5a2bea167363649d7d6691ac8a7a2c19e7204da46bf5397cc"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-17-oliver-sprague-kelly-993650606081.md",
+      "filename": "2026-12-17-oliver-sprague-kelly-993650606081.md",
+      "activity_urn": "urn:li:activity:7539312993650606081",
+      "post_url": "https://www.linkedin.com/posts/oliver-sprague-kelly-079097272_the-15-largest-biopharma-ai-drug-discovery-activity-7539312993650606081--Nh5",
+      "date_published": "2026-12-17T12:58:11.348Z",
+      "author_name": "Oliver Sprague Kelly",
+      "author_url": "https://uk.linkedin.com/in/oliver-sprague-kelly-079097272",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/p/gW3krmqH"
+      ],
+      "resolved_urls": [
+        "https://www.linkedin.com/posts/robertgodkin_biotech-pharma-clinicaltrials-share-7535731635850362880-Zqnx/?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAABfxQgoB_Ed-RH7j78XSRtWkCuShSkVW1A4&utm_campaign=copy_link"
+      ],
+      "bytes": 6492,
+      "sha256": "1cc2dad05c8aa9912fa8d2b4a96cec8f826b2c5ced32d9d73339df18664edbd4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-17-bo-wang-387040829440.md",
+      "filename": "2026-12-17-bo-wang-387040829440.md",
+      "activity_urn": "urn:li:activity:7539414387040829440",
+      "post_url": "https://www.linkedin.com/posts/bo-wang-a6065240_virtualcell-aiforbiology-drugdiscovery-activity-7539414387040829440-VtwT",
+      "date_published": "2026-12-17T19:41:05.415Z",
+      "author_name": "Bo Wang",
+      "author_url": "https://ca.linkedin.com/in/bo-wang-a6065240",
+      "series_day": null,
+      "hashtags": [
+        "#AIforBiology",
+        "#DrugDiscovery",
+        "#VirtualCell"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gcpj44uY"
+      ],
+      "resolved_urls": [
+        "https://www.xaira.com/news/looped-virtual-cell"
+      ],
+      "bytes": 4096,
+      "sha256": "6e23e09d0b278046a72d312b924ccee7bf3566fd90dac21cc11abffcffbab2b5"
+    }
+  ]
+}

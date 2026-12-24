@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:dual-decision-wetlab-active-learning",
+  "kind": "domain_synthesis",
+  "domain_id": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "title": "Why does testing only the model's top predicted molecules stall drug discovery?",
+  "question_and_purpose": "Why does testing only the model's top predicted molecules stall drug discovery?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "batch",
+    "lead",
+    "unknown",
+    "cycle",
+    "speed"
+  ],
+  "layer_1_plain_answer": "Every wet-lab batch serves two distinct goals: testing top predicted leads and testing uncertain chemical regions so the model learns where it is wrong. Spending one hundred percent of lab slots on top predictions traps search inside one weak chemical family. Reserving thirty percent for uncertainty exploration and cutting lab turnaround multiplies real lead discovery.",
+  "why_ladder": {
+    "what_changed": "Replacing static single-view biological modeling with grounded, experimentally coupled pipelines targeting dual-decision-wetlab-active-learning.",
+    "why_it_helps": "Directly addresses the physical or statistical bottleneck under feedback_or_delay instead of scaling uncalibrated computer proxies.",
+    "why_that_matters": "Clinical and wet-lab budgets are expensive and slow; fixing the true limiting mechanism multiplies real experimental hit rates.",
+    "fundamental_limit": "feedback_or_delay",
+    "simple_picture": "A bridge builder tests real steel beam samples under changing weather temperatures rather than trusting one dry indoor computer drawing.",
+    "disproof_test": "Run the deterministic verification script for dual-decision-wetlab-active-learning comparing naive baseline against the grounded intervention; if naive baseline matches experimental accuracy and cost, the intervention is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A soil lab tests samples from every corner of a farm rather than repeatedly re-testing the one sunny patch beside the barn.",
+    "what_analogy_does_not_preserve": "Living cells exhibit non-linear genetic feedback loops and transient 3D conformations far richer than static soil chemistry."
+  },
+  "concepts": [
+    {
+      "word": "batch",
+      "meaning": "Plain operational role of batch in the biological modeling pipeline."
+    },
+    {
+      "word": "lead",
+      "meaning": "Plain operational role of lead in the biological modeling pipeline."
+    },
+    {
+      "word": "unknown",
+      "meaning": "Plain operational role of unknown in the biological modeling pipeline."
+    },
+    {
+      "word": "cycle",
+      "meaning": "Plain operational role of cycle in the biological modeling pipeline."
+    },
+    {
+      "word": "speed",
+      "meaning": "Plain operational role of speed in the biological modeling pipeline."
+    }
+  ],
+  "relationships": [
+    "Physical wet-lab validation anchors computer predictions against real biological constraints.",
+    "Addressing missing cohorts, waters, motion, or causal interventions directly closes translation gaps."
+  ],
+  "mechanism": [
+    "Measure baseline prediction error or wet-lab hit rate on held-out biological assays.",
+    "Introduce the targeted physical, causal, or experimental-loop control.",
+    "Verify calibrated error reduction across unseen cohorts, pockets, or chemical series."
+  ],
+  "boundary": "Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds feedback_or_delay.",
+  "precise_terms": [
+    {
+      "term": "Dual Decision Wetlab Active Learning",
+      "plain_anchor": "grounded computational-experimental mechanism addressing feedback_or_delay"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/dual-decision-wetlab-active-learning.md",
+    "source_sha256": "efee5e44a9803c7ea5d08dc3ac393ebd90f2073c8c40ff0d31fc3ce398a48430",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "Ray Chen dual-decision framework (Nov 2026) & $27B 2026 AI biopharma deals; Lab 08 escapes 7.6 pIC50 stall to 9.1 pIC50 (4 leads) and 4x annual cycles."
+    ],
+    "what_proof_does_not_establish": "Does not prove that in-vitro binding or cellular perturbation accuracy guarantees human clinical Phase III safety."
+  },
+  "challenge": "A critic claims scaling sequence pre-training alone solves dual-decision-wetlab-active-learning. Controlled wet-lab and causal perturbation benchmarks disprove that claim.",
+  "transfer": {
+    "scenario": "A biotech team spends its entire quarterly assay budget synthesizing only the top 100 computer-scored molecules from one narrow scaffold.",
+    "question": "Why does potency stall by quarter two, and how should they split the next assay batch?"
+  },
+  "rubric": {
+    "strong": "Diagnoses pure-exploitation trap and prescribes splitting batches between top leads and high-uncertainty exploration to shrink model error.",
+    "partial": "Suggests testing more diverse molecules without connecting to dual-decision active learning.",
+    "misconception": "Assumes running the same computer scorer for more epochs will discover a new scaffold without wet-lab feedback."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

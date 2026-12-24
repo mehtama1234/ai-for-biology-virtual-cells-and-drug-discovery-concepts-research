@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.1",
+  "repository": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+  "generated_utc": "2026-12-24T05:27:41Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "counts": {
+    "frontier_source_excerpts": 8,
+    "mined_linkedin_posts": 94,
+    "total_pinned_sources": 102
+  },
+  "frontier_sources": [
+    {
+      "path": "raw-material/frontier-sources/alphagenome-2-cell-type-regulation-and-ancestry-gap-2026.md",
+      "filename": "alphagenome-2-cell-type-regulation-and-ancestry-gap-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1760,
+      "sha256": "a187c26a8b5c628d476e2cd7cc516e27b625e239d3127c08ea153f4a5ad28def"
+    },
+    {
+      "path": "raw-material/frontier-sources/bindcraft2-vhh-wetlab-benchmark-and-disordered-targets-2026.md",
+      "filename": "bindcraft2-vhh-wetlab-benchmark-and-disordered-targets-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1512,
+      "sha256": "f0715aaee6bf9f6f3ce4fc206bbc2cb5412477da640de6f82960baaa4f55fb09"
+    },
+    {
+      "path": "raw-material/frontier-sources/causal-perturbation-data-worlds-and-scconcept-2026.md",
+      "filename": "causal-perturbation-data-worlds-and-scconcept-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1395,
+      "sha256": "a227206f3dd74aba8e4b4966810c1d19140b884110c4afa79a2e3301554cecc6"
+    },
+    {
+      "path": "raw-material/frontier-sources/cofolding-active-sites-and-explicit-waters-2026.md",
+      "filename": "cofolding-active-sites-and-explicit-waters-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1448,
+      "sha256": "5e799e5e64fea6d6157962adf8e7d73df3a93998c1372b2294bb689438f99e13"
+    },
+    {
+      "path": "raw-material/frontier-sources/cryodino-3d-cellular-tomography-2026.md",
+      "filename": "cryodino-3d-cellular-tomography-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1047,
+      "sha256": "42407352a50b0b1c0fd5966811d90b57792c464afc802d4f54f293b97a7671e4"
+    },
+    {
+      "path": "raw-material/frontier-sources/dual-decision-wetlab-loops-and-biopharma-economics-2026.md",
+      "filename": "dual-decision-wetlab-loops-and-biopharma-economics-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1431,
+      "sha256": "86a452cd2d1f31ea77633f0acf775c96be5365f15b53041da51761ca301365b9"
+    },
+    {
+      "path": "raw-material/frontier-sources/gibbs-conformational-ensembles-2026.md",
+      "filename": "gibbs-conformational-ensembles-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1071,
+      "sha256": "ecc89ef383cbfbed9ee00e1e43a50b2f5d49906e30040100a5b1ab97fdee56af"
+    },
+    {
+      "path": "raw-material/frontier-sources/looped-virtual-cells-and-aido-cell-2026.md",
+      "filename": "looped-virtual-cells-and-aido-cell-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1215,
+      "sha256": "511aeaa21b85a6d0251a2eb0f0d1897b9d952bb5444700d7f922e7d6e2712ca9"
+    }
+  ],
+  "linkedin_pack_manifest": "raw-material/uploaded/linkedin/index.json"
+}

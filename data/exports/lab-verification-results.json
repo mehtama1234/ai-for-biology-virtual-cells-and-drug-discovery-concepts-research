@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-24T05:27:42+00:00",
+  "lab_count": 8,
+  "labs": [
+    {
+      "lab_id": "lab01_alphagenome_ancestry_calibration",
+      "topic": "AlphaGenome 2: Single-Cell Regulation and Ancestry Gaps",
+      "fundamental_limit": "sample_support",
+      "metrics": {
+        "bulk_averaged_fold_change": 1.28,
+        "cell_type_specific_fold_change": 3.8,
+        "cell_resolution_signal_multiplier": 2.97,
+        "unsampled_ancestry_mae": 0.41,
+        "diverse_cohort_mae": 0.17,
+        "ancestry_error_reduction_pct": 58.54
+      },
+      "takeaway": "Single-cell conditioning recovers a 2.97x stronger regulatory signal than bulk tissue averaging (3.8x vs. 1.28x), while rebalancing ancestry cohorts cuts rare-variant MAE by 58.54%."
+    },
+    {
+      "lab_id": "lab02_looped_virtual_cell_signaling",
+      "topic": "Looped Virtual Cells and Modality Encoders (AIDO.Cell)",
+      "fundamental_limit": "waiting_or_movement",
+      "metrics": {
+        "unique_4x_depth_params_m": 480.0,
+        "looped_4x_depth_params_m": 120.0,
+        "weight_memory_saved_pct": 75.0,
+        "single_pass_cascade_r2": 0.51,
+        "four_loop_cascade_r2": 0.84,
+        "cascade_r2_lift": 0.33
+      },
+      "takeaway": "Running 4 signaling loops over shared weights saves 75.0% parameter memory vs. 4x unique layers while lifting 4-hop cascade prediction R2 from 0.51 to 0.84 (+0.33)."
+    },
+    {
+      "lab_id": "lab03_causal_perturbation_recovery",
+      "topic": "Causal Perturbation Data Worlds and scConcept",
+      "fundamental_limit": "information",
+      "metrics": {
+        "true_causal_drivers": 15,
+        "confounded_bystanders": 35,
+        "observational_precision_pct": 35.0,
+        "perturbation_causal_precision_pct": 87.5,
+        "causal_precision_multiplier": 2.5
+      },
+      "takeaway": "Observational co-expression hits only 35.0% causal target precision due to 35 confounded bystanders; genome-scale perturbation data lifts causal precision 2.5x to 87.5%."
+    },
+    {
+      "lab_id": "lab04_cofolding_water_affinity",
+      "topic": "Co-Folding Reality Check: Explicit Waters and Active Sites",
+      "fundamental_limit": "boundary_constraint",
+      "metrics": {
+        "active_site_localization_pct": 92.5,
+        "dry_cofolding_affinity_rmse_kcal": 2.45,
+        "explicit_water_affinity_rmse_kcal": 1.08,
+        "affinity_error_reduction_pct": 55.92
+      },
+      "takeaway": "Dry co-folding localizes 92.5% of active sites yet misses water-bridged binding (2.45 kcal/mol RMSE); modeling explicit structural waters cuts affinity error 55.92% to 1.08 kcal/mol."
+    },
+    {
+      "lab_id": "lab05_conformational_cryptic_pockets",
+      "topic": "Gibbs Temperature-Aware Conformational Ensembles",
+      "fundamental_limit": "sample_support",
+      "metrics": {
+        "cryptic_targets_tested": 30,
+        "static_structure_pockets_found": 5,
+        "ensemble_pockets_found": 26,
+        "pocket_discovery_multiplier": 5.2,
+        "md_vs_gibbs_compute_speedup_x": 480.0
+      },
+      "takeaway": "Static single-structure folding misses 25/30 cryptic pockets; temperature-aware ensembles recover 26/30 (5.2x more druggable pockets) at 480.0x lower compute than full Molecular Dynamics."
+    },
+    {
+      "lab_id": "lab06_wetlab_binder_hit_rate",
+      "topic": "De Novo Binder Design: Wet-Lab Benchmarks and Disordered Targets",
+      "fundamental_limit": "incentive_or_proxy_gap",
+      "metrics": {
+        "synthesized_candidates": 100,
+        "insilico_only_wetlab_hits": 6,
+        "wetlab_calibrated_hits": 27,
+        "wetlab_hit_rate_multiplier": 4.5,
+        "cost_per_hit_uncalibrated_usd": 7500.0,
+        "cost_per_hit_calibrated_usd": 1666.67
+      },
+      "takeaway": "Optimizing in-silico scores alone yields only 6% wet-lab binding ($7500.0/hit); wet-lab calibrated design lifts hit rate 4.5x to 27% ($1666.67/hit)."
+    },
+    {
+      "lab_id": "lab07_cryoet_snr_detection",
+      "topic": "CryoDINO: 3D Self-Supervised Cellular Tomography",
+      "fundamental_limit": "information",
+      "metrics": {
+        "tomograms_processed": 500,
+        "template_matching_f1": 0.61,
+        "cryodino_3d_f1": 0.87,
+        "f1_gain_percentage_points": 26.0,
+        "annotation_speedup_x": 100.0
+      },
+      "takeaway": "3D self-supervised tomography lifts noisy in-situ particle F1 by +26.0 points (0.61 to 0.87) while accelerating annotation 100.0x across 500 cellular tomograms."
+    },
+    {
+      "lab_id": "lab08_dual_decision_wetlab_loop",
+      "topic": "Dual-Decision Wet-Lab Loops and Biopharma Economics",
+      "fundamental_limit": "feedback_or_delay",
+      "metrics": {
+        "dmta_rounds": 6,
+        "pure_exploit_peak_pic50": 7.6,
+        "pure_exploit_leads_found": 0,
+        "dual_decision_peak_pic50": 9.1,
+        "dual_decision_leads_found": 4,
+        "annual_cycles_8wk_vs_2wk_multiplier": 4.0
+      },
+      "takeaway": "Pure exploitation stalls at 7.6 pIC50 (0 leads), while reserving 30% assay budget for model uncertainty reaches 9.1 pIC50 (4 leads); cutting wet-lab cycle time from 8 to 2 weeks multiplies annual cycles 4.0x."
+    }
+  ]
+}
