@@ -111,7 +111,7 @@ Full atomistic Molecular Dynamics (MD) can simulate that thermal breathing, but 
 - **Speaker note:** From 5 pockets to 26 pockets out of 30, at 480x lower compute than full MD. Proteins move; static snapshots miss the target.
 
 ## 07 · Calibrating De Novo Binder Design Against Wet-Lab Data Cuts Cost Per Hit Over Four Times
-> Optimizing computer scores alone yielded only 6% wet-lab hits (\$7,500 per hit); calibrating design filters against real assays lifted hit rate 4.5x to 27% (\$1,667 per hit).
+> Optimizing computer scores alone yielded only 6% wet-lab hits ($7,500 per hit); calibrating design filters against real assays lifted hit rate 4.5x to 27% ($1,667 per hit).
 
 - **Why-Question:** Why do ninety-four percent of computer-designed protein binders fail when biologists actually synthesize and test them in the lab?
 
@@ -124,9 +124,9 @@ Calibrating design pipelines directly against real experimental binding readouts
 - **Why it works:** Wet-lab calibration removes proxy blind spots like aggregation and misfolding that pure computer scores miss.
 - **Why it breaks:** Incentive or proxy gap: maximizing uncalibrated structure-confidence scores rewards designs that game the computer metric instead of binding in solution.
 - **How to prove it wrong:** Synthesize 100 candidates from an uncalibrated score-only pipeline versus a wet-lab calibrated pipeline and compare verified hits and cost per hit.
-- **Verified proof:** [Lab Check] `lab06_wetlab_binder_hit_rate` lifted wet-lab hits 4.5x from 6% (\$7,500.00/hit) to 27% (\$1,666.67/hit) across 100 synthesized candidates.
+- **Verified proof:** [Lab Check] `lab06_wetlab_binder_hit_rate` lifted wet-lab hits 4.5x from 6% ($7,500.00/hit) to 27% ($1,666.67/hit) across 100 synthesized candidates.
 - **Takeaway:** Calibrate de novo design scores continuously on real wet-lab binding data so every synthesis dollar buys verified hits.
-- **Speaker note:** \$7,500 per hit down to \$1,667 per hit—and 27% real wet-lab binders instead of 6%. Calibration turns computer demos into real lab economics.
+- **Speaker note:** $7,500 per hit down to $1,667 per hit—and 27% real wet-lab binders instead of 6%. Calibration turns computer demos into real lab economics.
 
 ## 08 · Self-Supervised 3D Cellular Tomography Accelerates In-Situ Structural Discovery 100x
 > Across 500 noisy cellular tomograms, 3D self-supervised representation learning lifted particle detection F1 by +26.0 points (0.61 to 0.87) while speeding annotation 100x.
