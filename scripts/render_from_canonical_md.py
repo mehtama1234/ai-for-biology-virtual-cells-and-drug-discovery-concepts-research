@@ -25,62 +25,61 @@ SLUG = "ai-for-biology-virtual-cells"
 AHA = {
   "eyebrow": "VIRTUAL CELLS, STRUCTURAL BIOLOGY & DRUG DISCOVERY",
   "band_kicker": "FOUR BIOLOGICAL REALITIES THAT SEPARATE REAL DRUGS FROM DEMOS",
-  "band_head": "Dry Static Structures Miss Water Bridges, Moving Pockets, and Cellular Causality",
-  "band_sub": "Why 94% of uncalibrated computer binders fail in water — and how single-cell perturbations, thermal ensembles, and 2-week wet-lab loops change the odds.",
+  "band_head": "Predicting a Static Crystal Shape Is Easy Compared to Causality, Water Physics, and Living Cells",
+  "band_sub": "Why uncalibrated computer-designed binders fail in solution — and how causal perturbations, moving pockets, and fast wet-lab loops change the odds.",
   "tiles": [
     [
-      "35% → 87.5% Precision",
-      "CAUSAL PERTURBATIONS",
-      "Observational gene data confuses 35 bystanders; active knockouts find true drivers."
+      "Correlation Confuses Bystanders With Drivers",
+      "WHY PERTURBATIONS MATTER",
+      "Dozens of genes move together in sick cells; active knockouts separate true disease drivers from harmless bystanders."
     ],
     [
-      "56% Less Affinity Error",
-      "EXPLICIT WATERS",
-      "Dry co-folding finds 92.5% of pockets yet misscores water-bridged binding."
+      "Water Is Never Empty Space",
+      "WHY DRY CO-FOLDING MISSES",
+      "A model can find the right pocket and still misrank drug affinity when it ignores structural water bridges."
     ],
     [
-      "5.2× More Pockets",
-      "MOVING PROTEINS",
-      "Static crystals miss 25/30 cryptic pockets; thermal ensembles find 26/30."
+      "Proteins Breathe and Open Hidden Pockets",
+      "WHY STATIC SNAPSHOTS MISS",
+      "Many druggable sites stay closed in resting crystals and appear only when thermal conformational ensembles flex."
     ],
     [
-      "$7,500 → $1,667/Hit",
-      "WET-LAB CALIBRATION",
-      "Calibrating designs on real assays lifts hit rate 4.5× from 6% to 27%."
+      "Spend Part of Every Round to Learn",
+      "WHY PURE EXPLOITATION STALLS",
+      "Testing only top-predicted molecules traps campaigns locally; reserving assays for uncertainty unlocks real leads."
     ]
   ],
   "flow": [
     [
       "01 · Single-Cell",
-      "3× Clearer Signal",
-      "Cell-type conditioning and diverse cohorts prevent bulk tissue dilution."
+      "Avoid Dilution",
+      "Condition on individual cell types and diverse cohorts so rare regulatory signals stand out."
     ],
     [
-      "02 · Real Physics",
+      "02 · Physical Binding",
       "Waters & Motion",
-      "Model explicit water bridges and thermal ensembles rather than dry poses."
+      "Model explicit solvent bridges and thermal ensembles rather than dry static poses."
     ],
     [
       "03 · Proxy Trap",
-      "6% Wet-Lab Hits",
-      "Maximizing dry computer confidence alone yields sticky non-binders.",
+      "Uncalibrated Scores",
+      "Maximizing raw computer confidence alone produces sticky candidates that fail in water.",
       "dashed"
     ],
     [
-      "04 · Fast Wet Lab",
-      "70/30 Active Loop",
-      "Reserving 30% of 2-week assays for uncertainty finds 4 leads at 9.1 pIC50.",
+      "04 · Active Wet Lab",
+      "Fast Causal Loops",
+      "Pair uncertainty-guided assays with rapid synthesis cycles so physical biology steers the model.",
       "hot"
     ]
   ],
   "iso_labels": [
-    "VIRTUAL DESIGN",
-    "EXPLICIT PHYSICS + ASSAY",
-    "VERIFIED LEAD"
+    "VIRTUAL CANDIDATE",
+    "PHYSICS + WET LAB",
+    "REAL THERAPEUTIC"
   ],
-  "iso_caption": "Why biological AI wins only when paired with explicit solvent physics and fast wet-lab loops"
+  "iso_caption": "Why biological AI succeeds as an experiment planner paired with fast physical assays"
 }
-
 
 def parse_canonical_md(path: Path):
     txt = path.read_text(encoding="utf-8")
