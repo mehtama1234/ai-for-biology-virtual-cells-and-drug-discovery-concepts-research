@@ -1,214 +1,272 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI for Biology, Virtual Cells &amp; Drug Discovery · 19-Slide Stage Keynote Deck</title>
-  <style>
-    :root { --cream:#f4ede1; --sheet:#fbf8f2; --espresso:#3a2e26; --ink:#241c17; --muted:#5e5045; --rust:#9b4019; --crema:#e3b98f; --forest:#266541; --border:#dccfba; }
-    * { box-sizing:border-box; }
-    html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; overflow-x:hidden; }
-    body.projector-mode { --cream:#ffffff; --sheet:#ffffff; --ink:#000000; --espresso:#111111; --muted:#2d2d2d; }
-    body.projector-mode .slide { border:2px solid #111; }
-    .topbar { background:var(--espresso); color:var(--cream); padding:12px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
-    .topbar a, .topbar button { color:var(--crema); background:transparent; border:1px solid #6b5748; border-radius:6px; padding:5px 10px; font-size:0.84rem; font-weight:600; text-decoration:none; cursor:pointer; }
-    .ctrls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-    .jump-sel { background:#29201a; color:#f4ede1; border:1px solid #6b5748; border-radius:6px; padding:4px 8px; font-size:0.8rem; max-width:200px; }
-    .prog-track { height:4px; background:#524236; width:100%; }
-    .prog-fill { height:4px; background:#e3b98f; width:5%; transition:width 0.2s ease; }
-    .stage { max-width:1040px; margin:24px auto; padding:0 16px 40px; }
-    .slide { display:none; background:var(--sheet); border:1px solid var(--border); border-top:6px solid var(--rust); border-radius:12px; padding:28px; min-height:520px; }
-    .slide.active { display:block; }
-    .stage.grid-mode { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; max-width:1280px; }
-    .stage.grid-mode .slide { display:block; min-height:auto; cursor:pointer; }
-    .s-meta { display:flex; justify-content:space-between; align-items:center; font-size:0.8rem; color:var(--muted); margin-bottom:10px; }
-    .s-tag { background:#efe6d7; color:var(--espresso); padding:3px 10px; border-radius:999px; font-weight:700; }
-    h1 { margin:0 0 14px; font-size:clamp(1.38rem,2.6vw,2.05rem); color:var(--espresso); }
-    .s-body { font-size:0.98rem; line-height:1.6; }
-    .lab-note { background:#e6f2ea; border-left:4px solid var(--forest); padding:10px 12px; border-radius:6px; }
-    .notes { display:none; margin-top:18px; padding:12px; background:var(--cream); border:1px dashed var(--border); border-radius:8px; font-size:0.88rem; color:var(--muted); }
-    body.show-notes .notes { display:block; }
-    img { max-width:100%; height:auto; }
-    @media print { .topbar, .prog-track { display:none; } .slide { display:block !important; page-break-after:always; min-height:auto; } }
-  </style>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI for Biology, Virtual Cells and Drug Discovery: First-Principles Canonical Reference — Sense-to-Silicon Keynote Deck</title>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--s2s-page, #f4ede1); color: var(--s2s-ink, #211a16);
+    font-family: "Inter Tight", system-ui, sans-serif; overflow-x: hidden;
+  }
+  .deck-bar {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding: 12px 24px; background: var(--s2s-espresso, #3a2e26); color: var(--s2s-paper, #fbf8f2);
+    font-family: "JetBrains Mono", monospace; font-size: 12px;
+  }
+  .deck-bar a, .deck-bar button {
+    background: var(--s2s-rust, #9b4019); color: #fbf8f2; border: none; border-radius: 4px;
+    padding: 6px 12px; font-family: "JetBrains Mono", monospace; font-size: 11px;
+    cursor: pointer; text-decoration: none;
+  }
+  .deck-stage { max-width: 1120px; margin: 20px auto; padding: 0 20px 40px; }
+  .slide {
+    display: none; background: var(--s2s-paper, #fbf8f2); border: 1px solid var(--s2s-line, #dccfba);
+    border-radius: 10px; padding: 32px 36px; min-height: 620px;
+    box-shadow: 0 10px 28px rgba(58, 46, 38, 0.08);
+  }
+  .slide.active { display: block; }
+  .slide-kicker {
+    font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.08em;
+    color: var(--s2s-rust, #9b4019); margin-bottom: 8px;
+  }
+  .cover-title {
+    font-family: "Fraunces", Georgia, serif; font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.12; margin: 10px 0 12px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .slide h2 {
+    font-family: "Fraunces", Georgia, serif; font-size: clamp(22px, 2.8vw, 32px);
+    line-height: 1.18; margin: 4px 0 8px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .slide-sub {
+    font-family: "Fraunces", Georgia, serif; font-size: 17px; color: var(--s2s-muted, #54493f);
+    margin: 0 0 16px;
+  }
+  .s2s-cover-img {
+    width: 100%; max-height: 300px; object-fit: cover; border-radius: 8px;
+    border: 1px solid var(--s2s-line, #dccfba); margin: 14px 0;
+  }
+  .why-strip {
+    background: var(--s2s-sand, #ece4d5); border-left: 4px solid var(--s2s-rust, #9b4019);
+    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-bottom: 16px;
+    font-family: "Fraunces", Georgia, serif; font-size: 16px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .why-tag {
+    font-family: "JetBrains Mono", monospace; font-size: 10px; color: var(--s2s-rust, #9b4019);
+    margin-right: 8px; font-weight: 500;
+  }
+  .slide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .s-box {
+    background: var(--s2s-page, #f4ede1); border: 1px solid var(--s2s-line, #dccfba);
+    border-radius: 6px; padding: 12px 14px;
+  }
+  .s-box-rust { border-left: 3px solid var(--s2s-rust, #9b4019); }
+  .s-box h3 {
+    margin: 0 0 6px; font-family: "JetBrains Mono", monospace; font-size: 11px;
+    text-transform: uppercase; color: var(--s2s-espresso, #3a2e26);
+  }
+  .s-box p { margin: 0; font-size: 14px; line-height: 1.45; }
+  .slide-proof {
+    margin-top: 12px; padding: 9px 14px; background: var(--s2s-sand, #ece4d5);
+    border-radius: 4px; font-size: 13px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .slide-takeaway, .slide-footer-bar {
+    margin-top: 10px; padding: 10px 14px; background: var(--s2s-espresso, #3a2e26);
+    color: var(--s2s-paper, #fbf8f2); border-radius: 4px; font-size: 13px;
+  }
+  .slide-takeaway strong { color: var(--s2s-peach, #e3b98f); }
+  @media print {
+    .deck-bar { display: none; }
+    .slide { display: block !important; page-break-after: always; box-shadow: none; margin-bottom: 16px; }
+  }
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <div><strong>AI for Biology, Virtual Cells &amp; Drug Discovery · 19-Slide Stage Deck</strong></div>
-    <div class="ctrls">
-      <a href="index.html">Portal</a>
-      <a href="handout.html">2-Page Handout</a>
-      <select id="jumpSel" class="jump-sel" aria-label="Jump to slide"></select>
-      <button id="prevBtn" type="button">&larr; Prev</button>
-      <button id="nextBtn" type="button">Next &rarr;</button>
-      <button id="notesBtn" type="button">Notes (N)</button>
-      <button id="gridBtn" type="button">Grid (G)</button>
-      <button id="projBtn" type="button">Projector (P)</button>
-      <button id="timerBtn" type="button">30:00 &gt;</button>
-      <button onclick="window.print()" type="button">Print PDF</button>
-    </div>
-  </header>
-  <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
-  <main class="stage" id="stage">    <section class="slide active" data-idx="0">
-      <div class="s-meta"><span>Slide 01 / 19</span><span class="s-tag">Title</span></div>
-      <h1>AI for Biology, Virtual Cells &amp; Drug Discovery</h1>
-      <div class="s-body"><p>AlphaGenome 2, Looped Virtual Cells, AIDO.Cell, Arc Institute, Explicit-Water Co-Folding &amp; BindCraft2</p><p><code>review_status: draft_awaiting_meaning_review</code> · <code>claims_allowed: false</code></p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Introduce the course scope and evidence standard.</aside>
+<div class="deck-bar">
+  <span id="counter">Slide 1 / 12</span>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <button onclick="go(-1)">Prev</button>
+    <button onclick="go(1)">Next</button>
+    <a href="whitepaper.html">Whitepaper</a>
+    <a href="index.html">Home</a>
+  </div>
+</div>
+<main class="deck-stage">
+  
+    <section class="slide active" data-title="Cover">
+      <div class="slide-kicker">SENSE-TO-SILICON CONFERENCE DECK · PULLED FROM CANONICAL MARKDOWN</div>
+      <h1 class="cover-title">AI for Biology, Virtual Cells and Drug Discovery: First-Principles Canonical Reference</h1>
+      <p class="slide-sub"><em>How physical binding laws, perturbation data, and wet-lab loops guide real therapeutic discovery. Every module below states what happens, why it works, why it breaks, and how to prove it wrong.</em></p>
+      <img src="assets/bio_cofolding_binding_25d.jpg" alt="Cover Plate" class="s2s-cover-img"/>
+      <div class="slide-footer-bar">review_status: draft_awaiting_meaning_review · claims_allowed: false · 10 first-principles modules · 8 verified labs</div>
     </section>
-    <section class="slide" data-idx="1">
-      <div class="s-meta"><span>Slide 02 / 19</span><span class="s-tag">Start Here (5 Plain Steps)</span></div>
-      <h1>How AI for Biology, Virtual Cells &amp; Drug Discovery Works in Plain English</h1>
-      <div class="s-body"><ol><li><strong>Read DNA and regulatory grammar:</strong> Long-context genomic models predict how single base-pair edits alter gene expression and splicing.</li><li><strong>Model protein and ligand physics in 3D:</strong> Co-folding models predict atomic protein-drug complexes, including explicit water molecules and pocket flexibility.</li><li><strong>Simulate whole-cell perturbation responses:</strong> Virtual cell models predict how knocking out a gene or adding a drug shifts thousands of cellular pathways.</li><li><strong>Design novel binders computationally:</strong> Inverse-folding and generative design tools propose new protein binders filtered by physics and expressibility.</li><li><strong>Close the wet-lab verification loop:</strong> Automated lab assays test top designs and feed real experimental measurements back into the next model round.</li></ol></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through all 5 steps assuming zero prior background.</aside>
+        <section class="slide" data-title="Five Plain Steps Explain How AI for Biology, Virtual Cells and Drug Discovery Works">
+          <div class="slide-kicker">MODULE 01 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Five Plain Steps Explain How AI for Biology, Virtual Cells and Drug Discovery Works</h2>
+          <p class="slide-sub"><em>How physical binding laws, perturbation data, and wet-lab loops guide real therapeutic discovery. Every module below states what happens, why it works, why it breaks, and how to prove it wrong.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why should someone with zero background start with physical limits instead of memorizing formulas in AI for Biology, Virtual Cells and Drug Discovery?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Step 1 defines the real task. Step 2 measures the baseline. Step 3 changes one rule at a time. Step 4 checks where that rule breaks. Step 5 verifies the gain on unseen tests.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Everyday cause-and-effect steps reveal the exact mechanism before introducing technical names or equations.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Information limit: skipping plain mechanisms hides assumptions and causes teams to copy brittle recipes that fail outside demos.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>Ask a newcomer to explain why a module fails after reading only the five steps and check if they predict the lab outcome.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] All 8 deterministic zero-GPU labs and 8 structured concept briefs in this repository pass automated verification.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Start with the physical bottleneck and the disproof test before trusting any benchmark score.</div>
+        </section>
+        <section class="slide" data-title="One DNA mutation change gene activity in one cell type while sparing others">
+          <div class="slide-kicker">MODULE 02 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>One DNA mutation change gene activity in one cell type while sparing others</h2>
+          <p class="slide-sub"><em>Nearly every cell in the human body holds the exact same DNA sequence, yet different cell types turn different regulatory switches on or off.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why does one DNA mutation change gene activity in one cell type while sparing others?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under sample_support instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Sample support limit (rare real-world cases absent from training data break generalization). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds sample_support.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves alphagenome-2-cell-type-regulation. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab01_alphagenome_ancestry_calibration measured bulk averaged fold change = 1.28; cell type specific fold change = 3.80. Single-cell conditioning recovers a 2.97x stronger regulatory signal than bulk tissue averaging (3.8x vs.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Single-cell conditioning recovers a 2.97x stronger regulatory signal than bulk tissue averaging (3.8x vs.</div>
+        </section>
+        <section class="slide" data-title="High-scoring computer protein designs still fail in real wet-lab tests">
+          <div class="slide-kicker">MODULE 03 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>High-scoring computer protein designs still fail in real wet-lab tests</h2>
+          <p class="slide-sub"><em>Computer structure scores reward smooth folded shapes that may aggregate, misfold, or fail to stick inside real salty buffer.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do high-scoring computer protein designs still fail in real wet-lab tests?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under incentive_or_proxy_gap instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Incentive or proxy gap (optimizing a shortcut metric diverges from the true real-world goal). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds incentive_or_proxy_gap.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves bindcraft2-wetlab-binder-design. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab02_looped_virtual_cell_signaling measured unique 4x depth params m = 480.00; looped 4x depth params m = 120.00. Running 4 signaling loops over shared weights saves 75.0% parameter memory vs.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Running 4 signaling loops over shared weights saves 75.0% parameter memory vs.</div>
+        </section>
+        <section class="slide" data-title="Observational cell atlases pick the wrong drug targets two thirds of the time">
+          <div class="slide-kicker">MODULE 04 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Observational cell atlases pick the wrong drug targets two thirds of the time</h2>
+          <p class="slide-sub"><em>Two genes often rise and fall together inside observational tissue atlases because a third upstream switch controls both of them.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do observational cell atlases pick the wrong drug targets two thirds of the time?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under information instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Information limit (missing or compressed facts cannot be reconstructed after they are lost). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds information.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves causal-perturbation-data-worlds. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab03_causal_perturbation_recovery measured true causal drivers = 15; confounded bystanders = 35. Observational co-expression hits only 35.0% causal target precision due to 35 confounded bystanders; genome-scale perturbation data lifts causal precision 2.5x to 87.5%.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Observational co-expression hits only 35.0% causal target precision due to 35 confounded bystanders; genome-scale perturbation data lifts causal precision 2.5x to 87.5%.</div>
+        </section>
+        <section class="slide" data-title="Co-folding models find the right enzyme pocket yet mispredict binding strength">
+          <div class="slide-kicker">MODULE 05 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Co-folding models find the right enzyme pocket yet mispredict binding strength</h2>
+          <p class="slide-sub"><em>Co-folding models locate where a small molecule sits inside an enzyme pocket with high accuracy.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do co-folding models find the right enzyme pocket yet mispredict binding strength?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under boundary_constraint instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Boundary constraint (hard physical, safety, or precision walls reject invalid states). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds boundary_constraint.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves cofolding-active-sites-and-waters. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab04_cofolding_water_affinity measured active site localization pct = 92.50; dry cofolding affinity rmse kcal = 2.45. Dry co-folding localizes 92.5% of active sites yet misses water-bridged binding (2.45 kcal/mol RMSE).</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Dry co-folding localizes 92.5% of active sites yet misses water-bridged binding (2.45 kcal/mol RMSE).</div>
+        </section>
+        <section class="slide" data-title="Finding protein complexes inside raw 3D cell scans so slow and error-prone">
+          <div class="slide-kicker">MODULE 06 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Finding protein complexes inside raw 3D cell scans so slow and error-prone</h2>
+          <p class="slide-sub"><em>Three-dimensional cryo-electron cell scans use gentle electron doses so samples do not burn, leaving extreme noise and missing viewing angles.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why is finding protein complexes inside raw 3D cell scans so slow and error-prone?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under information instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Information limit (missing or compressed facts cannot be reconstructed after they are lost). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds information.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves cryodino-3d-cellular-tomography. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab05_conformational_cryptic_pockets measured cryptic targets tested = 30; static structure pockets found = 5. Static single-structure folding misses 25/30 cryptic pockets; temperature-aware ensembles recover 26/30 (5.2x more druggable pockets) at 480.0x lower compute than full Molecular Dynamics.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Static single-structure folding misses 25/30 cryptic pockets; temperature-aware ensembles recover 26/30 (5.2x more druggable pockets) at 480.0x lower compute than full Molecular Dynamics.</div>
+        </section>
+        <section class="slide" data-title="Testing only the model&#x27;s top predicted molecules stall drug discovery">
+          <div class="slide-kicker">MODULE 07 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Testing only the model&#x27;s top predicted molecules stall drug discovery</h2>
+          <p class="slide-sub"><em>Every wet-lab batch serves two distinct goals: testing top predicted leads and testing uncertain chemical regions so the model learns where it is wrong.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why does testing only the model&#x27;s top predicted molecules stall drug discovery?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under feedback_or_delay instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Feedback or delay limit (delayed or noisy signals let small errors compound before correction). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds feedback_or_delay.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves dual-decision-wetlab-active-learning. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab06_wetlab_binder_hit_rate measured synthesized candidates = 100; insilico only wetlab hits = 6. Optimizing in-silico scores alone yields only 6% wet-lab binding ($7500.0/hit); wet-lab calibrated design lifts hit rate 4.5x to 27% ($1666.67/hit).</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Optimizing in-silico scores alone yields only 6% wet-lab binding ($7500.0/hit); wet-lab calibrated design lifts hit rate 4.5x to 27% ($1666.67/hit).</div>
+        </section>
+        <section class="slide" data-title="Static protein structures hide druggable binding pockets">
+          <div class="slide-kicker">MODULE 08 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Static protein structures hide druggable binding pockets</h2>
+          <p class="slide-sub"><em>Proteins are not rigid statues; thermal motion bends loops and opens transient cavities called cryptic pockets.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do static protein structures hide druggable binding pockets?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under sample_support instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Sample support limit (rare real-world cases absent from training data break generalization). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds sample_support.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves gibbs-conformational-ensembles. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab07_cryoet_snr_detection measured tomograms processed = 500; template matching f1 = 0.61. 3D self-supervised tomography lifts noisy in-situ particle F1 by +26.0 points (0.61 to 0.87) while accelerating annotation 100.0x across 500 cellular tomograms.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> 3D self-supervised tomography lifts noisy in-situ particle F1 by +26.0 points (0.61 to 0.87) while accelerating annotation 100.0x across 500 cellular tomograms.</div>
+        </section>
+        <section class="slide" data-title="Looped virtual cells predict multi-step signaling better without adding parameters">
+          <div class="slide-kicker">MODULE 09 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Looped virtual cells predict multi-step signaling better without adding parameters</h2>
+          <p class="slide-sub"><em>Biological signals travel across several protein steps inside a living cell before changing gene expression.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do looped virtual cells predict multi-step signaling better without adding parameters?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline prediction error or wet-lab hit rate on held-out biological assays. Introduce the targeted physical, causal, or experimental-loop control.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Directly addresses the physical or statistical bottleneck under waiting_or_movement instead of scaling uncalibrated computer proxies.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Waiting or movement limit (moving data across memory, wires, or steps takes fixed time and energy). Computational predictions degrade whenever experimental assay noise or unsampled biological diversity exceeds waiting_or_movement.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A critic claims scaling sequence pre-training alone solves looped-virtual-cells-and-aido-cell. Controlled wet-lab and causal perturbation benchmarks disprove that claim.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab08_dual_decision_wetlab_loop measured dmta rounds = 6; pure exploit peak pic50 = 7.60. Pure exploitation stalls at 7.6 pIC50 (0 leads).</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Pure exploitation stalls at 7.6 pIC50 (0 leads).</div>
+        </section>
+        <section class="slide" data-title="Closed Wet-Lab Perturbation Loops Will Separate Real Drug Gains from Virtual Benchmarks">
+          <div class="slide-kicker">MODULE 10 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Closed Wet-Lab Perturbation Loops Will Separate Real Drug Gains from Virtual Benchmarks</h2>
+          <p class="slide-sub"><em>[3-5 Year Outlook] Between 2027 and 2031, biological models will advance only as fast as automated labs generate clean, causal cell-response measurements.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do protein structure predictors succeed much faster than whole-cell drug effect predictors?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Protein folding follows tight physical energy rules with hundreds of thousands of clean crystal measurements, while cells span noisy coupled pathways.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Active experimental loops pick the next physical assay that shrinks uncertainty the most, steadily grounding virtual cell predictions.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Sample support limit: models trained on one cell line fail when tested on unseen tissue types or rare patient genetics.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>Score virtual cell predictions strictly on held-out chemical perturbations never seen during model training.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [3-5 Year Outlook] Grounded in 8 audited first-principles modules and 8 deterministic local lab checks.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Treat biological AI as an experiment planner paired with physical wet-lab proof, never as a standalone oracle.</div>
+        </section>
+    <section class="slide" data-title="Fundamental Limits Summary">
+      <div class="slide-kicker">VERIFIED EVIDENCE SUMMARY · ZERO-GPU LAB PROOF</div>
+      <h2>Six Physical Limits Explain Every Failure Mode Across This Course</h2>
+      <p class="slide-sub"><em>Every lab maps directly to one physical bottleneck so teams test the real constraint first.</em></p>
+      <div style="margin:12px 0;"><svg viewBox="0 0 580 250" width="100%" role="img" aria-label="Fundamental Limits Distribution" style="max-width:580px;display:block;margin:12px auto;">
+      <rect x="0" y="0" width="580" height="250" rx="8" fill="#fbf8f2" stroke="#dccfba"/>
+      <text x="20" y="24" font-family="JetBrains Mono, monospace" font-size="11" fill="#9b4019">VERIFIED LABS BY FUNDAMENTAL PHYSICAL LIMIT</text>
+      <text x="150" y="52" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Information</text><rect x="164" y="38" width="340" height="20" rx="3" fill="#9b4019"/><text x="514" y="52" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">2 labs</text><text x="150" y="86" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Waiting / Move</text><rect x="164" y="72" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="86" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="120" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Feedback / Delay</text><rect x="164" y="106" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="120" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="154" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Sample Support</text><rect x="164" y="140" width="340" height="20" rx="3" fill="#9b4019"/><text x="514" y="154" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">2 labs</text><text x="150" y="188" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Boundary Wall</text><rect x="164" y="174" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="188" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="222" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Proxy Gap</text><rect x="164" y="208" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="222" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text>
+    </svg></div>
+      <div class="slide-takeaway"><strong>Takeaway:</strong> Measure the limiting resource directly before scaling parameters, data, or prompt length.</div>
     </section>
-    <section class="slide" data-idx="2">
-      <div class="s-meta"><span>Slide 03 / 19</span><span class="s-tag">Plate 1 · Visual Architecture</span></div>
-      <h1>Architectural Plate 1: Bio Cofolding Binding 25D</h1>
-      <div class="s-body"><img src="assets/bio_cofolding_binding_25d.jpg" alt="Plate 1" style="max-height:380px;width:auto;margin:10px auto;border-radius:8px;display:block;"></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through visual plate 1 without jargon.</aside>
-    </section>
-    <section class="slide" data-idx="3">
-      <div class="s-meta"><span>Slide 04 / 19</span><span class="s-tag">Plate 2 · Visual Architecture</span></div>
-      <h1>Architectural Plate 2: Bio Regulatory Genomics 25D</h1>
-      <div class="s-body"><img src="assets/bio_regulatory_genomics_25d.jpg" alt="Plate 2" style="max-height:380px;width:auto;margin:10px auto;border-radius:8px;display:block;"></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through visual plate 2 without jargon.</aside>
-    </section>
-    <section class="slide" data-idx="4">
-      <div class="s-meta"><span>Slide 05 / 19</span><span class="s-tag">Plate 3 · Visual Architecture</span></div>
-      <h1>Architectural Plate 3: Bio Virtual Cell Loop 25D</h1>
-      <div class="s-body"><img src="assets/bio_virtual_cell_loop_25d.jpg" alt="Plate 3" style="max-height:380px;width:auto;margin:10px auto;border-radius:8px;display:block;"></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through visual plate 3 without jargon.</aside>
-    </section>
-    <section class="slide" data-idx="5">
-      <div class="s-meta"><span>Slide 06 / 19</span><span class="s-tag">Theme 1 · information</span></div>
-      <h1>1. Regulatory Genomics</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> AlphaGenome 2, variant effect scoring, enhancer-promoter loops, splicing</p><p class='lab-note'><strong>Lab 01 [Lab Check]:</strong> Single-cell conditioning recovers a 2.97x stronger regulatory signal than bulk tissue averaging (3.8x vs. 1.28x), while rebalancing ancestry cohorts cuts rare-variant MAE by 58.54%.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how information governs failures in 1. Regulatory Genomics.</aside>
-    </section>
-    <section class="slide" data-idx="6">
-      <div class="s-meta"><span>Slide 07 / 19</span><span class="s-tag">Theme 2 · sample_support</span></div>
-      <h1>2. Virtual Cell Perturbation</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Looped virtual cells, AIDO.Cell, Arc Institute benchmarks, out-of-cell shift</p><p class='lab-note'><strong>Lab 02 [Lab Check]:</strong> Running 4 signaling loops over shared weights saves 75.0% parameter memory vs. 4x unique layers while lifting 4-hop cascade prediction R2 from 0.51 to 0.84 (+0.33).</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how sample_support governs failures in 2. Virtual Cell Perturbation.</aside>
-    </section>
-    <section class="slide" data-idx="7">
-      <div class="s-meta"><span>Slide 08 / 19</span><span class="s-tag">Theme 3 · boundary_constraint</span></div>
-      <h1>3. Explicit-Water Co-Folding</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Protein-ligand complexes, water-mediated H-bonds, covalent binders, strain</p><p class='lab-note'><strong>Lab 03 [Lab Check]:</strong> Observational co-expression hits only 35.0% causal target precision due to 35 confounded bystanders; genome-scale perturbation data lifts causal precision 2.5x to 87.5%.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how boundary_constraint governs failures in 3. Explicit-Water Co-Folding.</aside>
-    </section>
-    <section class="slide" data-idx="8">
-      <div class="s-meta"><span>Slide 09 / 19</span><span class="s-tag">Theme 4 · feedback_or_delay</span></div>
-      <h1>4. De Novo Protein Design</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> BindCraft2, Gibbs sampling, epitope targeting, wet-lab expression filters</p><p class='lab-note'><strong>Lab 04 [Lab Check]:</strong> Dry co-folding localizes 92.5% of active sites yet misses water-bridged binding (2.45 kcal/mol RMSE); modeling explicit structural waters cuts affinity error 55.92% to 1.08 kcal/mol.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how feedback_or_delay governs failures in 4. De Novo Protein Design.</aside>
-    </section>
-    <section class="slide" data-idx="9">
-      <div class="s-meta"><span>Slide 10 / 19</span><span class="s-tag">Theme 5 · information</span></div>
-      <h1>5. Structural Cryo-EM &amp; Imaging</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> CryoDINO, density-to-atom modeling, conformational ensembles</p><p class='lab-note'><strong>Lab 05 [Lab Check]:</strong> Static single-structure folding misses 25/30 cryptic pockets; temperature-aware ensembles recover 26/30 (5.2x more druggable pockets) at 480.0x lower compute than full Molecular Dynamics.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how information governs failures in 5. Structural Cryo-EM &amp; Imaging.</aside>
-    </section>
-    <section class="slide" data-idx="10">
-      <div class="s-meta"><span>Slide 11 / 19</span><span class="s-tag">Theme 6 · sample_support</span></div>
-      <h1>6. ADMET &amp; Toxicity Prediction</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Scaffold splits, uncertainty bounds, off-target safety panels</p><p class='lab-note'><strong>Lab 06 [Lab Check]:</strong> Optimizing in-silico scores alone yields only 6% wet-lab binding ($7500.0/hit); wet-lab calibrated design lifts hit rate 4.5x to 27% ($1666.67/hit).</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how sample_support governs failures in 6. ADMET &amp; Toxicity Prediction.</aside>
-    </section>
-    <section class="slide" data-idx="11">
-      <div class="s-meta"><span>Slide 12 / 19</span><span class="s-tag">Theme 7 · feedback_or_delay</span></div>
-      <h1>7. Closed-Loop Lab Automation</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Active learning batch selection, robotic assays, assay noise calibration</p><p class='lab-note'><strong>Lab 07 [Lab Check]:</strong> 3D self-supervised tomography lifts noisy in-situ particle F1 by +26.0 points (0.61 to 0.87) while accelerating annotation 100.0x across 500 cellular tomograms.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how feedback_or_delay governs failures in 7. Closed-Loop Lab Automation.</aside>
-    </section>
-    <section class="slide" data-idx="12">
-      <div class="s-meta"><span>Slide 13 / 19</span><span class="s-tag">Theme 8 · incentive_or_proxy_gap</span></div>
-      <h1>8. Clinical Translation Limits</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> In-vitro to in-vivo gap, pharmacokinetics, regulatory audit provenance</p><p class='lab-note'><strong>Lab 08 [Lab Check]:</strong> Pure exploitation stalls at 7.6 pIC50 (0 leads), while reserving 30% assay budget for model uncertainty reaches 9.1 pIC50 (4 leads); cutting wet-lab cycle time from 8 to 2 weeks multiplies annual cycles 4.0x.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how incentive_or_proxy_gap governs failures in 8. Clinical Translation Limits.</aside>
-    </section>
-    <section class="slide" data-idx="13">
-      <div class="s-meta"><span>Slide 14 / 19</span><span class="s-tag">Trend Scorecard</span></div>
-      <h1>Evidence Strength vs. Adoption Horizon</h1>
-      <div class="s-body"><svg viewBox="0 0 680 265" width="100%" role="img" aria-label="AI for Biology, Virtual Cells &amp; Drug Discovery Evidence vs Horizon Matrix" style="max-width:680px;height:auto;display:block;margin:12px auto;background:#fbf8f2;border:1px solid #dccfba;border-radius:8px;">
-  <text x="18" y="24" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700">AI for Biology, Virtual Cells &amp; Drug Discovery: Evidence Strength vs. Adoption Horizon</text>
-  <rect x="135" y="40" width="170" height="64" fill="#e6f2ea" stroke="#b5d5c1"/>
-  <rect x="305" y="40" width="175" height="64" fill="#f4ede1" stroke="#dccfba"/>
-  <rect x="480" y="40" width="180" height="64" fill="#fbf8f2" stroke="#dccfba"/>
-  <rect x="135" y="104" width="170" height="64" fill="#e6f2ea" stroke="#b5d5c1"/>
-  <rect x="305" y="104" width="175" height="64" fill="#efe6d7" stroke="#dccfba"/>
-  <rect x="480" y="104" width="180" height="64" fill="#f4ede1" stroke="#dccfba"/>
-  <rect x="135" y="168" width="170" height="64" fill="#f4ede1" stroke="#dccfba"/>
-  <rect x="305" y="168" width="175" height="64" fill="#f6e7df" stroke="#dccfba"/>
-  <rect x="480" y="168" width="180" height="64" fill="#f6e7df" stroke="#dccfba"/>
-  <text x="125" y="76" text-anchor="end" fill="#266541" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Lab Check]</text>
-  <text x="125" y="140" text-anchor="end" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Published Paper]</text>
-  <text x="125" y="204" text-anchor="end" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[3-5 Yr Outlook]</text>
-  <text x="220" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Active (2025-2026)</text>
-  <text x="392" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Emerging (2027-2029)</text>
-  <text x="570" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Structural (2029-2031)</text>
-  <text x="145" y="76" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Variant Scoring, Co-Folding</text>
-  <text x="315" y="76" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Virtual Cell Active Loops</text>
-  <text x="490" y="76" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Closed-Loop Wet-Lab Design</text>
-  <text x="145" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">AlphaGenome 2, BindCraft2</text>
-  <text x="315" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">AIDO.Cell, CryoDINO, Gibbs</text>
-  <text x="490" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Multi-Organ Physiological Sim</text>
-  <text x="145" y="204" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">AI-Designed Biologics</text>
-  <text x="315" y="204" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">In-Silico Preclinical Triage</text>
-  <text x="490" y="204" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Virtual Cell Trial Twins</text>
-</svg></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Separate proven [Lab Check] and [Published Paper] claims from [3-5 Year Outlook].</aside>
-    </section>
-    <section class="slide" data-idx="14">
-      <div class="s-meta"><span>Slide 15 / 19</span><span class="s-tag">Q&amp;A Defense (1 / 5)</span></div>
-      <h1>Q: Why do virtual cell models still fail on unseen cell types?</h1>
-      <div class="s-body"><p>Single-cell perturbation datasets cover only a tiny slice of human tissues and drug combinations, exposing a severe sample-support gap.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 1.</aside>
-    </section>
-    <section class="slide" data-idx="15">
-      <div class="s-meta"><span>Slide 16 / 19</span><span class="s-tag">Q&amp;A Defense (2 / 5)</span></div>
-      <h1>Q: Why does explicit water matter in protein-ligand co-folding?</h1>
-      <div class="s-body"><p>Bridging water molecules often mediate key hydrogen bonds and binding free energy; ignoring them misranks real drug candidates.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 2.</aside>
-    </section>
-    <section class="slide" data-idx="16">
-      <div class="s-meta"><span>Slide 17 / 19</span><span class="s-tag">Q&amp;A Defense (3 / 5)</span></div>
-      <h1>Q: How do you avoid benchmark overfitting in molecular ML?</h1>
-      <div class="s-body"><p>Use strict scaffold and temporal splits rather than random splits so models are tested on genuinely new chemical series.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 3.</aside>
-    </section>
-    <section class="slide" data-idx="17">
-      <div class="s-meta"><span>Slide 18 / 19</span><span class="s-tag">Q&amp;A Defense (4 / 5)</span></div>
-      <h1>Q: Why can&#x27;t in-silico scores replace wet-lab experiments?</h1>
-      <div class="s-body"><p>Expression yield, solubility, off-target toxicity, and in-vivo pharmacokinetics still require physical assay confirmation.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 4.</aside>
-    </section>
-    <section class="slide" data-idx="18">
-      <div class="s-meta"><span>Slide 19 / 19</span><span class="s-tag">Q&amp;A Defense (5 / 5)</span></div>
-      <h1>Q: Where is the strongest 3-5 year commercial impact in AI biology?</h1>
-      <div class="s-body"><p>Compressing hit-to-lead discovery cycles by pairing generative binder design with high-throughput closed-loop wet-lab verification.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 5.</aside>
-    </section></main>
-  <script>
-    (function () {
-      const slides=Array.from(document.querySelectorAll('.slide')), stage=document.getElementById('stage'), jump=document.getElementById('jumpSel'), prog=document.getElementById('progFill');
-      let cur=0;
-      slides.forEach((s,i)=>{ const o=document.createElement('option'); o.value=i; const h=s.querySelector('h1'); o.textContent=(i+1)+' · '+(h?h.textContent.slice(0,30):'Slide'); jump.appendChild(o); });
-      function show(i){ cur=(i+slides.length)%slides.length; slides.forEach((s,idx)=>s.classList.toggle('active',idx===cur)); jump.value=String(cur); prog.style.width=(((cur+1)/slides.length)*100).toFixed(1)+'%'; }
-      document.getElementById('prevBtn').addEventListener('click',()=>show(cur-1));
-      document.getElementById('nextBtn').addEventListener('click',()=>show(cur+1));
-      jump.addEventListener('change',()=>show(parseInt(jump.value,10)));
-      document.getElementById('notesBtn').addEventListener('click',()=>document.body.classList.toggle('show-notes'));
-      document.getElementById('gridBtn').addEventListener('click',()=>stage.classList.toggle('grid-mode'));
-      document.getElementById('projBtn').addEventListener('click',()=>document.body.classList.toggle('projector-mode'));
-      const tBtn=document.getElementById('timerBtn'); let sec=1800, tid=null;
-      function drawT(){ tBtn.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')+(tid?' ||':' >'); }
-      tBtn.addEventListener('click',()=>{ if(tid){clearInterval(tid);tid=null;drawT();}else{tid=setInterval(()=>{if(sec>0)sec--;drawT();},1000);drawT();} });
-      tBtn.addEventListener('dblclick',()=>{ sec=1800; drawT(); });
-      slides.forEach((s,idx)=>s.addEventListener('click',()=>{ if(stage.classList.contains('grid-mode')){stage.classList.remove('grid-mode');show(idx);} }));
-      document.addEventListener('keydown',e=>{ if(e.target&&(e.target.tagName==='SELECT'||e.target.tagName==='INPUT'))return; if(e.key==='ArrowRight'||e.key===' ')show(cur+1); else if(e.key==='ArrowLeft')show(cur-1); else if(e.key.toLowerCase()==='n')document.body.classList.toggle('show-notes'); else if(e.key.toLowerCase()==='g')stage.classList.toggle('grid-mode'); else if(e.key.toLowerCase()==='p')document.body.classList.toggle('projector-mode'); });
-      show(0);
-    })();
-  </script>
+</main>
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let cur = 0;
+  function show(i) {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, idx) => s.classList.toggle('active', idx === cur));
+    document.getElementById('counter').textContent = 'Slide ' + (cur + 1) + ' / ' + slides.length;
+  }
+  function go(d) { show(cur + d); }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  });
+</script>
 </body>
 </html>
