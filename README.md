@@ -1,47 +1,59 @@
-# AI for Biology, Virtual Cells, and Drug Discovery: First-Principles Course
+# AI for Biology, Virtual Cells and Drug Discovery
 
-> **Draft Status:** `review_status: "draft_awaiting_meaning_review"` | `claims_allowed: false`
+> Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests.
 
-An 8-week first-principles course covering condition-specific regulatory genomics (AlphaGenome 2), looped virtual cells (Xaira, AIDO.Cell), causal perturbation data worlds (Arc Institute, scConcept), explicit-water co-folding (AlphaFold 3 / Boltz-2 / OpenFold), conformational ensembles (Gibbs), wet-lab binder benchmarks (BindCraft2), 3D cryo-ET tomography (CryoDINO), and dual-decision wet-lab active learning.
-Anchored on **102 SHA-256-pinned primary sources** (**94** mined LinkedIn posts including **61** from Aug–Dec 2026 + **8** frontier paper briefs).
+## Live Links
 
-## Start Here: How AI Models Living Cells and Medicines (In 5 Plain Steps)
+| Resource | Link |
+| --- | --- |
+| **Live Site** | [https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/](https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/) |
+| **Whitepaper** | [https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/whitepaper.html](https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/whitepaper.html) |
+| **Keynote Deck** | [https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/deck.html](https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/deck.html) |
+| **10-Site Interactive Explorer** | [https://mehtama1234.github.io/frontier-signal-atlas/constellation.html](https://mehtama1234.github.io/frontier-signal-atlas/constellation.html) |
+| **Source Markdown** | [content/first-principles-canonical.md](content/first-principles-canonical.md) |
 
-1. **Read DNA by exact cell type:** Condition-specific models (AlphaGenome 2) predict single-base gene regulation per cell type while requiring diverse ancestry cohorts.
-2. **Simulate multi-hop signaling and causal knockouts:** Looped virtual cells and perturbation data worlds separate true causal drivers from correlated bystanders.
-3. **Model explicit water and thermal motion:** Co-folding with explicit structural waters and temperature-aware ensembles (Gibbs) captures catalytic geometry and cryptic drug pockets.
-4. **Benchmark binders in real wet labs:** Wet-lab nanobody leaderboards (BindCraft2) replace uncalibrated computer scores with physical binding hit rates.
-5. **Run dual-decision wet-lab loops:** Reserve assay capacity for both advancing top leads and shrinking model uncertainty while compressing lab turnaround cycles.
+## Start Here (Zero Background Needed)
 
-## Bespoke 2.5D Architectural Plates
+**Five Plain Steps Explain How Living Biology Limits AI Drug Discovery**
 
-![Regulatory Genomics and Single-Base Variant Atlas](whitepaper/assets/bio_regulatory_genomics_25d.jpg)
-![Protein-Ligand Co-Folding and Binding Affinity](whitepaper/assets/bio_cofolding_binding_25d.jpg)
-![Virtual Cell Perturbation and Closed-Loop Wet-Lab Validation](whitepaper/assets/bio_virtual_cell_loop_25d.jpg)
+- **Core Question:** Why can an AI predict protein shapes accurately yet still fail to predict whether a drug will work inside a living human cell?
 
-## Interactive Course Surfaces
+A single folded protein frozen in a crystal follows tight physical energy rules backed by hundreds of thousands of clean lab measurements. A living cell holds thousands of interacting proteins, moving water molecules, and feedback chains that shift wildly across tissues and people.
 
-| Deliverable | Path | Purpose |
-| :--- | :--- | :--- |
-| Course Portal | [`site/index.html`](site/index.html) | 5-step primer, filterable 8-module explorer, lab table, 2.5D gallery |
-| Big-Picture Whitepaper | [`site/whitepaper.html`](site/whitepaper.html) | Synthesis, SVG chart, and 2027–2031 Commercial Opportunities |
-| 16-Slide Keynote Deck | [`site/deck.html`](site/deck.html) | Keyboard-navigable 16-slide deck with speaker notes and PDF print |
-| Active Learning Workbench | [`site/learn.html`](site/learn.html) | Interactive MML briefs, 5-Rung Why-Ladders, and transfer quizzes |
-| 24 NotebookLM Kits | [`data/exports/notebooklm/INDEX.md`](data/exports/notebooklm/INDEX.md) | 8 clean writeups, 8 source packs, 8 podcast prompts |
+This guide explains AI for biology in five plain steps. Step 1 reads gene switches cell by cell across diverse human populations. Step 2 separates true disease causes from innocent bystanders using active lab tests. Step 3 models trapped water molecules and breathing protein pockets instead of dry frozen snapshots. Step 4 tunes computer drug designs against real wet-lab binding tests. Step 5 spends part of every lab round to shrink model uncertainty fast.
 
-## Verified Zero-GPU Python Labs (`lab01`–`lab08`)
+> **Core Takeaway:** Use biological AI as an experiment planner paired with fast physical lab tests, never as a standalone oracle.
 
-```bash
-python3 labs/run_all_labs.py
-```
+## Chapter Map (First-Principles Questions & Core Takeaways)
 
-| Lab ID | Fundamental Limit | Verified Takeaway |
-| :--- | :--- | :--- |
-| [`labs/lab01_alphagenome_ancestry_calibration.py`](labs/lab01_alphagenome_ancestry_calibration.py) | `sample_support` | Single-cell conditioning recovers a 2.97x stronger regulatory signal than bulk tissue averaging (3.8x vs. 1.28x), while rebalancing ancestry cohorts cuts rare-variant MAE by 58.54%. |
-| [`labs/lab02_looped_virtual_cell_signaling.py`](labs/lab02_looped_virtual_cell_signaling.py) | `waiting_or_movement` | Running 4 signaling loops over shared weights saves 75.0% parameter memory vs. 4x unique layers while lifting 4-hop cascade prediction R2 from 0.51 to 0.84 (+0.33). |
-| [`labs/lab03_causal_perturbation_recovery.py`](labs/lab03_causal_perturbation_recovery.py) | `information` | Observational co-expression hits only 35.0% causal target precision due to 35 confounded bystanders; genome-scale perturbation data lifts causal precision 2.5x to 87.5%. |
-| [`labs/lab04_cofolding_water_affinity.py`](labs/lab04_cofolding_water_affinity.py) | `boundary_constraint` | Dry co-folding localizes 92.5% of active sites yet misses water-bridged binding (2.45 kcal/mol RMSE); modeling explicit structural waters cuts affinity error 55.92% to 1.08 kcal/mol. |
-| [`labs/lab05_conformational_cryptic_pockets.py`](labs/lab05_conformational_cryptic_pockets.py) | `sample_support` | Static single-structure folding misses 25/30 cryptic pockets; temperature-aware ensembles recover 26/30 (5.2x more druggable pockets) at 480.0x lower compute than full Molecular Dynamics. |
-| [`labs/lab06_wetlab_binder_hit_rate.py`](labs/lab06_wetlab_binder_hit_rate.py) | `incentive_or_proxy_gap` | Optimizing in-silico scores alone yields only 6% wet-lab binding ($7500.0/hit); wet-lab calibrated design lifts hit rate 4.5x to 27% ($1666.67/hit). |
-| [`labs/lab07_cryoet_snr_detection.py`](labs/lab07_cryoet_snr_detection.py) | `information` | 3D self-supervised tomography lifts noisy in-situ particle F1 by +26.0 points (0.61 to 0.87) while accelerating annotation 100.0x across 500 cellular tomograms. |
-| [`labs/lab08_dual_decision_wetlab_loop.py`](labs/lab08_dual_decision_wetlab_loop.py) | `feedback_or_delay` | Pure exploitation stalls at 7.6 pIC50 (0 leads), while reserving 30% assay budget for model uncertainty reaches 9.1 pIC50 (4 leads); cutting wet-lab cycle time from 8 to 2 weeks multiplies annual cycles 4.0x. |
+| # | Chapter | Why-Question | Takeaway |
+| --- | --- | --- | --- |
+| 01 | Five Plain Steps Explain How Living Biology Limits AI Drug Discovery | Why can an AI predict protein shapes accurately yet still fail to predict whether a drug will work inside a living human cell? | Use biological AI as an experiment planner paired with fast physical lab tests, never as a standalone oracle. |
+| 02 | Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches | Why does averaging gene activity across a whole tissue sample hide the exact gene switches that cause disease? | Measure gene switches cell by cell and balance human diversity before trusting genetic risk predictions. |
+| 03 | Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights | Why does a single quick pass through a model struggle to predict how a drug signal ripples across several steps inside a living cell? | Use repeated shared-weight loops to model multi-step cell cascades without multiplying model memory. |
+| 04 | Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders | Why do drug targets picked from passive patient gene correlations fail so often when tested in real clinics? | Build drug-target models on active cause-and-effect lab screens rather than passive snapshots alone. |
+| 05 | Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket | Why can a co-folding model place a small drug in the exact right protein pocket and still misjudge how tightly it sticks? | Use co-folding for fast pocket shapes, but model explicit trapped waters before ranking drug binding strength. |
+| 06 | Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss | Why do many important disease proteins look completely smooth and undruggable in frozen crystal pictures? | Sample moving warm protein shapes whenever targeting flexible or historically undruggable proteins. |
+| 07 | Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water | Why do most computer-designed protein binders fail when biologists actually make and test them in water? | Calibrate computer protein scores nonstop against real lab binding tests so every lab dollar buys real hits. |
+| 08 | Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells | Why is seeing proteins directly inside intact frozen cells so much harder than imaging purified proteins in a test tube? | Use self-supervised 3D cell scanning to map proteins inside real crowded cells rather than relying solely on purified crystals. |
+| 09 | Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls | Why does testing only the model's top-predicted drug molecules every round cause discovery campaigns to stall before reaching clinic strength? | Save a steady share of every lab round to shrink model uncertainty, and speed up lab turnaround first because cycle rate multiplies everything. |
+| 10 | Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031 | Why will fast automated lab data and cycle speed build a stronger drug-discovery edge than bigger models alone over the next five years? | Pair every biological AI model with fast, causal, uncertainty-guided lab cycles — living biology always has the final vote. |
+
+## Signal-Desk Constellation (All 10 Live Sites)
+
+| # | Guide | Live Site |
+| --- | --- | --- |
+| 01 | AI for Systems Unified | [https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/](https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/) |
+| 02 | Oxford AI, Cognition and Society | [https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/](https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/) |
+| 03 | Reinforcement Learning from First Principles | [https://mehtama1234.github.io/rl-first-principles/](https://mehtama1234.github.io/rl-first-principles/) |
+| 04 | Language Model Architecture and Verifiable Reasoning | [https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/](https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/) |
+| 05 | Efficient AI Computing from First Principles | [https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/](https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/) |
+| 06 | Agentic Engineering and Harness Verification | [https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/](https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/) |
+| 07 | **AI for Biology, Virtual Cells and Drug Discovery (this guide)** | [https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/](https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/) |
+| 08 | World Models and Physical AI from First Principles | [https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/](https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/) |
+| 09 | 40 AI-for-Science Startups ($23.14B): Plain-English Market Guide | [https://mehtama1234.github.io/ai-for-rd-40-startups/](https://mehtama1234.github.io/ai-for-rd-40-startups/) |
+| 10 | Signal Atlas: Generating Drafts Is Getting Cheap; Outside Checking Now Builds Lasting Value | [https://mehtama1234.github.io/frontier-signal-atlas/](https://mehtama1234.github.io/frontier-signal-atlas/) |
+
+---
+
+> **Review Gate:** `review_status: "draft_awaiting_meaning_review"` | `claims_allowed: false` | **Anchor:** Virtual Cells + Protein Co-Folding + Wet-Lab Active Learning
