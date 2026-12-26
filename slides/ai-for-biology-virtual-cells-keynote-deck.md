@@ -6,7 +6,7 @@
 
 ## Slide 01 · AI for Biology, Virtual Cells and Drug Discovery
 
-*Predicting a Static Crystal Shape Is Easy Compared to Causality, Water Physics, and Living Cells*
+*Predicting a Static Crystal Shape Is Easy Compared to Cause-and-Effect, Water Physics, and Living Cells*
 
 ---
 

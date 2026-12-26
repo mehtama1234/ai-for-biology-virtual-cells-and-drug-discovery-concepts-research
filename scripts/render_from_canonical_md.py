@@ -25,60 +25,60 @@ SLUG = "ai-for-biology-virtual-cells"
 AHA = {
   "eyebrow": "VIRTUAL CELLS, STRUCTURAL BIOLOGY & DRUG DISCOVERY",
   "band_kicker": "FOUR BIOLOGICAL REALITIES THAT SEPARATE REAL DRUGS FROM DEMOS",
-  "band_head": "Predicting a Static Crystal Shape Is Easy Compared to Causality, Water Physics, and Living Cells",
-  "band_sub": "Why uncalibrated computer-designed binders fail in solution — and how causal perturbations, moving pockets, and fast wet-lab loops change the odds.",
+  "band_head": "Predicting a Static Crystal Shape Is Easy Compared to Cause-and-Effect, Water Physics, and Living Cells",
+  "band_sub": "Why unchecked computer-designed binders fail in water — and how active gene tests, moving pockets, and fast wet-lab loops change the odds.",
   "tiles": [
     [
       "Correlation Confuses Bystanders With Drivers",
-      "WHY PERTURBATIONS MATTER",
-      "Dozens of genes move together in sick cells; active knockouts separate true disease drivers from harmless bystanders."
+      "WHY ACTIVE TESTS MATTER",
+      "Dozens of genes move together in sick cells; active gene knockouts separate true disease drivers from harmless bystanders."
     ],
     [
       "Water Is Never Empty Space",
-      "WHY DRY CO-FOLDING MISSES",
-      "A model can find the right pocket and still misrank drug affinity when it ignores structural water bridges."
+      "WHY DRY SHAPE MODELS MISS",
+      "A model can find the right pocket and still misrank binding strength when it ignores bridging water molecules."
     ],
     [
-      "Proteins Breathe and Open Hidden Pockets",
+      "Proteins Flex and Open Hidden Pockets",
       "WHY STATIC SNAPSHOTS MISS",
-      "Many druggable sites stay closed in resting crystals and appear only when thermal conformational ensembles flex."
+      "Many drug sites stay closed in resting crystals and appear only when warm, moving proteins shift shape."
     ],
     [
       "Spend Part of Every Round to Learn",
-      "WHY PURE EXPLOITATION STALLS",
-      "Testing only top-predicted molecules traps campaigns locally; reserving assays for uncertainty unlocks real leads."
+      "WHY GREEDY TESTING STALLS",
+      "Testing only top-predicted molecules traps search early; reserving lab tests for uncertain regions reveals real leads."
     ]
   ],
   "flow": [
     [
       "01 · Single-Cell",
       "Avoid Dilution",
-      "Condition on individual cell types and diverse cohorts so rare regulatory signals stand out."
+      "Track individual cell types and diverse patient groups so rare control signals stand out."
     ],
     [
       "02 · Physical Binding",
-      "Waters & Motion",
-      "Model explicit solvent bridges and thermal ensembles rather than dry static poses."
+      "Water & Motion",
+      "Include bridging water molecules and flexible protein motion rather than dry static poses."
     ],
     [
       "03 · Proxy Trap",
-      "Uncalibrated Scores",
-      "Maximizing raw computer confidence alone produces sticky candidates that fail in water.",
+      "Unchecked Scores",
+      "Chasing raw computer confidence alone produces sticky molecules that fail in real water.",
       "dashed"
     ],
     [
       "04 · Active Wet Lab",
-      "Fast Causal Loops",
-      "Pair uncertainty-guided assays with rapid synthesis cycles so physical biology steers the model.",
+      "Fast Test Loops",
+      "Pair uncertainty-guided lab tests with rapid synthesis cycles so living biology steers the model.",
       "hot"
     ]
   ],
   "iso_labels": [
     "VIRTUAL CANDIDATE",
     "PHYSICS + WET LAB",
-    "REAL THERAPEUTIC"
+    "REAL MEDICINE"
   ],
-  "iso_caption": "Why biological AI succeeds as an experiment planner paired with fast physical assays"
+  "iso_caption": "Why biological AI succeeds as an experiment planner paired with fast physical lab tests"
 }
 
 def parse_canonical_md(path: Path):
@@ -222,7 +222,7 @@ def render_landing_page(doc_title, doc_meta, sections, plates, labs):
     <div class="s2s-kicker">DEEP FIRST-PRINCIPLES CONCEPTS · CLICK ANY TOPIC TO READ THE FULL MECHANISM</div>
     <div class="s2s-mod-grid">{"".join(chapter_cards)}</div>
   </section>
-  <footer>Provenance note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
 </div>
 </body>
 </html>"""
@@ -324,7 +324,7 @@ def render_whitepaper(doc_title, doc_meta, sections, plates, labs):
   {plate_html}
   {build_lab_scorecard_figure(labs, sections)}
   {"".join(sec_blocks)}
-  <footer>Provenance note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
 </div>
 </body>
 </html>"""
