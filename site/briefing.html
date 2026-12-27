@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI for Biology, Virtual Cells and Drug Discovery — 5-Min Audio Brief &amp; NotebookLM Script</title>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+  @font-face {
+    font-family: "Fraunces";
+    src: url("s2s/fonts/fraunces-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Fraunces";
+    src: url("s2s/fonts/fraunces-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Inter Tight";
+    src: url("s2s/fonts/inter-tight-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Inter Tight";
+    src: url("s2s/fonts/inter-tight-latin-500-normal.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("s2s/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("s2s/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --p2c-page: #f4ede1;
+    --p2c-paper: #fbf8f2;
+    --p2c-sand: #ece4d5;
+    --p2c-line: #dccfba;
+    --p2c-ink: #211a16;
+    --p2c-esp: #3a2e26;
+    --p2c-esp-2: #4a3a2f;
+    --p2c-mute: #54493f;
+    --p2c-rust: #9b4019;
+    --p2c-peach: #e3b98f;
+    --p2c-tint: #f5e6d3;
+    --p2c-on-dark: #f4ede1;
+    --p2c-on-dark-mute: #c9b8a2;
+  }
+
+  * { box-sizing: border-box; }
+  html { overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--p2c-page);
+    color: var(--p2c-ink);
+    font-family: "Inter Tight", system-ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  .s2s-wrap {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 30px 24px 64px;
+  }
+
+  .s2s-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--p2c-line);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    color: var(--p2c-mute);
+  }
+  .s2s-topbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+  }
+  .s2s-topbar a {
+    color: var(--p2c-rust);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .s2s-topbar a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .s2s-topbar a.is-active {
+    color: var(--p2c-esp);
+    background: var(--p2c-tint);
+    border: 1px solid var(--p2c-line);
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+
+  .s2s-hero {
+    padding: 26px 0 22px;
+    border-bottom: 2px solid var(--p2c-esp);
+  }
+  .s2s-kicker {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--p2c-rust);
+    font-weight: 500;
+  }
+  .s2s-hero h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(28px, 4.2vw, 44px);
+    line-height: 1.12;
+    margin: 10px 0 12px;
+    color: var(--p2c-esp);
+  }
+  .s2s-sub {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 18px;
+    color: var(--p2c-mute);
+    margin: 0;
+    line-height: 1.44;
+    max-width: 78ch;
+  }
+
+  /* Built-in Browser Audio Player Bar */
+  .s2s-player {
+    background: var(--p2c-esp);
+    color: var(--p2c-on-dark);
+    border: 1px solid var(--p2c-esp-2);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 24px 0 26px;
+  }
+  .s2s-player-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px 16px;
+    margin-bottom: 14px;
+  }
+  .s2s-player-kicker {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--p2c-peach);
+    font-weight: 500;
+  }
+  .s2s-player-status {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    color: var(--p2c-on-dark-mute);
+  }
+  .s2s-player-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .s2s-pbtn {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 8px 16px;
+    border-radius: 7px;
+    border: 1px solid rgba(227, 185, 143, 0.35);
+    background: var(--p2c-esp-2);
+    color: var(--p2c-on-dark);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .s2s-pbtn:hover {
+    border-color: var(--p2c-peach);
+  }
+  .s2s-pbtn-primary {
+    background: var(--p2c-rust);
+    border-color: var(--p2c-rust);
+    color: #fbf8f2;
+  }
+  .s2s-pbtn-primary:hover {
+    background: #b04b1f;
+    border-color: var(--p2c-peach);
+  }
+  .s2s-pbtn-copied {
+    background: var(--p2c-peach);
+    border-color: var(--p2c-peach);
+    color: var(--p2c-ink);
+  }
+  .s2s-speed-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 3px;
+    border-radius: 8px;
+    background: rgba(33, 26, 22, 0.45);
+    border: 1px solid rgba(227, 185, 143, 0.25);
+  }
+  .s2s-speed-btn {
+    appearance: none;
+    min-height: 32px;
+    padding: 4px 10px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: var(--p2c-on-dark-mute);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11.5px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .s2s-speed-btn.is-active {
+    background: var(--p2c-peach);
+    color: var(--p2c-ink);
+  }
+  .s2s-progress-track {
+    margin-top: 14px;
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(244, 237, 225, 0.16);
+    overflow: hidden;
+  }
+  .s2s-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--p2c-peach);
+    transition: width 0.25s ease;
+  }
+  .s2s-fallback-note {
+    display: none;
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: var(--p2c-esp-2);
+    border: 1px solid var(--p2c-peach);
+    color: var(--p2c-peach);
+    font-size: 13px;
+  }
+  .s2s-fallback-note.is-visible {
+    display: block;
+  }
+
+  /* Spoken Chapter Cards */
+  .s2s-chapters {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .s2s-brief-card {
+    background: var(--p2c-paper);
+    border: 1px solid var(--p2c-line);
+    border-left: 4px solid var(--p2c-line);
+    border-radius: 10px;
+    padding: 22px 24px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .s2s-brief-card:hover {
+    border-color: var(--p2c-rust);
+  }
+  .s2s-brief-card.is-playing {
+    border-color: var(--p2c-rust);
+    border-left-color: var(--p2c-rust);
+    background: #fdf9f2;
+  }
+  .s2s-card-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px 12px;
+    margin-bottom: 8px;
+  }
+  .s2s-card-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .s2s-speaking-pill {
+    display: none;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--p2c-rust);
+    color: #fbf8f2;
+  }
+  .s2s-brief-card.is-playing .s2s-speaking-pill {
+    display: inline-block;
+  }
+  .s2s-card-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+  }
+  .s2s-mini-btn {
+    appearance: none;
+    padding: 5px 11px;
+    border-radius: 6px;
+    border: 1px solid var(--p2c-line);
+    background: var(--p2c-sand);
+    color: var(--p2c-esp);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .s2s-mini-btn:hover {
+    border-color: var(--p2c-rust);
+    color: var(--p2c-rust);
+  }
+  .s2s-mini-link {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11.5px;
+    color: var(--p2c-rust);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .s2s-mini-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .s2s-brief-card h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.24;
+    margin: 4px 0 8px;
+    color: var(--p2c-esp);
+  }
+  .s2s-brief-sub {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 16.5px;
+    line-height: 1.45;
+    color: var(--p2c-mute);
+    margin: 0 0 14px;
+  }
+  .s2s-why-box {
+    background: var(--p2c-sand);
+    border-left: 4px solid var(--p2c-rust);
+    padding: 11px 15px;
+    border-radius: 0 6px 6px 0;
+    margin: 0 0 14px;
+  }
+  .s2s-why-label {
+    display: block;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    color: var(--p2c-rust);
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+  .s2s-why-box p {
+    margin: 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 16px;
+    color: var(--p2c-esp);
+  }
+  .s2s-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .s2s-inner-card {
+    background: var(--p2c-page);
+    border: 1px solid var(--p2c-line);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .s2s-inner-rust {
+    border-left: 3px solid var(--p2c-rust);
+    background: var(--p2c-tint);
+  }
+  .s2s-inner-card h3 {
+    margin: 0 0 6px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--p2c-esp);
+  }
+  .s2s-inner-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--p2c-ink);
+  }
+  .s2s-takeaway {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--p2c-esp);
+    color: var(--p2c-paper);
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  .s2s-takeaway strong {
+    color: var(--p2c-peach);
+  }
+
+  footer {
+    margin-top: 36px;
+    padding-top: 14px;
+    border-top: 1px solid var(--p2c-line);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    color: var(--p2c-mute);
+  }
+
+  @media (max-width: 720px) {
+    .s2s-wrap { padding: 20px 14px 48px; }
+    .s2s-player { padding: 16px 14px; }
+    .s2s-brief-card { padding: 16px 15px; }
+    .s2s-grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="s2s-wrap">
+  <nav class="s2s-topbar" aria-label="Primary">
+    <span>VIRTUAL CELLS, STRUCTURAL BIOLOGY &amp; DRUG DISCOVERY</span>
+    <div class="s2s-topbar-links">
+      <a href="index.html">Overview</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <a href="deck.html">Keynote Deck</a>
+      <a href="playground.html">Interactive Lab</a>
+      <a href="quiz.html">Mastery Check</a>
+      <a href="sources.html">Sources</a>
+      <a href="briefing.html" class="is-active" aria-current="page">Audio Brief</a>
+    </div>
+  </nav>
+
+  <header class="s2s-hero">
+    <div class="s2s-kicker">5-MIN AUDIO BRIEF &amp; NOTEBOOKLM SCRIPT</div>
+    <h1>AI for Biology, Virtual Cells and Drug Discovery</h1>
+    <p class="s2s-sub">Listen across all ten plain-English chapters right in your browser, click any chapter card to jump straight in, or download the clean text script for NotebookLM Audio Overviews.</p>
+  </header>
+
+  <section class="s2s-player" aria-label="Built-in Browser Audio Player">
+    <div class="s2s-player-head">
+      <span class="s2s-player-kicker">BUILT-IN BROWSER AUDIO PLAYER</span>
+      <span class="s2s-player-status" id="s2sPlayerStatus">READY &middot; 10 CHAPTERS &middot; CLICK ANY CARD OR PRESS LISTEN ALOUD</span>
+    </div>
+    <div class="s2s-player-controls">
+      <button type="button" class="s2s-pbtn s2s-pbtn-primary" id="s2sPlayPause">Listen Aloud</button>
+      <button type="button" class="s2s-pbtn" id="s2sStop">Stop</button>
+      <div class="s2s-speed-group" role="group" aria-label="Playback speed">
+        <button type="button" class="s2s-speed-btn" data-rate="0.9">0.9x</button>
+        <button type="button" class="s2s-speed-btn is-active" data-rate="1.0" aria-pressed="true">1.0x</button>
+        <button type="button" class="s2s-speed-btn" data-rate="1.25">1.25x</button>
+        <button type="button" class="s2s-speed-btn" data-rate="1.5">1.5x</button>
+      </div>
+      <a class="s2s-pbtn" href="downloads/ai-for-biology-virtual-cells-notebooklm-brief.txt" download>Download Script (.txt)</a>
+      <button type="button" class="s2s-pbtn" id="s2sCopyScript">Copy Full Script</button>
+    </div>
+    <div class="s2s-progress-track" aria-hidden="true">
+      <div class="s2s-progress-fill" id="s2sProgressFill"></div>
+    </div>
+    <div class="s2s-fallback-note" id="s2sFallbackNote" role="status">
+      Browser speech playback is unavailable in this browser. Use Download Script (.txt) or Copy Full Script to listen offline or in NotebookLM Audio Overviews.
+    </div>
+  </section>
+
+  <main class="s2s-chapters" id="s2sChapters">
+      <article class="s2s-brief-card" id="brief-01" data-chapter="0" tabindex="0" aria-label="Chapter 01: Five Plain Steps Explain How Living Biology Limits AI Drug Discovery">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 01</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="0">Listen from Ch. 01</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-01">Read Ch. 01 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Five Plain Steps Explain How Living Biology Limits AI Drug Discovery</h2>
+        <p class="s2s-brief-sub"><em>Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why can an AI predict protein shapes accurately yet still fail to predict whether a drug will work inside a living human cell?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Biological models pair cell-level measurements with fast physical lab tests that verify real binding and cause-and-effect directly.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Models trained on narrow cell dishes or dry frozen crystals break when tested on unseen human tissues or moving targets.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Use biological AI as an experiment planner paired with fast physical lab tests, never as a standalone oracle.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-02" data-chapter="1" tabindex="0" aria-label="Chapter 02: Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 02</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="1">Listen from Ch. 02</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-02">Read Ch. 02 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches</h2>
+        <p class="s2s-brief-sub"><em>Averaging gene activity across a whole tissue blurs out cell-specific disease switches, while narrow population data hides rare genetic variants.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why does averaging gene activity across a whole tissue sample hide the exact gene switches that cause disease?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Gene-reading models condition predictions on individual cell types and train across genetically diverse human groups.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Missing cell types or narrow population samples leave real disease switches invisible to the model.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Measure gene switches cell by cell and balance human diversity before trusting genetic risk predictions.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-03" data-chapter="2" tabindex="0" aria-label="Chapter 03: Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 03</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="2">Listen from Ch. 03</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-03">Read Ch. 03 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights</h2>
+        <p class="s2s-brief-sub"><em>Living cells pass signals across multi-step chemical chains; reusing shared layers across repeated loops tracks multi-step cascades without bloating model size.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why does a single quick pass through a model struggle to predict how a drug signal ripples across several steps inside a living cell?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>A virtual cell model passes cell state through shared layers across multiple repeated loops to trace multi-step chemical chains.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Fixed loop counts spend extra compute on simple one-step pathways unless loop depth stops early once signals settle.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Use repeated shared-weight loops to model multi-step cell cascades without multiplying model memory.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-04" data-chapter="3" tabindex="0" aria-label="Chapter 04: Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 04</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="3">Listen from Ch. 04</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-04">Read Ch. 04 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders</h2>
+        <p class="s2s-brief-sub"><em>Passive patient snapshots show dozens of genes moving together under shared stress; knocking out one gene at a time isolates the true levers worth drugging.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why do drug targets picked from passive patient gene correlations fail so often when tested in real clinics?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Large lab screens knock out or nudge one gene at a time to measure direct cause-and-effect instead of passive co-movement.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Passive observational snapshots hold zero cause-and-effect proof and cannot tell a driver from a downstream passenger.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Build drug-target models on active cause-and-effect lab screens rather than passive snapshots alone.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-05" data-chapter="4" tabindex="0" aria-label="Chapter 05: Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 05</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="4">Listen from Ch. 05</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-05">Read Ch. 05 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket</h2>
+        <p class="s2s-brief-sub"><em>Dry co-folding models locate protein binding pockets accurately, yet ignoring individual trapped water molecules causes major errors when ranking drug binding strength.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why can a co-folding model place a small drug in the exact right protein pocket and still misjudge how tightly it sticks?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Co-folding locates the binding pocket shape, and explicit water physics scores water bridges and displacement energy.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Ignoring real water physics breaks binding energy math and scrambles the rank order of similar drug candidates.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Use co-folding for fast pocket shapes, but model explicit trapped waters before ranking drug binding strength.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-06" data-chapter="5" tabindex="0" aria-label="Chapter 06: Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 06</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="5">Listen from Ch. 06</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-06">Read Ch. 06 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss</h2>
+        <p class="s2s-brief-sub"><em>Proteins breathe and flex nonstop at body temperature; sampling groups of realistic moving shapes exposes hidden drug pockets invisible in frozen crystal snapshots.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why do many important disease proteins look completely smooth and undruggable in frozen crystal pictures?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Temperature-aware models generate groups of realistic moving protein shapes instead of one frozen resting picture.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Any single-pose predictor hides temporary pockets that never show up in frozen ground-state crystals.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Sample moving warm protein shapes whenever targeting flexible or historically undruggable proteins.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-07" data-chapter="6" tabindex="0" aria-label="Chapter 07: Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 07</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="6">Listen from Ch. 07</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-07">Read Ch. 07 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water</h2>
+        <p class="s2s-brief-sub"><em>Chasing raw computer shape scores alone rewards sticky or misfolded proteins that fail in water; tuning design filters against real lab binding tests cuts cost per real hit.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why do most computer-designed protein binders fail when biologists actually make and test them in water?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Protein designers re-weight and filter candidates using real wet-lab binding results instead of raw computer confidence scores.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Chasing uncalibrated computer scores rewards designs that flatter the scorer instead of actually sticking in water.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Calibrate computer protein scores nonstop against real lab binding tests so every lab dollar buys real hits.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-08" data-chapter="7" tabindex="0" aria-label="Chapter 08: Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 08</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="7">Listen from Ch. 08</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-08">Read Ch. 08 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells</h2>
+        <p class="s2s-brief-sub"><em>Freezing intact cells requires tiny electron doses that yield very noisy 3D scans; self-supervised 3D vision spots real cell machines far better than rigid templates.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why is seeing proteins directly inside intact frozen cells so much harder than imaging purified proteins in a test tube?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Self-supervised 3D vision models learn recurring protein shapes straight from raw grainy cell scans without hand-built templates.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Hard radiation damage ceilings cap raw scan clarity, making rare tiny complexes hard to spot without better detectors.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Use self-supervised 3D cell scanning to map proteins inside real crowded cells rather than relying solely on purified crystals.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-09" data-chapter="8" tabindex="0" aria-label="Chapter 09: Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 09</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="8">Listen from Ch. 09</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-09">Read Ch. 09 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls</h2>
+        <p class="s2s-brief-sub"><em>Testing only the model&#x27;s top-predicted molecules every round traps drug search in local plateaus; spending part of every fast round to shrink uncertainty uncovers real leads.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why does testing only the model&#x27;s top-predicted drug molecules every round cause discovery campaigns to stall before reaching clinic strength?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Each lab round spends most tests on top drug picks and a planned share on uncertain molecules that sharpen the model.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Slow multi-month lab queues and pure top-picking lock drug search inside local dead ends.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Save a steady share of every lab round to shrink model uncertainty, and speed up lab turnaround first because cycle rate multiplies everything.</div>
+      </article>
+      <article class="s2s-brief-card" id="brief-10" data-chapter="9" tabindex="0" aria-label="Chapter 10: Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031">
+        <div class="s2s-card-top">
+          <div class="s2s-card-meta">
+            <span class="s2s-kicker">CHAPTER 10</span>
+            <span class="s2s-speaking-pill" aria-live="polite">NOW SPEAKING</span>
+          </div>
+          <div class="s2s-card-tools">
+            <button type="button" class="s2s-mini-btn s2s-play-ch" data-play-chapter="9">Listen from Ch. 10</button>
+            <a class="s2s-mini-link" href="whitepaper.html#sec-10">Read Ch. 10 in Whitepaper &rarr;</a>
+          </div>
+        </div>
+        <h2>Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031</h2>
+        <p class="s2s-brief-sub"><em>[3-5 Year Outlook] Between 2027 and 2031, real drug winners will combine fast automated wet labs, active cause-and-effect cell data, and real water binding physics.</em></p>
+        <div class="s2s-why-box">
+          <span class="s2s-why-label">WHY-QUESTION</span>
+          <p>Why will fast automated lab data and cycle speed build a stronger drug-discovery edge than bigger models alone over the next five years?</p>
+        </div>
+        <div class="s2s-grid-2">
+          <div class="s2s-inner-card">
+            <h3>What Happens</h3>
+            <p>Leading drug and biology teams wire fast knockout and binding lab loops directly into calibrated cell and moving-shape models.</p>
+          </div>
+          <div class="s2s-inner-card s2s-inner-rust">
+            <h3>Why It Breaks</h3>
+            <p>Teams stuck on slow multi-month lab queues cannot gather enough real causal feedback to beat biological uncertainty.</p>
+          </div>
+        </div>
+        <div class="s2s-takeaway"><strong>Takeaway:</strong> Pair every biological AI model with fast, causal, uncertainty-guided lab cycles — living biology always has the final vote.</div>
+      </article>
+  </main>
+
+  <nav aria-label="Signal-Desk Constellation" style="margin-top:36px;padding:18px 20px;background:#ece4d5;border:1px solid #dccfba;border-radius:10px;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;line-height:1.6;"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6f5c4e;margin-bottom:10px;">SIGNAL-DESK CONSTELLATION · ALL TEN LIVE SITES</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><a href="https://mehtama1234.github.io/frontier-signal-atlas/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Research Atlas Hub</a><a href="https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI for Systems</a><a href="https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI, Cognition & Society</a><a href="https://mehtama1234.github.io/rl-first-principles/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Reinforcement Learning</a><a href="https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Language Models & Reasoning</a><a href="https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Efficient AI & Chips</a><a href="https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Agent Harnesses & Safety</a><span style="font-weight:600;color:#9b4019;padding:3px 9px;border-radius:999px;background:#f5e6d3;border:1px solid #dccfba;">AI for Biology & Drugs</span><a href="https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">World Models & Video</a><a href="https://mehtama1234.github.io/ai-for-rd-40-startups/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">40 Science AI Startups</a></div></nav>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var CHAPTERS = [{"index": 0, "num": "01", "title": "Five Plain Steps Explain How Living Biology Limits AI Drug Discovery", "speech": "Chapter 1. Five Plain Steps Explain How Living Biology Limits AI Drug Discovery. Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests. Why-Question: Why can an AI predict protein shapes accurately yet still fail to predict whether a drug will work inside a living human cell? What happens: Biological models pair cell-level measurements with fast physical lab tests that verify real binding and cause-and-effect directly. Why it breaks: Models trained on narrow cell dishes or dry frozen crystals break when tested on unseen human tissues or moving targets. Takeaway: Use biological AI as an experiment planner paired with fast physical lab tests, never as a standalone oracle."}, {"index": 1, "num": "02", "title": "Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches", "speech": "Chapter 2. Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches. Averaging gene activity across a whole tissue blurs out cell-specific disease switches, while narrow population data hides rare genetic variants. Why-Question: Why does averaging gene activity across a whole tissue sample hide the exact gene switches that cause disease? What happens: Gene-reading models condition predictions on individual cell types and train across genetically diverse human groups. Why it breaks: Missing cell types or narrow population samples leave real disease switches invisible to the model. Takeaway: Measure gene switches cell by cell and balance human diversity before trusting genetic risk predictions."}, {"index": 2, "num": "03", "title": "Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights", "speech": "Chapter 3. Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights. Living cells pass signals across multi-step chemical chains; reusing shared layers across repeated loops tracks multi-step cascades without bloating model size. Why-Question: Why does a single quick pass through a model struggle to predict how a drug signal ripples across several steps inside a living cell? What happens: A virtual cell model passes cell state through shared layers across multiple repeated loops to trace multi-step chemical chains. Why it breaks: Fixed loop counts spend extra compute on simple one-step pathways unless loop depth stops early once signals settle. Takeaway: Use repeated shared-weight loops to model multi-step cell cascades without multiplying model memory."}, {"index": 3, "num": "04", "title": "Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders", "speech": "Chapter 4. Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders. Passive patient snapshots show dozens of genes moving together under shared stress; knocking out one gene at a time isolates the true levers worth drugging. Why-Question: Why do drug targets picked from passive patient gene correlations fail so often when tested in real clinics? What happens: Large lab screens knock out or nudge one gene at a time to measure direct cause-and-effect instead of passive co-movement. Why it breaks: Passive observational snapshots hold zero cause-and-effect proof and cannot tell a driver from a downstream passenger. Takeaway: Build drug-target models on active cause-and-effect lab screens rather than passive snapshots alone."}, {"index": 4, "num": "05", "title": "Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket", "speech": "Chapter 5. Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket. Dry co-folding models locate protein binding pockets accurately, yet ignoring individual trapped water molecules causes major errors when ranking drug binding strength. Why-Question: Why can a co-folding model place a small drug in the exact right protein pocket and still misjudge how tightly it sticks? What happens: Co-folding locates the binding pocket shape, and explicit water physics scores water bridges and displacement energy. Why it breaks: Ignoring real water physics breaks binding energy math and scrambles the rank order of similar drug candidates. Takeaway: Use co-folding for fast pocket shapes, but model explicit trapped waters before ranking drug binding strength."}, {"index": 5, "num": "06", "title": "Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss", "speech": "Chapter 6. Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss. Proteins breathe and flex nonstop at body temperature; sampling groups of realistic moving shapes exposes hidden drug pockets invisible in frozen crystal snapshots. Why-Question: Why do many important disease proteins look completely smooth and undruggable in frozen crystal pictures? What happens: Temperature-aware models generate groups of realistic moving protein shapes instead of one frozen resting picture. Why it breaks: Any single-pose predictor hides temporary pockets that never show up in frozen ground-state crystals. Takeaway: Sample moving warm protein shapes whenever targeting flexible or historically undruggable proteins."}, {"index": 6, "num": "07", "title": "Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water", "speech": "Chapter 7. Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water. Chasing raw computer shape scores alone rewards sticky or misfolded proteins that fail in water; tuning design filters against real lab binding tests cuts cost per real hit. Why-Question: Why do most computer-designed protein binders fail when biologists actually make and test them in water? What happens: Protein designers re-weight and filter candidates using real wet-lab binding results instead of raw computer confidence scores. Why it breaks: Chasing uncalibrated computer scores rewards designs that flatter the scorer instead of actually sticking in water. Takeaway: Calibrate computer protein scores nonstop against real lab binding tests so every lab dollar buys real hits."}, {"index": 7, "num": "08", "title": "Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells", "speech": "Chapter 8. Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells. Freezing intact cells requires tiny electron doses that yield very noisy 3D scans; self-supervised 3D vision spots real cell machines far better than rigid templates. Why-Question: Why is seeing proteins directly inside intact frozen cells so much harder than imaging purified proteins in a test tube? What happens: Self-supervised 3D vision models learn recurring protein shapes straight from raw grainy cell scans without hand-built templates. Why it breaks: Hard radiation damage ceilings cap raw scan clarity, making rare tiny complexes hard to spot without better detectors. Takeaway: Use self-supervised 3D cell scanning to map proteins inside real crowded cells rather than relying solely on purified crystals."}, {"index": 8, "num": "09", "title": "Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls", "speech": "Chapter 9. Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls. Testing only the model's top-predicted molecules every round traps drug search in local plateaus; spending part of every fast round to shrink uncertainty uncovers real leads. Why-Question: Why does testing only the model's top-predicted drug molecules every round cause discovery campaigns to stall before reaching clinic strength? What happens: Each lab round spends most tests on top drug picks and a planned share on uncertain molecules that sharpen the model. Why it breaks: Slow multi-month lab queues and pure top-picking lock drug search inside local dead ends. Takeaway: Save a steady share of every lab round to shrink model uncertainty, and speed up lab turnaround first because cycle rate multiplies everything."}, {"index": 9, "num": "10", "title": "Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031", "speech": "Chapter 10. Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031. [3-5 Year Outlook] Between 2027 and 2031, real drug winners will combine fast automated wet labs, active cause-and-effect cell data, and real water binding physics. Why-Question: Why will fast automated lab data and cycle speed build a stronger drug-discovery edge than bigger models alone over the next five years? What happens: Leading drug and biology teams wire fast knockout and binding lab loops directly into calibrated cell and moving-shape models. Why it breaks: Teams stuck on slow multi-month lab queues cannot gather enough real causal feedback to beat biological uncertainty. Takeaway: Pair every biological AI model with fast, causal, uncertainty-guided lab cycles — living biology always has the final vote."}];
+  var FULL_SCRIPT = "AI for Biology, Virtual Cells and Drug Discovery — 5-Minute Audio Brief & NotebookLM Study Script\n========================================================================\nreview_status: \"draft_awaiting_meaning_review\"\nclaims_allowed: false\nTopic Anchor: Virtual Cells + Protein Co-Folding + Wet-Lab Active Learning\nFormat: Plain-English spoken study script for browser audio or NotebookLM Audio Overviews.\n========================================================================\n\nCHAPTER 01: Five Plain Steps Explain How Living Biology Limits AI Drug Discovery\nSummary: Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests.\nWhy-Question: Why can an AI predict protein shapes accurately yet still fail to predict whether a drug will work inside a living human cell?\nWhat happens: Biological models pair cell-level measurements with fast physical lab tests that verify real binding and cause-and-effect directly.\nWhy it breaks: Models trained on narrow cell dishes or dry frozen crystals break when tested on unseen human tissues or moving targets.\nTakeaway: Use biological AI as an experiment planner paired with fast physical lab tests, never as a standalone oracle.\n\nCHAPTER 02: Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches\nSummary: Averaging gene activity across a whole tissue blurs out cell-specific disease switches, while narrow population data hides rare genetic variants.\nWhy-Question: Why does averaging gene activity across a whole tissue sample hide the exact gene switches that cause disease?\nWhat happens: Gene-reading models condition predictions on individual cell types and train across genetically diverse human groups.\nWhy it breaks: Missing cell types or narrow population samples leave real disease switches invisible to the model.\nTakeaway: Measure gene switches cell by cell and balance human diversity before trusting genetic risk predictions.\n\nCHAPTER 03: Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights\nSummary: Living cells pass signals across multi-step chemical chains; reusing shared layers across repeated loops tracks multi-step cascades without bloating model size.\nWhy-Question: Why does a single quick pass through a model struggle to predict how a drug signal ripples across several steps inside a living cell?\nWhat happens: A virtual cell model passes cell state through shared layers across multiple repeated loops to trace multi-step chemical chains.\nWhy it breaks: Fixed loop counts spend extra compute on simple one-step pathways unless loop depth stops early once signals settle.\nTakeaway: Use repeated shared-weight loops to model multi-step cell cascades without multiplying model memory.\n\nCHAPTER 04: Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders\nSummary: Passive patient snapshots show dozens of genes moving together under shared stress; knocking out one gene at a time isolates the true levers worth drugging.\nWhy-Question: Why do drug targets picked from passive patient gene correlations fail so often when tested in real clinics?\nWhat happens: Large lab screens knock out or nudge one gene at a time to measure direct cause-and-effect instead of passive co-movement.\nWhy it breaks: Passive observational snapshots hold zero cause-and-effect proof and cannot tell a driver from a downstream passenger.\nTakeaway: Build drug-target models on active cause-and-effect lab screens rather than passive snapshots alone.\n\nCHAPTER 05: Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket\nSummary: Dry co-folding models locate protein binding pockets accurately, yet ignoring individual trapped water molecules causes major errors when ranking drug binding strength.\nWhy-Question: Why can a co-folding model place a small drug in the exact right protein pocket and still misjudge how tightly it sticks?\nWhat happens: Co-folding locates the binding pocket shape, and explicit water physics scores water bridges and displacement energy.\nWhy it breaks: Ignoring real water physics breaks binding energy math and scrambles the rank order of similar drug candidates.\nTakeaway: Use co-folding for fast pocket shapes, but model explicit trapped waters before ranking drug binding strength.\n\nCHAPTER 06: Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss\nSummary: Proteins breathe and flex nonstop at body temperature; sampling groups of realistic moving shapes exposes hidden drug pockets invisible in frozen crystal snapshots.\nWhy-Question: Why do many important disease proteins look completely smooth and undruggable in frozen crystal pictures?\nWhat happens: Temperature-aware models generate groups of realistic moving protein shapes instead of one frozen resting picture.\nWhy it breaks: Any single-pose predictor hides temporary pockets that never show up in frozen ground-state crystals.\nTakeaway: Sample moving warm protein shapes whenever targeting flexible or historically undruggable proteins.\n\nCHAPTER 07: Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water\nSummary: Chasing raw computer shape scores alone rewards sticky or misfolded proteins that fail in water; tuning design filters against real lab binding tests cuts cost per real hit.\nWhy-Question: Why do most computer-designed protein binders fail when biologists actually make and test them in water?\nWhat happens: Protein designers re-weight and filter candidates using real wet-lab binding results instead of raw computer confidence scores.\nWhy it breaks: Chasing uncalibrated computer scores rewards designs that flatter the scorer instead of actually sticking in water.\nTakeaway: Calibrate computer protein scores nonstop against real lab binding tests so every lab dollar buys real hits.\n\nCHAPTER 08: Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells\nSummary: Freezing intact cells requires tiny electron doses that yield very noisy 3D scans; self-supervised 3D vision spots real cell machines far better than rigid templates.\nWhy-Question: Why is seeing proteins directly inside intact frozen cells so much harder than imaging purified proteins in a test tube?\nWhat happens: Self-supervised 3D vision models learn recurring protein shapes straight from raw grainy cell scans without hand-built templates.\nWhy it breaks: Hard radiation damage ceilings cap raw scan clarity, making rare tiny complexes hard to spot without better detectors.\nTakeaway: Use self-supervised 3D cell scanning to map proteins inside real crowded cells rather than relying solely on purified crystals.\n\nCHAPTER 09: Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls\nSummary: Testing only the model's top-predicted molecules every round traps drug search in local plateaus; spending part of every fast round to shrink uncertainty uncovers real leads.\nWhy-Question: Why does testing only the model's top-predicted drug molecules every round cause discovery campaigns to stall before reaching clinic strength?\nWhat happens: Each lab round spends most tests on top drug picks and a planned share on uncertain molecules that sharpen the model.\nWhy it breaks: Slow multi-month lab queues and pure top-picking lock drug search inside local dead ends.\nTakeaway: Save a steady share of every lab round to shrink model uncertainty, and speed up lab turnaround first because cycle rate multiplies everything.\n\nCHAPTER 10: Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031\nSummary: [3-5 Year Outlook] Between 2027 and 2031, real drug winners will combine fast automated wet labs, active cause-and-effect cell data, and real water binding physics.\nWhy-Question: Why will fast automated lab data and cycle speed build a stronger drug-discovery edge than bigger models alone over the next five years?\nWhat happens: Leading drug and biology teams wire fast knockout and binding lab loops directly into calibrated cell and moving-shape models.\nWhy it breaks: Teams stuck on slow multi-month lab queues cannot gather enough real causal feedback to beat biological uncertainty.\nTakeaway: Pair every biological AI model with fast, causal, uncertainty-guided lab cycles — living biology always has the final vote.\n\nEnd of script. Source tracking note: review_status = \"draft_awaiting_meaning_review\" | claims_allowed = false.\n";
+
+  var playPauseBtn = document.getElementById("s2sPlayPause");
+  var stopBtn = document.getElementById("s2sStop");
+  var copyBtn = document.getElementById("s2sCopyScript");
+  var statusEl = document.getElementById("s2sPlayerStatus");
+  var progressEl = document.getElementById("s2sProgressFill");
+  var fallbackEl = document.getElementById("s2sFallbackNote");
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll(".s2s-speed-btn"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".s2s-brief-card"));
+
+  var hasSpeech = (typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined");
+  var rate = 1.0;
+  var currentIndex = 0;
+  var isPlaying = false;
+  var isPaused = false;
+  var speakGeneration = 0;
+
+  if (!hasSpeech) {
+    fallbackEl.classList.add("is-visible");
+    playPauseBtn.disabled = true;
+    stopBtn.disabled = true;
+    statusEl.textContent = "SPEECH UNAVAILABLE · DOWNLOAD OR COPY SCRIPT BELOW";
+  }
+
+  function setCardHighlight(idx) {
+    cards.forEach(function (card, i) {
+      if (idx === i && (isPlaying || isPaused)) {
+        card.classList.add("is-playing");
+      } else {
+        card.classList.remove("is-playing");
+      }
+    });
+  }
+
+  function updateUI() {
+    if (!hasSpeech) return;
+    if (isPlaying && !isPaused) {
+      playPauseBtn.textContent = "Pause";
+      statusEl.textContent = "PLAYING · CHAPTER " + CHAPTERS[currentIndex].num + " OF " + CHAPTERS.length + " (" + rate + "x)";
+      progressEl.style.width = (((currentIndex + 1) / CHAPTERS.length) * 100) + "%";
+    } else if (isPaused) {
+      playPauseBtn.textContent = "Resume";
+      statusEl.textContent = "PAUSED · CHAPTER " + CHAPTERS[currentIndex].num + " OF " + CHAPTERS.length;
+    } else {
+      playPauseBtn.textContent = "Listen Aloud";
+      statusEl.textContent = "READY · 10 CHAPTERS · CLICK ANY CARD OR PRESS LISTEN ALOUD";
+      progressEl.style.width = "0%";
+    }
+    setCardHighlight(currentIndex);
+  }
+
+  function speakFrom(idx) {
+    if (!hasSpeech) {
+      fallbackEl.classList.add("is-visible");
+      return;
+    }
+    if (idx < 0 || idx >= CHAPTERS.length) {
+      stopPlayback();
+      return;
+    }
+    speakGeneration += 1;
+    var myGen = speakGeneration;
+    window.speechSynthesis.cancel();
+
+    currentIndex = idx;
+    isPlaying = true;
+    isPaused = false;
+    updateUI();
+
+    var utt = new SpeechSynthesisUtterance(CHAPTERS[idx].speech);
+    utt.rate = rate;
+    utt.lang = "en-US";
+    utt.onend = function () {
+      if (myGen !== speakGeneration) return;
+      if (currentIndex + 1 < CHAPTERS.length) {
+        speakFrom(currentIndex + 1);
+      } else {
+        isPlaying = false;
+        isPaused = false;
+        currentIndex = 0;
+        updateUI();
+      }
+    };
+    utt.onerror = function () {
+      if (myGen !== speakGeneration) return;
+      isPlaying = false;
+      isPaused = false;
+      updateUI();
+    };
+    window.speechSynthesis.speak(utt);
+  }
+
+  function stopPlayback() {
+    speakGeneration += 1;
+    if (hasSpeech) {
+      window.speechSynthesis.cancel();
+    }
+    isPlaying = false;
+    isPaused = false;
+    currentIndex = 0;
+    updateUI();
+  }
+
+  playPauseBtn.addEventListener("click", function () {
+    if (!hasSpeech) {
+      fallbackEl.classList.add("is-visible");
+      return;
+    }
+    if (!isPlaying && !isPaused) {
+      speakFrom(currentIndex);
+    } else if (isPlaying && !isPaused) {
+      window.speechSynthesis.pause();
+      isPaused = true;
+      updateUI();
+    } else if (isPaused) {
+      window.speechSynthesis.resume();
+      isPaused = false;
+      updateUI();
+    }
+  });
+
+  stopBtn.addEventListener("click", stopPlayback);
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      rate = parseFloat(btn.getAttribute("data-rate")) || 1.0;
+      speedBtns.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      if (isPlaying && !isPaused) {
+        speakFrom(currentIndex);
+      } else {
+        updateUI();
+      }
+    });
+  });
+
+  cards.forEach(function (card) {
+    var chIdx = parseInt(card.getAttribute("data-chapter"), 10) || 0;
+    card.addEventListener("click", function (ev) {
+      if (ev.target && ev.target.closest("a")) return;
+      speakFrom(chIdx);
+    });
+    card.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") {
+        if (ev.target && ev.target.closest("a, button")) return;
+        ev.preventDefault();
+        speakFrom(chIdx);
+      }
+    });
+  });
+
+  function showCopied() {
+    copyBtn.textContent = "Copied";
+    copyBtn.classList.add("s2s-pbtn-copied");
+    window.setTimeout(function () {
+      copyBtn.textContent = "Copy Full Script";
+      copyBtn.classList.remove("s2s-pbtn-copied");
+    }, 1800);
+  }
+
+  copyBtn.addEventListener("click", function () {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(FULL_SCRIPT).then(showCopied).catch(function () {
+        fallbackCopy(FULL_SCRIPT);
+      });
+    } else {
+      fallbackCopy(FULL_SCRIPT);
+    }
+  });
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      showCopied();
+    } finally {
+      document.body.removeChild(ta);
+    }
+  }
+
+  window.addEventListener("beforeunload", function () {
+    if (hasSpeech) window.speechSynthesis.cancel();
+  });
+})();
+</script>
+</body>
+</html>
