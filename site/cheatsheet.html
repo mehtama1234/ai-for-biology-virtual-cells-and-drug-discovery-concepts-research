@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI for Biology, Virtual Cells and Drug Discovery — 1-Page Quick-Reference Cheat Sheet</title>
+<meta name="description" content="Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests."/>
+<meta property="og:title" content="AI for Biology, Virtual Cells and Drug Discovery — 1-Page Quick-Reference Cheat Sheet"/>
+<meta property="og:description" content="Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests."/>
+<meta property="og:type" content="website"/>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("s2s/fonts/fraunces-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("s2s/fonts/fraunces-latin-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("s2s/fonts/inter-tight-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+  src: url("s2s/fonts/inter-tight-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("s2s/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+  src: url("s2s/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");
+}
+
+:root {
+  --cs-page: var(--s2s-page, #f4ede1);
+  --cs-paper: var(--s2s-paper, #fbf8f2);
+  --cs-sand: var(--s2s-sand, #ece4d5);
+  --cs-line: var(--s2s-line, #dccfba);
+  --cs-ink: var(--s2s-ink, #211a16);
+  --cs-muted: var(--s2s-muted, #54493f);
+  --cs-espresso: var(--s2s-espresso, #3a2e26);
+  --cs-rust: var(--s2s-rust, #9b4019);
+  --cs-crema: var(--s2s-peach, #e3b98f);
+  --cs-tint: #f5e6d3;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--cs-page);
+}
+
+body {
+  margin: 0;
+  background: var(--cs-page);
+  color: var(--cs-ink);
+  font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.48;
+  overflow-x: hidden;
+}
+
+.cs-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 22px 44px;
+}
+
+/* Compact top nav bar */
+.s2s-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 0 0 12px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--cs-line);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+}
+
+.s2s-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.s2s-nav-links a {
+  color: var(--cs-espresso);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.s2s-nav-links a:hover,
+.s2s-nav-links a:focus-visible {
+  color: var(--cs-rust);
+  border-color: var(--cs-line);
+  background: var(--cs-paper);
+  outline: none;
+}
+
+.s2s-nav-links a.is-active {
+  color: var(--cs-paper);
+  background: var(--cs-espresso);
+  border-color: var(--cs-espresso);
+}
+
+.cs-print-btn {
+  flex: 0 0 auto;
+  appearance: none;
+  border: 1.5px solid var(--cs-rust);
+  background: var(--cs-rust);
+  color: var(--cs-paper);
+  border-radius: 6px;
+  padding: 6px 13px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.cs-print-btn:hover,
+.cs-print-btn:focus-visible {
+  background: var(--cs-espresso);
+  border-color: var(--cs-espresso);
+  outline: none;
+}
+
+/* Header */
+.cs-hero {
+  padding: 0 0 14px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--cs-espresso);
+}
+
+.cs-kicker {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cs-rust);
+}
+
+.cs-hero h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(24px, 3.2vw, 34px);
+  line-height: 1.12;
+  margin: 6px 0 8px;
+  color: var(--cs-espresso);
+}
+
+.cs-hook {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+  font-size: 15.5px;
+  line-height: 1.4;
+  color: var(--cs-muted);
+  max-width: 96ch;
+}
+
+/* Dense 2-column chapter grid */
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cs-card {
+  background: var(--cs-paper);
+  border: 1px solid var(--cs-line);
+  border-radius: 8px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 2px 0 rgba(58, 46, 38, 0.05);
+}
+
+.cs-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cs-badge {
+  display: inline-block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--cs-rust);
+  background: var(--cs-sand);
+  border: 1px solid var(--cs-line);
+  border-radius: 4px;
+  padding: 1px 7px;
+}
+
+.cs-read-link {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--cs-rust);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cs-read-link:hover,
+.cs-read-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  outline: none;
+}
+
+.cs-card-title {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 400;
+  font-size: 16.5px;
+  line-height: 1.22;
+  color: var(--cs-espresso);
+}
+
+.cs-card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cs-card-title a:hover,
+.cs-card-title a:focus-visible {
+  color: var(--cs-rust);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  outline: none;
+}
+
+.cs-lbl {
+  display: block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.cs-field p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.42;
+  overflow-wrap: anywhere;
+}
+
+.cs-why .cs-lbl {
+  color: var(--cs-muted);
+}
+
+.cs-why p {
+  color: var(--cs-ink);
+}
+
+.cs-breaks {
+  background: var(--cs-tint);
+  border-left: 3px solid var(--cs-rust);
+  border-radius: 0 5px 5px 0;
+  padding: 6px 9px;
+}
+
+.cs-breaks .cs-lbl {
+  color: var(--cs-rust);
+}
+
+.cs-breaks p {
+  color: var(--cs-espresso);
+}
+
+.cs-takeaway {
+  margin-top: auto;
+  background: var(--cs-espresso);
+  color: var(--cs-paper);
+  border-radius: 5px;
+  padding: 7px 10px;
+}
+
+.cs-takeaway .cs-lbl {
+  color: var(--cs-crema);
+}
+
+.cs-takeaway p {
+  margin: 0;
+  font-size: 12.8px;
+  line-height: 1.38;
+  color: var(--cs-paper);
+  overflow-wrap: anywhere;
+}
+
+/* Quiet source tracking footer */
+.cs-footer {
+  margin-top: 22px;
+  padding-top: 10px;
+  border-top: 1px solid var(--cs-line);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--cs-muted);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .cs-wrap {
+    padding: 14px 14px 36px;
+  }
+  .cs-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .s2s-nav {
+    gap: 8px;
+  }
+  .s2s-nav-links {
+    gap: 4px 6px;
+  }
+  .s2s-nav-links a {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
+}
+
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.3in 0.35in;
+  }
+  html, body {
+    background: #fbf8f2 !important;
+    color: #211a16 !important;
+    font-size: 10.5px;
+    line-height: 1.3;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .s2s-nav,
+  .s2s-jump-trigger,
+  .s2s-jump-overlay,
+  .cs-read-link,
+  .no-print {
+    display: none !important;
+  }
+  .cs-wrap {
+    max-width: 100%;
+    padding: 0;
+  }
+  .cs-hero {
+    padding: 0 0 6px;
+    margin-bottom: 8px;
+    border-bottom: 1.5px solid #3a2e26;
+  }
+  .cs-kicker {
+    font-size: 8.5px;
+  }
+  .cs-hero h1 {
+    font-size: 18px;
+    margin: 2px 0 3px;
+  }
+  .cs-hook {
+    font-size: 10.5px;
+    line-height: 1.3;
+  }
+  .cs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 7px;
+  }
+  .cs-card {
+    padding: 7px 9px;
+    gap: 4px;
+    border-radius: 5px;
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .cs-badge {
+    font-size: 8.5px;
+    padding: 0 5px;
+  }
+  .cs-card-title {
+    font-size: 11.8px;
+    line-height: 1.18;
+  }
+  .cs-lbl {
+    font-size: 7.5px;
+    margin-bottom: 1px;
+  }
+  .cs-field p {
+    font-size: 9.5px;
+    line-height: 1.28;
+  }
+  .cs-breaks {
+    padding: 4px 6px;
+  }
+  .cs-takeaway {
+    padding: 4px 7px;
+  }
+  .cs-takeaway p {
+    font-size: 9.5px;
+    line-height: 1.28;
+  }
+  .cs-footer {
+    margin-top: 8px;
+    padding-top: 5px;
+    font-size: 8px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="cs-wrap">
+  <nav class="s2s-nav no-print" aria-label="Guide navigation">
+    <div class="s2s-nav-links">
+      <a href="index.html">Overview</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <a href="playground.html">Interactive Lab</a>
+      <a href="quiz.html">Mastery Check</a>
+      <a href="briefing.html">Audio Brief</a>
+      <a href="cheatsheet.html" class="is-active" aria-current="page">Cheat Sheet</a>
+    </div>
+    <button type="button" class="cs-print-btn" onclick="window.print()">Print Cheat Sheet</button>
+  </nav>
+
+  <header class="cs-hero">
+    <div class="cs-kicker">1-PAGE QUICK-REFERENCE CHEAT SHEET &#183; 10 CORE CHAPTERS</div>
+    <h1>AI for Biology, Virtual Cells and Drug Discovery</h1>
+    <p class="cs-hook">Virtual biology models succeed only when grounded in single-cell causality, real water physics, moving protein shapes, and fast physical lab tests.</p>
+  </header>
+
+  <main class="cs-grid" aria-label="Chapter quick-reference cards">
+      <article class="cs-card" id="ch-01">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#01</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-01">Read Section 01 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-01">Five Plain Steps Explain How Living Biology Limits AI Drug Discovery</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why can an AI predict protein shapes accurately yet still fail to predict whether a drug will work inside a living human cell?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Models trained on narrow cell dishes or dry frozen crystals break when tested on unseen human tissues or moving targets.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Use biological AI as an experiment planner paired with fast physical lab tests, never as a standalone oracle.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-02">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#02</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-02">Read Section 02 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-02">Single-Cell Reading and Diverse Human Data Expose Hidden Gene Switches</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why does averaging gene activity across a whole tissue sample hide the exact gene switches that cause disease?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Missing cell types or narrow population samples leave real disease switches invisible to the model.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Measure gene switches cell by cell and balance human diversity before trusting genetic risk predictions.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-03">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#03</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-03">Read Section 03 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-03">Looped Virtual Cells Trace Multi-Step Cell Signals With Compact Shared Weights</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why does a single quick pass through a model struggle to predict how a drug signal ripples across several steps inside a living cell?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Fixed loop counts spend extra compute on simple one-step pathways unless loop depth stops early once signals settle.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Use repeated shared-weight loops to model multi-step cell cascades without multiplying model memory.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-04">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#04</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-04">Read Section 04 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-04">Active Gene-Knockout Tests Separate True Disease Causes From Innocent Bystanders</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why do drug targets picked from passive patient gene correlations fail so often when tested in real clinics?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Passive observational snapshots hold zero cause-and-effect proof and cannot tell a driver from a downstream passenger.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Build drug-target models on active cause-and-effect lab screens rather than passive snapshots alone.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-05">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#05</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-05">Read Section 05 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-05">Trapped Water Molecules Decide How Tightly a Drug Binds Its Protein Pocket</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why can a co-folding model place a small drug in the exact right protein pocket and still misjudge how tightly it sticks?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Ignoring real water physics breaks binding energy math and scrambles the rank order of similar drug candidates.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Use co-folding for fast pocket shapes, but model explicit trapped waters before ranking drug binding strength.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-06">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#06</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-06">Read Section 06 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-06">Moving Shape Ensembles Reveal Hidden Drug Pockets That Frozen Crystals Miss</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why do many important disease proteins look completely smooth and undruggable in frozen crystal pictures?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Any single-pose predictor hides temporary pockets that never show up in frozen ground-state crystals.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Sample moving warm protein shapes whenever targeting flexible or historically undruggable proteins.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-07">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#07</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-07">Read Section 07 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-07">Calibrating Designed Binders on Real Lab Assays Stops Proxy Failures in Water</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why do most computer-designed protein binders fail when biologists actually make and test them in water?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Chasing uncalibrated computer scores rewards designs that flatter the scorer instead of actually sticking in water.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Calibrate computer protein scores nonstop against real lab binding tests so every lab dollar buys real hits.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-08">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#08</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-08">Read Section 08 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-08">Self-Supervised 3D Cell Scans Map Working Proteins Inside Intact Frozen Cells</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why is seeing proteins directly inside intact frozen cells so much harder than imaging purified proteins in a test tube?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Hard radiation damage ceilings cap raw scan clarity, making rare tiny complexes hard to spot without better detectors.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Use self-supervised 3D cell scanning to map proteins inside real crowded cells rather than relying solely on purified crystals.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-09">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#09</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-09">Read Section 09 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-09">Splitting Lab Rounds Between Top Picks and Learning Probes Breaks Discovery Stalls</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why does testing only the model&#x27;s top-predicted drug molecules every round cause discovery campaigns to stall before reaching clinic strength?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Slow multi-month lab queues and pure top-picking lock drug search inside local dead ends.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Save a steady share of every lab round to shrink model uncertainty, and speed up lab turnaround first because cycle rate multiplies everything.</p>
+        </div>
+      </article>
+      <article class="cs-card" id="ch-10">
+        <div class="cs-card-top">
+          <span class="cs-badge s2s-num">#10</span>
+          <a class="cs-read-link" href="whitepaper.html#sec-10">Read Section 10 &#8594;</a>
+        </div>
+        <h2 class="cs-card-title"><a href="whitepaper.html#sec-10">Fast Wet-Lab Cause-and-Effect Loops Will Separate Real Drugs From Computer Demos Through 2031</a></h2>
+        <div class="cs-field cs-why">
+          <span class="cs-lbl">Core Why-Question</span>
+          <p>Why will fast automated lab data and cycle speed build a stronger drug-discovery edge than bigger models alone over the next five years?</p>
+        </div>
+        <div class="cs-field cs-breaks">
+          <span class="cs-lbl">Where It Breaks</span>
+          <p>Teams stuck on slow multi-month lab queues cannot gather enough real causal feedback to beat biological uncertainty.</p>
+        </div>
+        <div class="cs-takeaway">
+          <span class="cs-lbl">1-Line Takeaway</span>
+          <p>Pair every biological AI model with fast, causal, uncertainty-guided lab cycles — living biology always has the final vote.</p>
+        </div>
+      </article>
+  </main>
+
+  <footer class="cs-footer">
+    Source tracking: review_status: "draft_awaiting_meaning_review" &#183; claims_allowed: false &#183; Compiled verbatim from content/first-principles-canonical.md.
+  </footer>
+</div>
+<script src="s2s/kit/s2s-jump.js" defer></script>
+</body>
+</html>
