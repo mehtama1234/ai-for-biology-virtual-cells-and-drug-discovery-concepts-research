@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sources &amp; Evidence · AI for Biology, Virtual Cells and Drug Discovery</title>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+  @font-face{font-family:"Fraunces";font-style:normal;font-weight:400;font-display:swap;src:url("s2s/fonts/fraunces-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"Fraunces";font-style:italic;font-weight:400;font-display:swap;src:url("s2s/fonts/fraunces-latin-400-italic.woff2") format("woff2")}
+  @font-face{font-family:"Inter Tight";font-style:normal;font-weight:400;font-display:swap;src:url("s2s/fonts/inter-tight-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"Inter Tight";font-style:normal;font-weight:500;font-display:swap;src:url("s2s/fonts/inter-tight-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url("s2s/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url("s2s/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2")}
+  :root {
+    --p2c-page: #f4ede1; --p2c-paper: #fbf8f2; --p2c-sand: #ece4d5; --p2c-line: #dccfba;
+    --p2c-ink: #211a16; --p2c-esp: #3a2e26; --p2c-esp-2: #4a3a2f; --p2c-mute: #54493f;
+    --p2c-rust: #9b4019; --p2c-peach: #e3b98f; --p2c-peach-deep: #d3a273; --p2c-tint: #f5e6d3;
+    --p2c-mid: #8f7d69; --p2c-on-dark: #f4ede1; --p2c-on-dark-mute: #c9b8a2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--p2c-page); color: var(--p2c-ink); font-family: "Inter Tight", system-ui, sans-serif; line-height: 1.58; overflow-x: hidden; }
+  .s2s-wrap { max-width: 1100px; margin: 0 auto; padding: 28px 24px 60px; }
+  .s2s-nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--p2c-line); font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--p2c-mute); }
+  .s2s-nav-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .s2s-nav a { color: var(--p2c-rust); text-decoration: none; font-weight: 500; }
+  .s2s-nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .s2s-nav a.is-active { color: var(--p2c-esp); background: var(--p2c-tint); border: 1px solid var(--p2c-line); padding: 4px 10px; border-radius: 999px; }
+
+  .s2s-hero { padding: 24px 0 20px; border-bottom: 2px solid var(--p2c-esp); }
+  .s2s-kicker { font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--p2c-rust); font-weight: 500; }
+  .s2s-hero h1 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: clamp(28px, 4vw, 42px); line-height: 1.12; margin: 8px 0 10px; color: var(--p2c-esp); }
+  .s2s-sub { font-family: "Fraunces", Georgia, serif; font-size: 18px; color: var(--p2c-mute); margin: 0; max-width: 780px; line-height: 1.44; }
+
+  .ev-band { background: var(--p2c-esp); color: var(--p2c-on-dark); border-radius: 10px; padding: 22px 26px; margin: 24px 0; border: 1px solid var(--p2c-esp-2); }
+  .ev-band .s2s-kicker { color: var(--p2c-peach); }
+  .ev-band h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 22px; color: var(--p2c-on-dark); margin: 6px 0 8px; line-height: 1.24; }
+  .ev-band > p { color: var(--p2c-on-dark-mute); margin: 0 0 16px; font-size: 14.5px; line-height: 1.5; }
+  .ev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  .ev-tile { background: var(--p2c-esp-2); border: 1px solid rgba(227, 185, 143, 0.32); border-radius: 8px; padding: 14px 16px; }
+  .ev-pill { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 4px; margin-bottom: 8px; }
+  .ev-pill-paper { background: var(--p2c-peach); color: var(--p2c-ink); }
+  .ev-pill-local { background: var(--p2c-paper); color: var(--p2c-esp); }
+  .ev-pill-outlook { background: var(--p2c-rust); color: var(--p2c-paper); }
+  .ev-tile p { margin: 0; font-size: 13.5px; color: var(--p2c-on-dark-mute); line-height: 1.45; }
+
+  .sec-block { margin: 28px 0; }
+  .sec-head { margin-bottom: 14px; }
+  .sec-head h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 24px; color: var(--p2c-esp); margin: 6px 0 6px; line-height: 1.2; }
+  .sec-head p { margin: 0; font-size: 14.5px; color: var(--p2c-mute); max-width: 78ch; }
+
+  .src-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; }
+  .src-card { background: var(--p2c-paper); border: 1px solid var(--p2c-line); border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .src-tag { align-self: flex-start; font-family: "JetBrains Mono", monospace; font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--p2c-rust); background: var(--p2c-tint); border: 1px solid var(--p2c-line); padding: 2px 8px; border-radius: 999px; }
+  .src-card h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 17px; line-height: 1.3; margin: 2px 0 0; color: var(--p2c-esp); overflow-wrap: anywhere; }
+  .src-card h3 a { color: var(--p2c-esp); text-decoration: underline; text-decoration-color: var(--p2c-peach-deep); text-underline-offset: 3px; }
+  .src-card h3 a:hover { color: var(--p2c-rust); text-decoration-color: var(--p2c-rust); }
+  .src-meta { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-mute); line-height: 1.45; overflow-wrap: anywhere; }
+  .src-sum { margin: 4px 0 0; font-size: 13.5px; color: var(--p2c-ink); line-height: 1.48; }
+
+  .vz-fig { margin: 22px 0; padding: 18px 20px; border: 1px solid var(--p2c-line); border-radius: 10px; background: var(--p2c-paper); }
+  .vz-fig-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .count-pill { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-esp); background: var(--p2c-sand); border: 1px solid var(--p2c-line); padding: 3px 10px; border-radius: 999px; }
+  .vz-tab-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }
+  .vz-tab { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 8px; }
+  .vz-tab th, .vz-tab td { text-align: left; padding: 8px 10px; border-top: 1px solid var(--p2c-line); vertical-align: top; }
+  .vz-tab thead th { font-family: "JetBrains Mono", monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--p2c-mute); background: var(--p2c-sand); white-space: nowrap; }
+  .cat-pill { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 10.5px; color: var(--p2c-esp); background: var(--p2c-sand); border: 1px solid var(--p2c-line); padding: 2px 7px; border-radius: 4px; white-space: nowrap; }
+  .path-code { font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: var(--p2c-ink); word-break: break-word; }
+  .sha-code { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-rust); white-space: nowrap; }
+  .vz-fig figcaption { font-size: 12.5px; color: var(--p2c-mute); margin-top: 12px; line-height: 1.45; }
+
+  footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--p2c-line); font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-mute); line-height: 1.6; }
+
+  @media (max-width: 640px) {
+    .s2s-wrap { padding: 18px 16px 44px; }
+    .ev-band { padding: 18px 16px; }
+    .vz-fig { padding: 14px 12px; }
+    .src-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="s2s-wrap">
+  <nav class="s2s-nav" aria-label="Primary">
+    <span>VIRTUAL CELLS, STRUCTURAL BIOLOGY &amp; DRUG DISCOVERY</span>
+    <div class="s2s-nav-links">
+      <a href="index.html">Overview</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <a href="deck.html">Keynote Deck</a>
+      <a href="playground.html">Interactive Lab</a>
+      <a href="quiz.html">Mastery Check</a>
+      <a href="sources.html" class="is-active" aria-current="page">Sources</a>
+    </div>
+  </nav>
+
+  <header class="s2s-hero">
+    <div class="s2s-kicker">VERIFIED SOURCES &amp; LOCAL FINGERPRINTS</div>
+    <h1>Sources &amp; Evidence</h1>
+    <p class="s2s-sub"><em>Every published biology paper, benchmark study, and pinned local file backing this guide — with real file sizes and SHA-256 fingerprints computed directly from disk.</em></p>
+  </header>
+
+  <section class="ev-band" aria-label="Evidence Separation Card">
+    <div class="s2s-kicker">EVIDENCE SEPARATION RULES</div>
+    <h2>Three Clear Labels Separate Published Facts, Local Checks, and Multi-Year Outlooks</h2>
+    <p>Every claim across the Overview, Whitepaper, Keynote Deck, Interactive Lab, and Mastery Check belongs to one of three buckets so published evidence never blurs into speculation.</p>
+    <div class="ev-grid">
+      <div class="ev-tile">
+        <span class="ev-pill ev-pill-paper">[Published Paper]</span>
+        <p>External peer-reviewed papers, public preprints, university lectures, or disclosed startup filings pinned in this repository.</p>
+      </div>
+      <div class="ev-tile">
+        <span class="ev-pill ev-pill-local">[Local Check]</span>
+        <p>Repeatable small-scale Python simulations, interactive browser models, and file-hash checks run directly on this machine.</p>
+      </div>
+      <div class="ev-tile">
+        <span class="ev-pill ev-pill-outlook">[3–5 Year Outlook]</span>
+        <p>Forward-looking engineering and market judgments through 2031, clearly flagged as judgment rather than settled measurement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-block" aria-label="Verified Primary Sources and Reference Anchors">
+    <div class="sec-head">
+      <div class="s2s-kicker">VERIFIED PRIMARY SOURCES &amp; REFERENCE ANCHORS</div>
+      <h2>Anchored Papers, Courses, and Dossiers (9)</h2>
+      <p>In addition to the 12 pinned primary briefs and manifests listed below, the repository pins 94 individual practitioner posts inside the uploaded LinkedIn archive manifest.</p>
+    </div>
+    <div class="src-grid">
+      <article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease" target="_blank" rel="noopener">AlphaGenome 2: Condition-Specific Single-Cell Regulatory Genomics and Population Ancestry Gaps (Nov 2026)</a></h3><div class="src-meta">Google DeepMind, Pavol Drotar, Elliot Hershberg, Gerardo Jimenez-Sanchez · 2026</div><p class="src-sum">AlphaGenome 1 accepted 1-megabase (1 Mb) DNA sequence trained on bulk tissue tracks.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://divergencelabs.com/publications/vhh-benchmark.pdf" target="_blank" rel="noopener">BindCraft2 Wet-Lab VHH Nanobody Benchmark, PartialCraft, and Disordered Targets (Dec 2026)</a></h3><div class="src-meta">Deniz Kavi, Samuel Sledzieski, Bowen Jing, Joshua Hardy et al. · 2026</div><p class="src-sum">Partner Wet-Lab Team &amp; Benchling VHH Benchmark (Dec 14, 2026): Experimentally tested 7 open de novo nanobody (VHH) design tools in real wet-lab binding assays; BindCraft2 topped the wet-lab leaderboard (and Tamarind Bio accelerated it 2x).</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://www.nature.com/articles/s41592-026-03356-8" target="_blank" rel="noopener">Genome-Scale Causal gene-edit Data Worlds (Arc Institute) and scConcept (Nov-Dec 2026)</a></h3><div class="src-meta">Hani Goodarzi (Arc Institute), Fabian Theis (Helmholtz Munich) · 2026</div><p class="src-sum">Nature Methods 2026 Methods of the Year (Arc Institute / Hani Goodarzi, Dec 4, 2026): Observational single-cell atlases capture correlation, not causal intervention; genome-scale gene-edit data worlds are required to predict unseen gene-knockout and drug re</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://omsf.substack.com/p/bringing-water-into-biomolecular" target="_blank" rel="noopener">Co-Folding Reality Check: Explicit Structural Waters and Enzyme Active-Site Geometry (Nov 2026)</a></h3><div class="src-meta">Woody Sherman, Ariane Nunes Alves, Daniil Lepikhov · 2026</div><p class="src-sum">Active-site audit (JCIM Nov 17, 2026, Ariane Nunes Alves &amp; Daniil Lepikhov): Co-folding models (AlphaFold 3, Boltz-2) accurately localize enzyme active pockets, yet miss fine catalytic side-chain geometry needed for reaction mechanism and tight affinity rankin</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="http://arxiv.org/abs/2611.35228" target="_blank" rel="noopener">CryoDINO: Self-Supervised 3D Foundation Model for Cryo-Electron Tomography (Nov 2026)</a></h3><div class="src-meta">Bo Wang et al. · 2026</div><p class="src-sum">Cryo-electron tomography (cryo-ET) images intact cells in 3D, but extreme imaging noise and missing-wedge artifacts make manual membrane tracing and particle picking painfully slow.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3>Dual-Decision Wet-Lab Active Learning and $27B 2026 AI Biopharma Economics (Nov-Dec 2026)</h3><div class="src-meta">Ray (Rui) Chen, Oliver Sprague Kelly, Chai Discovery · 2026</div><p class="src-sum">Ray Chen (Nov 11, 2026) formalized the core closed-loop tension: every wet-lab experiment serves two competing decisions—(1) a pipeline decision (exploit top predicted molecules to advance a drug candidate) and (2) a model decision (explore uncertain regions t</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://www.openprotein.ai/papers/gibbs-preprint.pdf" target="_blank" rel="noopener">Gibbs: Temperature-Aware All-Atom Protein protein-shape Ensembles Within MD Error (Dec 2026)</a></h3><div class="src-meta">Tristan Bepler (OpenProtein.AI) · 2026</div><p class="src-sum">Real proteins fluctuate across protein-shape states governed by temperature; cryptic drug pockets open only in transient conformations absent from static crystal structures.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://www.xaira.com/news/looped-virtual-cell" target="_blank" rel="noopener">Looped Virtual Cells (Xaira) and AIDO.Cell Modality Encoders (Nature Methods Dec 2026)</a></h3><div class="src-meta">Bo Wang (Xaira), Eric Xing, Nature Methods · 2026</div><p class="src-sum">Looped Virtual Cell (Xaira / Bo Wang, Dec 17, 2026): Applies looped transformer weight reuse to virtual cell modeling so the network runs iterative multi-step signaling refinement without multiplying parameter count.</p></article><article class="src-card"><span class="src-tag">Research Institute Reference</span><h3><a href="https://arcinstitute.org" target="_blank" rel="noopener">Arc Institute Virtual Cell and Gene-Edit Research Overview</a></h3><div class="src-meta">Arc Institute · Auto-ingested local snapshot</div><p class="src-sum">Public research overview covering large-scale single-cell measurement programs and open biological datasets.</p></article>
+    </div>
+  </section>
+
+  <section class="sec-block" aria-label="Pinned Local Files and Exact SHA-256 Fingerprints">
+    <figure class="vz-fig">
+      <div class="vz-fig-head">
+        <span class="s2s-kicker">PINNED LOCAL FILES &amp; EXACT SHA-256 FINGERPRINTS</span>
+        <span class="count-pill s2s-num">12 Pinned Files Verified on Disk</span>
+      </div>
+      <div class="vz-tab-wrap">
+        <table class="vz-tab">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Category</th>
+              <th>Pinned Local File</th>
+              <th>Exact Size</th>
+              <th>SHA-256 Fingerprint</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="s2s-num">01</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/alphagenome-2-cell-type-regulation-and-ancestry-gap-2026.md" title="On-disk path: raw-material/frontier-sources/alphagenome-2-cell-type-regulation-and-ancestry-gap-2026.md">raw-material/primary-briefs/alphagenome-2-cell-type-regulation-and-ancestry-gap-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,760 B (1.7 KB)</td><td><code class="sha-code">a187c26a8b5c628d476e2cd7cc516e27b625e239d3127c08ea153f4a5ad28def</code></td></tr><tr><td class="s2s-num">02</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/bindcraft2-vhh-wetlab-benchmark-and-disordered-targets-2026.md" title="On-disk path: raw-material/frontier-sources/bindcraft2-vhh-wetlab-benchmark-and-disordered-targets-2026.md">raw-material/primary-briefs/bindcraft2-vhh-wetlab-benchmark-and-disordered-targets-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,512 B (1.5 KB)</td><td><code class="sha-code">f0715aaee6bf9f6f3ce4fc206bbc2cb5412477da640de6f82960baaa4f55fb09</code></td></tr><tr><td class="s2s-num">03</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/causal-perturbation-data-worlds-and-scconcept-2026.md" title="On-disk path: raw-material/frontier-sources/causal-perturbation-data-worlds-and-scconcept-2026.md">raw-material/primary-briefs/causal-gene-edit-data-worlds-and-scconcept-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,395 B (1.4 KB)</td><td><code class="sha-code">a227206f3dd74aba8e4b4966810c1d19140b884110c4afa79a2e3301554cecc6</code></td></tr><tr><td class="s2s-num">04</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/cofolding-active-sites-and-explicit-waters-2026.md" title="On-disk path: raw-material/frontier-sources/cofolding-active-sites-and-explicit-waters-2026.md">raw-material/primary-briefs/cofolding-active-sites-and-explicit-waters-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,448 B (1.4 KB)</td><td><code class="sha-code">5e799e5e64fea6d6157962adf8e7d73df3a93998c1372b2294bb689438f99e13</code></td></tr><tr><td class="s2s-num">05</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/cryodino-3d-cellular-tomography-2026.md" title="On-disk path: raw-material/frontier-sources/cryodino-3d-cellular-tomography-2026.md">raw-material/primary-briefs/cryodino-3d-cellular-tomography-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,047 B (1.0 KB)</td><td><code class="sha-code">42407352a50b0b1c0fd5966811d90b57792c464afc802d4f54f293b97a7671e4</code></td></tr><tr><td class="s2s-num">06</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/dual-decision-wetlab-loops-and-biopharma-economics-2026.md" title="On-disk path: raw-material/frontier-sources/dual-decision-wetlab-loops-and-biopharma-economics-2026.md">raw-material/primary-briefs/dual-decision-wetlab-loops-and-biopharma-economics-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,431 B (1.4 KB)</td><td><code class="sha-code">86a452cd2d1f31ea77633f0acf775c96be5365f15b53041da51761ca301365b9</code></td></tr><tr><td class="s2s-num">07</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/gibbs-conformational-ensembles-2026.md" title="On-disk path: raw-material/frontier-sources/gibbs-conformational-ensembles-2026.md">raw-material/primary-briefs/gibbs-protein-shape-ensembles-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,071 B (1.0 KB)</td><td><code class="sha-code">ecc89ef383cbfbed9ee00e1e43a50b2f5d49906e30040100a5b1ab97fdee56af</code></td></tr><tr><td class="s2s-num">08</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/looped-virtual-cells-and-aido-cell-2026.md" title="On-disk path: raw-material/frontier-sources/looped-virtual-cells-and-aido-cell-2026.md">raw-material/primary-briefs/looped-virtual-cells-and-aido-cell-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,215 B (1.2 KB)</td><td><code class="sha-code">511aeaa21b85a6d0251a2eb0f0d1897b9d952bb5444700d7f922e7d6e2712ca9</code></td></tr><tr><td class="s2s-num">09</td><td><span class="cat-pill">Source Manifest</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/index.json" title="On-disk path: raw-material/frontier-sources/index.json">raw-material/primary-briefs/index.json</code></td><td class="s2s-num" style="white-space:nowrap;">3,185 B (3.1 KB)</td><td><code class="sha-code">30ceba00d9691ecfba542ae053b7ccdd0d65471bbcaae92f808a3bd82352389f</code></td></tr><tr><td class="s2s-num">10</td><td><span class="cat-pill">Research Institute Reference</span></td><td><code class="path-code" data-path="raw-material/auto-ingested/https-arcinstitute-org.txt" title="On-disk path: raw-material/auto-ingested/https-arcinstitute-org.txt">raw-material/auto-ingested/https-arcinstitute-org.txt</code></td><td class="s2s-num" style="white-space:nowrap;">4,021 B (3.9 KB)</td><td><code class="sha-code">a56b012ac80a0effcc2a110ce211644493d05edafc007e7bbecb0f52c3e5e3f0</code></td></tr><tr><td class="s2s-num">11</td><td><span class="cat-pill">Ingest Manifest</span></td><td><code class="path-code" data-path="raw-material/auto-ingested/index.json" title="On-disk path: raw-material/auto-ingested/index.json">raw-material/auto-ingested/index.json</code></td><td class="s2s-num" style="white-space:nowrap;">269 B</td><td><code class="sha-code">e2e7f35f0147d188c7c81e8ea9be08ea09e202fcb3352db1874b868ce9dce3a5</code></td></tr><tr><td class="s2s-num">12</td><td><span class="cat-pill">Practitioner Pack Manifest</span></td><td><code class="path-code" data-path="raw-material/uploaded/linkedin/index.json" title="On-disk path: raw-material/uploaded/linkedin/index.json">raw-material/uploaded/linkedin/index.json</code></td><td class="s2s-num" style="white-space:nowrap;">90,712 B (88.6 KB)</td><td><code class="sha-code">258df9b65160fe07c805a7309df65c043131ae6c38077291d668368d65d05c43</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption>Every byte count and 64-character SHA-256 fingerprint above was computed directly from the pinned local file on disk using Python hashlib. Hover any file entry to inspect its verbatim on-disk relative path.</figcaption>
+    </figure>
+  </section>
+
+  <nav aria-label="Signal-Desk Constellation" style="margin-top:36px;padding:18px 20px;background:#ece4d5;border:1px solid #dccfba;border-radius:10px;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;line-height:1.6;"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6f5c4e;margin-bottom:10px;">SIGNAL-DESK CONSTELLATION · ALL TEN LIVE SITES</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><a href="https://mehtama1234.github.io/frontier-signal-atlas/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Research Atlas Hub</a><a href="https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI for Systems</a><a href="https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI, Cognition & Society</a><a href="https://mehtama1234.github.io/rl-first-principles/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Reinforcement Learning</a><a href="https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Language Models & Reasoning</a><a href="https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Efficient AI & Chips</a><a href="https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Agent Harnesses & Safety</a><span style="font-weight:600;color:#9b4019;padding:3px 9px;border-radius:999px;background:#f5e6d3;border:1px solid #dccfba;">AI for Biology & Drugs</span><a href="https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">World Models & Video</a><a href="https://mehtama1234.github.io/ai-for-rd-40-startups/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">40 Science AI Startups</a></div></nav>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab checks, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+</div>
+</body>
+</html>
