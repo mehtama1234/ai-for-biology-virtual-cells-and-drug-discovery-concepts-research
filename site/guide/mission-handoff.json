@@ -1,0 +1,18 @@
+{
+  "handoff": {
+    "schema_version": "mission-spec-handoff.v1",
+    "mission_id": "mission-ai-for-biology-virtual-cells-and-drug-discovery-concepts-research-drawing-set",
+    "source_repo": "ai-for-biology-virtual-cells-and-drug-discovery-concepts-research",
+    "source_path": "signal-desk.json",
+    "source_sha256": "693ffaa1d083a3bca044809dc102997b3d0a70e5892552d7aa72eabd6216f0d2",
+    "target_product": "citedesk",
+    "fundamental_limit": "information",
+    "objective": "Four interlocking products built on one shared evidence-pinned kernel for ai-for-biology-virtual-cells-and-drug-discovery-concepts-research.",
+    "max_budget_usd": 25.0,
+    "max_latency_ms": 5000,
+    "payload_sha256": "fd1c7cb7bfb8e2a8c83347df36542a645324134294ed3fd4416aacc1d6bc68f9"
+  },
+  "handoff_b64": "eyJmdW5kYW1lbnRhbF9saW1pdCI6ImluZm9ybWF0aW9uIiwibWF4X2J1ZGdldF91c2QiOjI1LjAsIm1heF9sYXRlbmN5X21zIjo1MDAwLCJtaXNzaW9uX2lkIjoibWlzc2lvbi1haS1mb3ItYmlvbG9neS12aXJ0dWFsLWNlbGxzLWFuZC1kcnVnLWRpc2NvdmVyeS1jb25jZXB0cy1yZXNlYXJjaC1kcmF3aW5nLXNldCIsIm9iamVjdGl2ZSI6IkZvdXIgaW50ZXJsb2NraW5nIHByb2R1Y3RzIGJ1aWx0IG9uIG9uZSBzaGFyZWQgZXZpZGVuY2UtcGlubmVkIGtlcm5lbCBmb3IgYWktZm9yLWJpb2xvZ3ktdmlydHVhbC1jZWxscy1hbmQtZHJ1Zy1kaXNjb3ZlcnktY29uY2VwdHMtcmVzZWFyY2guIiwicGF5bG9hZF9zaGEyNTYiOiJmZDFjN2NiN2JmYjhlMmE4YzgzMzQ3ZGYzNjU0MmE2NDUzMjQxMzQyOTRlZDNmZDQ0MTZhYWNjMWQ2YmM2OGY5Iiwic2NoZW1hX3ZlcnNpb24iOiJtaXNzaW9uLXNwZWMtaGFuZG9mZi52MSIsInNvdXJjZV9wYXRoIjoic2lnbmFsLWRlc2suanNvbiIsInNvdXJjZV9yZXBvIjoiYWktZm9yLWJpb2xvZ3ktdmlydHVhbC1jZWxscy1hbmQtZHJ1Zy1kaXNjb3ZlcnktY29uY2VwdHMtcmVzZWFyY2giLCJzb3VyY2Vfc2hhMjU2IjoiNjkzZmZhYTFkMDgzYTNiY2EwNDQ4MDlkYzEwMjk5N2IzZDBhNzBlNTg5MjU1MmQ3YWE3MmVhYmQ2MjE2ZjBkMiIsInRhcmdldF9wcm9kdWN0IjoiY2l0ZWRlc2sifQ==",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false
+}
